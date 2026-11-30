@@ -2,17 +2,17 @@
   "executionTime": 0,
   "dereferenced": false,
   "article": {
-    "id": "LEGIARTI000050929392",
+    "id": "LEGIARTI000055155240",
     "idTexte": null,
     "type": "AUTONOME",
-    "texte": "Les personnes mentionnées à l'article L. 5411-1 informent l'opérateur France Travail de tout changement de domicile, dans les trente jours de ce changement.",
-    "texteHtml": "<p>Les personnes mentionnées à l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006903807&dateTexte=&categorieLien=cid\">L. 5411-1</a> informent l'opérateur France Travail de tout changement de domicile, dans les trente jours de ce changement.</p>",
+    "texte": "Les personnes mentionnées à l' article L. 5411-1 , à l'exception des bénéficiaires du revenu de solidarité active, informent l'opérateur France Travail de tout changement de domicile, dans les trente jours de ce changement. Pour les bénéficiaires du revenu de solidarité active, la déclaration de changement de domicile est effectuée dans les conditions prévues à l' article R. 262-37 du code de l'action sociale et des familles .",
+    "texteHtml": "<p>Les personnes mentionnées à l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006903807&dateTexte=&categorieLien=cid\">article L. 5411-1</a>, à l'exception des bénéficiaires du revenu de solidarité active, informent l'opérateur France Travail de tout changement de domicile, dans les trente jours de ce changement.</p><p>Pour les bénéficiaires du revenu de solidarité active, la déclaration de changement de domicile est effectuée dans les conditions prévues à l'<a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006074069&idArticle=LEGIARTI000006905943&dateTexte=&categorieLien=cid\">article R. 262-37 du code de l'action sociale et des familles</a>.</p>",
     "num": "R5411-8",
     "origine": "LEGI",
     "nature": "Article",
-    "versionArticle": "5.0",
+    "versionArticle": "6.0",
     "etat": "VIGUEUR",
-    "dateDebut": 1735689600000,
+    "dateDebut": 1795824000000,
     "dateFin": 32472144000000,
     "dateDebutExtension": 32472144000000,
     "dateFinExtension": 32472144000000,
@@ -95,8 +95,8 @@
     "sectionParentId": "LEGISCTA000018525211",
     "sectionParentTitre": " Section 2 : Changement de situation.",
     "fullSectionsTitre": "Partie réglementaire   &gt; Cinquième partie : L'emploi  &gt; Livre IV : Le demandeur d'emploi  &gt; Titre Ier : Droits et obligations du demandeur d'emploi  &gt; Chapitre Ier : Inscription du demandeur d'emploi  et recherche d'emploi &gt;  Section 2 : Changement de situation.",
-    "refInjection": "IG-20261022",
-    "idTechInjection": "LEGIARTI000050929392",
+    "refInjection": "MD-20261127_205314_134_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000055155240",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -130,24 +130,24 @@
         "appellations": null
       }
     ],
-    "nota": "Conformément au I de l'article 6 du décret n° 2024-1242 du 30 décembre 2024, ces dispositions entrent en vigueur le 1er janvier 2025, sous réserve des dispositions des II à V dudit article.",
-    "notaHtml": "<p>Conformément au I de l'article 6 du décret n° 2024-1242 du 30 décembre 2024, ces dispositions entrent en vigueur le 1er janvier 2025, sous réserve des dispositions des II à V dudit article.</p>",
+    "nota": "",
+    "notaHtml": "",
     "activitePro": [],
     "numeroBrochure": [],
     "numeroBo": null,
     "conteneurs": [],
     "lienModifications": [
       {
-        "textCid": "JORFTEXT000050871641",
-        "textTitle": "Décret n°2024-1242 du 30 décembre 2024 - art. 1",
+        "textCid": "JORFTEXT000055150180",
+        "textTitle": "Décret n°2026-1090 du 24 novembre 2026 - art. 1",
         "linkType": "MODIFIE",
         "linkOrientation": "cible",
         "articleNum": "1",
-        "articleId": "LEGIARTI000050924520",
+        "articleId": "LEGIARTI000055151628",
         "natureText": "DECRET",
-        "datePubliTexte": "2024-12-31",
-        "dateSignaTexte": "2024-12-30",
-        "dateDebutCible": "2025-01-01"
+        "datePubliTexte": "2026-11-27",
+        "dateSignaTexte": "2026-11-24",
+        "dateDebutCible": "2026-11-28"
       }
     ],
     "lienCitations": [
@@ -228,6 +228,19 @@
         "numTexte": "",
         "datePubli": 32472144000000,
         "dateDebut": 1209600000000
+      },
+      {
+        "textCid": "LEGITEXT000006074069",
+        "textTitle": "Code de l'action sociale et des familles - art. R262-37",
+        "linkType": "CITATION",
+        "linkOrientation": "source",
+        "articleNum": "R262-37",
+        "articleId": "LEGIARTI000006905943",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1098748800000
       }
     ],
     "lienConcordes": [
@@ -281,9 +294,18 @@
       },
       {
         "id": "LEGIARTI000050929392",
-        "etat": "VIGUEUR",
+        "etat": "MODIFIE",
         "version": "5.0",
         "dateDebut": 1735689600000,
+        "dateFin": 1795824000000,
+        "numero": null,
+        "ordre": null
+      },
+      {
+        "id": "LEGIARTI000055155240",
+        "etat": "VIGUEUR",
+        "version": "6.0",
+        "dateDebut": 1795824000000,
         "dateFin": 32472144000000,
         "numero": null,
         "ordre": null
@@ -293,7 +315,7 @@
       "R5411-8",
       "5411-8"
     ],
-    "versionPrecedente": "LEGIARTI000049816639",
+    "versionPrecedente": "LEGIARTI000050929392",
     "conditionDiffere": null,
     "historique": null,
     "surtitre": null,
