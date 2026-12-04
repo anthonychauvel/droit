@@ -2,17 +2,17 @@
   "executionTime": 0,
   "dereferenced": false,
   "article": {
-    "id": "LEGIARTI000051777090",
+    "id": "LEGIARTI000055061716",
     "idTexte": null,
     "type": "AUTONOME",
-    "texte": "Les fonds propres de chaque section comptable dédiée à l'alternance ou au plan de développement des compétences ne peuvent excéder, au 31 décembre de l'année, dix pour cent des produits de formation comptabilisés sur chaque section au cours de l'exercice. Les disponibilités dont un opérateur de compétences peut disposer à cette même date au titre de ces actions ne peuvent excéder le tiers des charges comptabilisées au cours du dernier exercice clos, déduction faite des dotations aux amortissements et des provisions autres que celles relatives à un contentieux engagé avec un organisme de formation.",
-    "texteHtml": "<p>Les fonds propres de chaque section comptable dédiée à l'alternance ou au plan de développement des compétences ne peuvent excéder, au 31 décembre de l'année, dix pour cent des produits de formation comptabilisés sur chaque section au cours de l'exercice.</p><p> Les disponibilités dont un opérateur de compétences peut disposer à cette même date au titre de ces actions ne peuvent excéder le tiers des charges comptabilisées au cours du dernier exercice clos, déduction faite des dotations aux amortissements et des provisions autres que celles relatives à un contentieux engagé avec un organisme de formation.</p>",
+    "texte": "Les fonds propres de chaque section comptable dédiée à l'alternance, aux périodes de reconversion ou au plan de développement des compétences ne peuvent excéder, au 31 décembre de l'année, dix pour cent des produits de formation comptabilisés sur chaque section au cours de l'exercice. Les disponibilités dont un opérateur de compétences peut disposer à cette même date au titre de ces actions ne peuvent excéder le tiers des charges comptabilisées au cours du dernier exercice clos, déduction faite des dotations aux amortissements et des provisions autres que celles relatives à un contentieux engagé avec un organisme de formation.",
+    "texteHtml": "<p>Les fonds propres de chaque section comptable dédiée à l'alternance, aux périodes de reconversion ou au plan de développement des compétences ne peuvent excéder, au 31 décembre de l'année, dix pour cent des produits de formation comptabilisés sur chaque section au cours de l'exercice.</p><p>Les disponibilités dont un opérateur de compétences peut disposer à cette même date au titre de ces actions ne peuvent excéder le tiers des charges comptabilisées au cours du dernier exercice clos, déduction faite des dotations aux amortissements et des provisions autres que celles relatives à un contentieux engagé avec un organisme de formation.</p>",
     "num": "R6332-27",
     "origine": "LEGI",
     "nature": "Article",
-    "versionArticle": "5.0",
+    "versionArticle": "6.0",
     "etat": "VIGUEUR",
-    "dateDebut": 1750636800000,
+    "dateDebut": 1793923200000,
     "dateFin": 32472144000000,
     "dateDebutExtension": 32472144000000,
     "dateFinExtension": 32472144000000,
@@ -149,8 +149,8 @@
     "sectionParentId": "LEGISCTA000037934359",
     "sectionParentTitre": "Paragraphe 4 : Disponibilités",
     "fullSectionsTitre": "Partie réglementaire   &gt; Sixième partie : La formation professionnelle tout au long de la vie  &gt; Livre III : La formation professionnelle continue  &gt; Titre III : Financement de la formation professionnelle continue  &gt; Chapitre II : Opérateurs de compétences &gt; Section 1 : Dispositions générales &gt; Sous-section 3 : Gestion des fonds &gt; Paragraphe 4 : Disponibilités",
-    "refInjection": "IG-20261022",
-    "idTechInjection": "LEGIARTI000051777090",
+    "refInjection": "MD-20261105_205518_921_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000055061716",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -192,16 +192,16 @@
     "conteneurs": [],
     "lienModifications": [
       {
-        "textCid": "JORFTEXT000051773400",
-        "textTitle": "Décret n°2025-558 du 21 juin 2025 - art. 1",
+        "textCid": "JORFTEXT000055057737",
+        "textTitle": "Décret n°2026-1027 du 4 novembre 2026 - art. 1",
         "linkType": "MODIFIE",
         "linkOrientation": "cible",
         "articleNum": "1",
-        "articleId": "LEGIARTI000051774558",
+        "articleId": "LEGIARTI000055059616",
         "natureText": "DECRET",
-        "datePubliTexte": "2025-06-22",
-        "dateSignaTexte": "2025-06-21",
-        "dateDebutCible": "2025-06-23"
+        "datePubliTexte": "2026-11-05",
+        "dateSignaTexte": "2026-11-04",
+        "dateDebutCible": "2026-11-06"
       }
     ],
     "lienCitations": [
@@ -309,9 +309,18 @@
       },
       {
         "id": "LEGIARTI000051777090",
-        "etat": "VIGUEUR",
+        "etat": "MODIFIE",
         "version": "5.0",
         "dateDebut": 1750636800000,
+        "dateFin": 1793923200000,
+        "numero": null,
+        "ordre": null
+      },
+      {
+        "id": "LEGIARTI000055061716",
+        "etat": "VIGUEUR",
+        "version": "6.0",
+        "dateDebut": 1793923200000,
         "dateFin": 32472144000000,
         "numero": null,
         "ordre": null
@@ -321,7 +330,7 @@
       "R6332-27",
       "6332-27"
     ],
-    "versionPrecedente": "LEGIARTI000045987466",
+    "versionPrecedente": "LEGIARTI000051777090",
     "conditionDiffere": null,
     "historique": null,
     "surtitre": null,

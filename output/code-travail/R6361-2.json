@@ -58,15 +58,24 @@
         },
         {
           "debut": "2008-05-01",
-          "fin": "2999-01-01",
+          "fin": "2026-11-06",
           "titre": "Chapitre Ier : Objet du contrôle et fonctionnaires de contrôle",
           "xPath": "/ARTICLE/CONTEXTE/TEXTE/TM/TM/TM/TM/TM/TITRE_TM",
           "cid": "LEGISCTA000018499088",
           "id": "LEGISCTA000018522248",
+          "etat": "MODIFIE"
+        },
+        {
+          "debut": "2026-11-06",
+          "fin": "2999-01-01",
+          "titre": "Chapitre Ier : Objet du contrôle et agents de contrôle",
+          "xPath": "/ARTICLE/CONTEXTE/TEXTE/TM/TM/TM/TM/TM/TITRE_TM",
+          "cid": "LEGISCTA000018499088",
+          "id": "LEGISCTA000055060113",
           "etat": "VIGUEUR"
         }
       ],
-      "nombreVersionParent": 1,
+      "nombreVersionParent": 2,
       "longeurChemin": 47,
       "titreTxt": [
         {
@@ -83,11 +92,11 @@
     "cid": "LEGIARTI000018499092",
     "cidTexte": null,
     "sectionParentCid": "LEGISCTA000018499088",
-    "sectionParentId": "LEGISCTA000018522248",
-    "sectionParentTitre": "Chapitre Ier : Objet du contrôle et fonctionnaires de contrôle",
+    "sectionParentId": "LEGISCTA000055060113",
+    "sectionParentTitre": "Chapitre Ier : Objet du contrôle et agents de contrôle",
     "fullSectionsTitre": "Partie réglementaire   &gt; Sixième partie : La formation professionnelle tout au long de la vie  &gt; Livre III : La formation professionnelle continue  &gt; Titre VI : Contrôle de la formation professionnelle continue  &gt; Chapitre Ier : Objet du contrôle et fonctionnaires de contrôle",
-    "refInjection": "IG-20261022",
-    "idTechInjection": "LEGIARTI000022257971",
+    "refInjection": "MD-20261105_205518_921_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000022257971",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],

@@ -28685,13 +28685,87 @@
           "dateDebut": null,
           "dateFin": null,
           "sectionConsultee": false,
-          "sections": [],
+          "sections": [
+            {
+              "executionTime": 0,
+              "dereferenced": false,
+              "id": "KALISCTA000005720615",
+              "cid": "KALISCTA000005720615",
+              "intOrdre": 42949,
+              "etat": "ABROGE",
+              "title": "Salaires et valeur du point au 1er septembre 2001",
+              "dateModif": null,
+              "dateDebut": "2001-07-18",
+              "dateFin": "2002-07-01",
+              "sectionConsultee": false,
+              "sections": [],
+              "articles": [
+                {
+                  "executionTime": 0,
+                  "dereferenced": false,
+                  "id": "KALIARTI000005842246",
+                  "cid": "KALIARTI000005842246",
+                  "intOrdre": 42949,
+                  "etat": "ABROGE",
+                  "num": null,
+                  "path": "/KALISCTA000005720615/KALIARTI000005842246",
+                  "pathTitle": [
+                    "Salaires et valeur du point au 1er septembre 2001"
+                  ],
+                  "content": "<p></p>   Article 1er<p></p><p></p>   Conformément aux dispositions de l'article III-4 de la convention collective nationale des entreprises d'installation sans fabrication, y compris entretien, réparation, dépannage, etc., de matériel aéraulique, thermique, frigorifique et connexes, le présent avenant fixe les salaires et primes d'ancienneté entrant dans son champ d'application.<p></p> Article 2<p></p><p></p>   Les emplois concernés sont ceux repris par le chapitre XI de la convention collective.<p></p> Article 3<p></p><p></p>   La valeur du point est fixée à 35,03 à dater du 1er septembre 2001 (base 151,667 heures).<p></p> Article 4<p></p><p></p>   Le salaire minimum garanti mensuel pour 151,667 heures est le produit du coefficient hiérarchique par la valeur du point (K x 35,03) sauf pour les 6 premiers coefficients (voir grille).<p></p><p></p>   Le salaire horaire s'obtient en divisant le salaire mensuel ainsi déterminé par 151,667.<p></p> Article 5<p></p><p></p>   La valeur du point maintenue à 35,42 est à prendre en considération pour l'application de l'article 4.3 de la convention.<p></p> Article 6<p></p><p></p>   Le salaire minimum conventionnel garanti est fixé ainsi qu'il suit à dater du 1er septembre 2001 : 7 360 F (pour 151,667 heures) + 29 (PCPA) = 7 389 F.<p></p> Article 7<p></p><p></p>   Conformément à l'article 3.6 de la convention collective nationale modifié par l'article 6 de l'avenant n° 24 du 16 juin 1999, la valeur à prendre en considération pour calculer l'assiette des primes d'ancienneté est fixée à 32,42 à compter du 1er septembre 2001.<p></p> Grille des salaires au 1er septembre 2001<p></p> (en francs)<p></p><p></p> (1)   NIVEAU<p></p> (2)   ÉCHELON<p></p> (3)   COEFFICIENT<p></p> (4)   BASE 151,667 H (35 h par semaine) (valeur du point : 35,03)<p></p> (5)   PCPA   (prime de compensation du pouvoir d'achat)<p></p>    (accord RTT du 16-6-99)<p></p> (6)   SALAIRE minimal garanti mensuel<p></p><p></p> -----------------------------------------------------------------<RL  : (1) : (2) :   (3)   :    (4)    :     (5)    :     (6)     :<p></p><TABLE><TR><TD></TD><TD></TD><TD>  a  </TD><TD>   176   </TD><TD>   7 360   </TD><TD>     29     </TD><TD>     7 389   </TD></TR><TR><TD></TD><TD>  I  </TD><TD>  b  </TD><TD>   181   </TD><TD>   7 360   </TD><TD>     49     </TD><TD>     7 409   </TD></TR><TR><TD></TD><TD></TD><TD>  c  </TD><TD>   186   </TD><TD>   7 360   </TD><TD>     69     </TD><TD>     7 429   </TD></TR><TR><TD></TD><TD></TD><TD>  a  </TD><TD>   195   </TD><TD>   7 360   </TD><TD>     89     </TD><TD>     7 449   </TD></TR><TR><TD></TD><TD>  II </TD><TD>  b  </TD><TD>   205   </TD><TD>   7 360   </TD><TD>    109     </TD><TD>     7 469   </TD></TR><TR><TD></TD><TD></TD><TD>  c  </TD><TD>   210   </TD><TD>   7 360   </TD><TD>    190     </TD><TD>     7 550   </TD></TR><TR><TD></TD><TD></TD><TD>  a  </TD><TD>   225   </TD><TD>   7 882   </TD><TD>    208     </TD><TD>     8 090   </TD></TR><TR><TD></TD><TD> III </TD><TD>  b  </TD><TD>   235   </TD><TD>   8 232   </TD><TD>    217     </TD><TD>     8 449   </TD></TR><TR><TD></TD><TD></TD><TD>  c  </TD><TD>   245   </TD><TD>   8 582   </TD><TD>    226     </TD><TD>     8 808   </TD></TR><TR><TD></TD><TD></TD><TD>  a  </TD><TD>   260   </TD><TD>   9 108   </TD><TD>    239     </TD><TD>     9 347   </TD></TR><TR><TD></TD><TD> IV  </TD><TD>  b  </TD><TD>   280   </TD><TD>   9 808   </TD><TD>    259     </TD><TD>    10 067   </TD></TR><TR><TD></TD><TD></TD><TD>  c  </TD><TD>   300   </TD><TD>  10 509   </TD><TD>    276     </TD><TD>    10 785   </TD></TR><TR><TD></TD><TD></TD><TD>  a  </TD><TD>   320   </TD><TD>  11 210   </TD><TD>    294     </TD><TD>    11 504   </TD></TR><TR><TD></TD><TD>  V  </TD><TD>  b  </TD><TD>   340   </TD><TD>  11 910   </TD><TD>    314     </TD><TD>    12 224   </TD></TR><TR><TD></TD><TD></TD><TD>  c  </TD><TD>   365   </TD><TD>  12 786   </TD><TD>    336     </TD><TD>    13 122   </TD></TR><TR><TD></TD><TD></TD><TD>  a  </TD><TD>   390   </TD><TD>  13 662   </TD><TD>    359     </TD><TD>    14 021   </TD></TR><TR><TD></TD><TD>  VI </TD><TD>  b  </TD><TD>   430   </TD><TD>  15 063   </TD><TD>    396     </TD><TD>    15 459   </TD></TR><TR><TD></TD><TD></TD><TD>  c  </TD><TD>   460   </TD><TD>  16 114   </TD><TD>    423     </TD><TD>    16 537   </TD></TR><TR><TD></TD><TD></TD><TD>  a  </TD><TD>   500   </TD><TD>  17 515   </TD><TD>    461     </TD><TD>    17 976   </TD></TR><TR><TD></TD><TD> VII </TD><TD>  b  </TD><TD>   600   </TD><TD>  21 018   </TD><TD>    553     </TD><TD>    21 571   </TD></TR><TR><TD></TD><TD></TD><TD>  c  </TD><TD>   700   </TD><TD>  24 521   </TD><TD>    645     </TD><TD>    25 166   </TD></TR><TR><TD></TD><TD> Exemple </TD><TD> coefficient 300 x valeur du point                </TD></TR><TR><TD></TD><TD> 35,03 = 10 509 + PCPA  276 = 10 785.</TD></TR><TR><TD></TD></TR></TABLE><p></p>  -------------------------------------------------------------- Grille des salaires au 1er septembre 2001 (en euros)   (1)   NIVEAU (2)   ÉCHELON (3)   COEFFICIENT (4)   BASE 151,667 H (35 h par semaine) (valeur du point : 35,03) (5)   PCPA   (prime de compensation du pouvoir d'achat)    (accord RTT du 16-6-99) (6)   SALAIRE minimal garanti mensuel --------------------------------------------------------------<p></p><TABLE><TR><TD></TD><TD> (1) </TD><TD> (2) </TD><TD>   (3)   </TD><TD>    (4)    </TD><TD>     (5)    </TD><TD>     (6)     </TD></TR><TR><TD></TD><TD></TD><TD>  a  </TD><TD>   176   </TD><TD>  1 122,02       4,42   </TD><TD>   1 126,45  </TD></TR><TR><TD></TD><TD>  I  </TD><TD>  b  </TD><TD>   181   </TD><TD>  1 122,02 </TD><TD>     7,47   </TD><TD>   1 129,49  </TD></TR><TR><TD></TD><TD></TD><TD>  c  </TD><TD>   186   </TD><TD>  1 122,02 </TD><TD>    10,52   </TD><TD>   1 132,54  </TD></TR><TR><TD></TD><TD></TD><TD>  a  </TD><TD>   195   </TD><TD>  1 122,02 </TD><TD>    13,57   </TD><TD>   1 135,59  </TD></TR><TR><TD></TD><TD>  II </TD><TD>  b  </TD><TD>   205   </TD><TD>  1 122,02 </TD><TD>    16,62   </TD><TD>   1 138,64  </TD></TR><TR><TD></TD><TD></TD><TD>  c  </TD><TD>   210   </TD><TD>  1 122,02 </TD><TD>    28,97   </TD><TD>   1 150,99  </TD></TR><TR><TD></TD><TD></TD><TD>  a  </TD><TD>   225   </TD><TD>  1 201,60 </TD><TD>    31,71   </TD><TD>   1 233,31  </TD></TR><TR><TD></TD><TD> III </TD><TD>  b  </TD><TD>   235   </TD><TD>  1 254,96 </TD><TD>    33,08   </TD><TD>   1 288,04  </TD></TR><TR><TD></TD><TD></TD><TD>  c  </TD><TD>   245   </TD><TD>  1 308,32 </TD><TD>    34,45   </TD><TD>   1 342,77  </TD></TR><TR><TD></TD><TD></TD><TD>  a  </TD><TD>   260   </TD><TD>  1 388,51 </TD><TD>    36,44   </TD><TD>   1 424,94  </TD></TR><TR><TD></TD><TD> IV  </TD><TD>  b  </TD><TD>   280   </TD><TD>  1 495,22 </TD><TD>    39,48   </TD><TD>   1 534,70  </TD></TR><TR><TD></TD><TD></TD><TD>  c  </TD><TD>   300   </TD><TD>  1 602,09 </TD><TD>    42,08   </TD><TD>   1 644,16  </TD></TR><TR><TD></TD><TD></TD><TD>  a  </TD><TD>   320   </TD><TD>  1 708,95 </TD><TD>    44,82   </TD><TD>   1 753,77  </TD></TR><TR><TD></TD><TD>  V  </TD><TD>  b  </TD><TD>   340   </TD><TD>  1 815,67 </TD><TD>    47,87   </TD><TD>   1 863,54  </TD></TR><TR><TD></TD><TD></TD><TD>  c  </TD><TD>   365   </TD><TD>  1 949,21 </TD><TD>    51,22   </TD><TD>   2 000,44  </TD></TR><TR><TD></TD><TD></TD><TD>  a  </TD><TD>   390   </TD><TD>  2 082,76 </TD><TD>    54,73   </TD><TD>   2 137,49  </TD></TR><TR><TD></TD><TD>  VI </TD><TD>  b  </TD><TD>   430   </TD><TD>  2 296,34 </TD><TD>    60,37   </TD><TD>   2 356,71  </TD></TR><TR><TD></TD><TD></TD><TD>  c  </TD><TD>   460   </TD><TD>  2 456,56 </TD><TD>    64,49   </TD><TD>   2 521,05  </TD></TR><TR><TD></TD><TD></TD><TD>  a  </TD><TD>   500   </TD><TD>  2 670,14 </TD><TD>    70,28   </TD><TD>   2 740,42  </TD></TR><TR><TD></TD><TD> VII </TD><TD>  b  </TD><TD>   600   </TD><TD>  3 204,17 </TD><TD>    84,30   </TD><TD>   3 288,48  </TD></TR><TR><TD></TD><TD></TD><TD>  c  </TD><TD>   700   </TD><TD>  3 738,20 </TD><TD>    98,33   </TD><TD>   3 836,53  </TD></TR></TABLE><p></p> Assiette des primes d'ancienneté au 1er septembre 2001<p></p> (Valeur de référence : 32,42 F)<p></p>  ---------------------------------------------<p></p><TABLE><TR><TD></TD><TD>  COEFFICIENT        </TD><TD>        ASSIETTE     </TD></TR><TR><TD></TD><TD></TD><TD>       (en francs)   </TD></TR><TR><TD></TD><TD>       176           </TD><TD>         5 705,90    </TD></TR><TR><TD></TD><TD>       181           </TD><TD>         5 868,00    </TD></TR><TR><TD></TD><TD>       186           </TD><TD>         6 030,10    </TD></TR><TR><TD></TD><TD>       195           </TD><TD>         6 321,90    </TD></TR><TR><TD></TD><TD>       205           </TD><TD>         6 646,10    </TD></TR><TR><TD></TD><TD>       210           </TD><TD>         6 808,20    </TD></TR><TR><TD></TD><TD>       225           </TD><TD>         7 294,50    </TD></TR><TR><TD></TD><TD>       235           </TD><TD>         7 618,70    </TD></TR><TR><TD></TD><TD>       245           </TD><TD>         7 942,90    </TD></TR><TR><TD></TD><TD>       260           </TD><TD>         8 429,20    </TD></TR></TABLE><p></p><TABLE><TR><TD>       280           </TD><TD>         9 077,60    </TD></TR><TR><TD></TD><TD>       300           </TD><TD>         9 726,00    </TD></TR><TR><TD></TD><TD>       320           </TD><TD>        10 374,40    </TD></TR><TR><TD></TD><TD>       340           </TD><TD>        11 022,80    </TD></TR><TR><TD></TD><TD>       365           </TD><TD>        11 833,30    </TD></TR><TR><TD></TD><TD>       390           </TD><TD>        12 643,80    </TD></TR><TR><TD></TD><TD>       430           </TD><TD>        13 940,60    </TD></TR><TR><TD></TD><TD>       460           </TD><TD>        14 913,20    </TD></TR><TR><TD></TD><TD>       500           </TD><TD>        16 210,00    </TD></TR><TR><TD></TD><TD>       600           </TD><TD>        19 452,00    </TD></TR><TR><TD></TD><TD>       700           </TD><TD>        22 694,00    </TD></TR></TABLE><p></p>  ---------------------------------------------<p></p> Assiette des primes d'ancienneté en euros au 1er septembre 2001<p></p> (Valeur de référence : 4,94 Euro)<p></p> ----------------------------------------<p></p><TABLE><TR><TD>  COEFFICIENT  </TD><TD>       ASSIETTE       </TD></TR><TR><TD></TD><TD>      (en euros)      </TD></TR><TR><TD>   176         </TD><TD>        869,86        </TD></TR><TR><TD>   181         </TD><TD>        894,57        </TD></TR><TR><TD>   186         </TD><TD>        919,28        </TD></TR><TR><TD>   195         </TD><TD>        963,77        </TD></TR><TR><TD>   205         </TD><TD>      1 013,19        </TD></TR><TR><TD>   210         </TD><TD>      1 037,90        </TD></TR><TR><TD>   225         </TD><TD>      1 112,04        </TD></TR><TR><TD>   235         </TD><TD>      1 161,46        </TD></TR><TR><TD>   245         </TD><TD>      1 210,89        </TD></TR><TR><TD>   260         </TD><TD>      1 285,02        </TD></TR><TR><TD>   280         </TD><TD>      1 383,87        </TD></TR><TR><TD>   300         </TD><TD>      1 482,72        </TD></TR><TR><TD>   320         </TD><TD>      1 581,57        </TD></TR><TR><TD>   340         </TD><TD>      1 680,42        </TD></TR><TR><TD>   365         </TD><TD>      1 803,97        </TD></TR><TR><TD>   390         </TD><TD>      1 927,53        </TD></TR><TR><TD>   430         </TD><TD>      2 125,23        </TD></TR><TR><TD>   460         </TD><TD>      2 273,50        </TD></TR><TR><TD>   500         </TD><TD>      2 471,20        </TD></TR><TR><TD>   600         </TD><TD>      2 965,44        </TD></TR><TR><TD>   700         </TD><TD>      3 459,68        </TD></TR></TABLE><p></p> ----------------------------------------",
+                  "nota": null,
+                  "comporteLiens": false,
+                  "comporteLiensSP": false,
+                  "modificatorTitle": null,
+                  "modificatorCid": null,
+                  "modificatorDate": null,
+                  "articleVersion": "1.0",
+                  "type": null,
+                  "lstLienModification": [
+                    {
+                      "textCid": "",
+                      "textTitle": "Avenant n° 27 2001-07-18 BO conventions collectives 2001-39 étendu par arrêté du 29 novembre 2001 JORF 11 décembre 2001",
+                      "linkType": "CREATION",
+                      "linkOrientation": "source",
+                      "articleNum": "",
+                      "articleId": "",
+                      "natureText": "",
+                      "datePubliTexte": null,
+                      "dateSignaTexte": null,
+                      "dateDebutCible": null
+                    }
+                  ],
+                  "lstLienCitation": [],
+                  "conditionDiffere": null,
+                  "historique": null,
+                  "surtitre": "SALAIRES",
+                  "renvoi": null,
+                  "versionLabel": null,
+                  "infosComplementaires": null,
+                  "infosComplementairesHtml": null,
+                  "infosRestructurationBranche": null,
+                  "infosRestructurationBrancheHtml": null,
+                  "dateDebut": 995414400000,
+                  "dateFin": 1025481600000,
+                  "notaSectionsAafficher": null,
+                  "multipleVersions": false
+                }
+              ],
+              "commentaire": null,
+              "renvoi": "",
+              "renvoiNum": "",
+              "notaHtml": null,
+              "notaSectionsAafficher": []
+            }
+          ],
           "articles": [],
           "commentaire": null,
           "renvoi": null,
           "renvoiNum": null,
           "notaHtml": null,
-          "notaSectionsAafficher": null
+          "notaSectionsAafficher": null,
+          "_texte_complet_recupere": true,
+          "_type_complement": "salaire"
         },
         {
           "executionTime": 0,
@@ -28705,13 +28779,87 @@
           "dateDebut": null,
           "dateFin": null,
           "sectionConsultee": false,
-          "sections": [],
+          "sections": [
+            {
+              "executionTime": 0,
+              "dereferenced": false,
+              "id": "KALISCTA000005720617",
+              "cid": "KALISCTA000005720617",
+              "intOrdre": 42949,
+              "etat": "VIGUEUR_ETEN",
+              "title": "Salaires et valeur du point au 1er juillet 2002",
+              "dateModif": null,
+              "dateDebut": "2002-07-01",
+              "dateFin": "2999-01-01",
+              "sectionConsultee": false,
+              "sections": [],
+              "articles": [
+                {
+                  "executionTime": 0,
+                  "dereferenced": false,
+                  "id": "KALIARTI000005842248",
+                  "cid": "KALIARTI000005842248",
+                  "intOrdre": 42949,
+                  "etat": "VIGUEUR_ETEN",
+                  "num": null,
+                  "path": "/KALISCTA000005720617/KALIARTI000005842248",
+                  "pathTitle": [
+                    "Salaires et valeur du point au 1er juillet 2002"
+                  ],
+                  "content": "Article 1er<p></p><p></p>   Conformément aux dispositions de l'article 3.4 de la convention collective nationale des entreprises d'installation sans fabrication, y compris entretien, réparation, dépannage, etc., de matériel aéraulique, thermique, frigorifique et connexes, le présent avenant fixe les salaires entrant dans son champ d'application.<p></p> Article 2<p></p><p></p>   Les emplois concernés sont ceux repris par le chapitre XI de la convention collective.<p></p> Article 3<p></p><p></p>   La grille des salaires minimaux conventionnels est réévaluée.<p></p><p></p>   La PCPA est supprimée.<p></p><p></p>   Cette nouvelle grille des salaires minimaux conventionnels vaut base 100 à dater du 1er juillet 2002.<p></p> Article 4<p></p><p></p>   La valeur du point à prendre en considération pour l'application de l'article 4.3 de la convention relatif à l'astreinte est fixée à 6 Euros.<p></p> Article 5<p></p><p></p>   Conformément à l'article 3.6 de la convention collective nationale modifié par l'article 6 de l'avenant n° 24 du 16 juin 1999, la valeur à prendre en considération pour calculer l'assiette des primes d'ancienneté reste fixée à 4,94 Euros (avenant du 1er septembre 2001).<p></p><p></p>   Fait à Paris, le 1er juillet 2002.<p></p> Grille des salaires au 1er juillet 2002<p></p><p></p> (1)   SALAIRE minimal garanti mensuel (base 151,667 heures)<p></p> (en euros)<p></p> (2)   SALAIRE minimal garanti mensuel (base 151,667 heures)<p></p> (en francs)<p></p> --------------------------------------------------------<p></p><TABLE><TR><TD>NIVEAU</TD><TD>ÉCHELON</TD><TD>COEFFICIENT</TD><TD>  (1)     </TD><TD>     (2)     </TD></TR><TR><TD>  I   </TD><TD>    A     </TD><TD>   176     </TD><TD> 1 174,34 </TD><TD>    7 703,17 </TD></TR><TR><TD></TD><TD>    B     </TD><TD>   181     </TD><TD> 1 177,34 </TD><TD>    7 722,84 </TD></TR><TR><TD></TD><TD>    C     </TD><TD>   186     </TD><TD> 1 180,34 </TD><TD>    7 742,52 </TD></TR><TR><TD></TD><TD>    A     </TD><TD>   195     </TD><TD> 1 183,34 </TD><TD>    7 762,20 </TD></TR><TR><TD>  II  </TD><TD>    B     </TD><TD>   205     </TD><TD> 1 186,34 </TD><TD>    7 781,88 </TD></TR><TR><TD></TD><TD>    C     </TD><TD>   210     </TD><TD> 1 189,34 </TD><TD>    7 801,56 </TD></TR><TR><TD></TD><TD>    A     </TD><TD>   225     </TD><TD> 1 237,65 </TD><TD>    8 118,45 </TD></TR><TR><TD>  III </TD><TD>    B     </TD><TD>   235     </TD><TD> 1 292,61 </TD><TD>    8 478,97 </TD></TR><TR><TD></TD><TD>    C     </TD><TD>   245     </TD><TD> 1 347,57 </TD><TD>    8 839,48 </TD></TR><TR><TD></TD><TD>    A     </TD><TD>   260     </TD><TD> 1 430,17 </TD><TD>    9 381,30 </TD></TR><TR><TD>  IV  </TD><TD>    B     </TD><TD>   280     </TD><TD> 1 540,08 </TD><TD>   10 102,26 </TD></TR><TR><TD></TD><TD>    C     </TD><TD>   300     </TD><TD> 1 650,15 </TD><TD>   10 824,27 </TD></TR><TR><TD></TD><TD>    A     </TD><TD>   320     </TD><TD> 1 753,77 </TD><TD>   11 503,98 </TD></TR><TR><TD>  V   </TD><TD>    B     </TD><TD>   340     </TD><TD> 1 863,54 </TD><TD>   12 224,02 </TD></TR><TR><TD></TD><TD>    C     </TD><TD>   365     </TD><TD> 2 000,44 </TD><TD>   13 122,03 </TD></TR></TABLE><p></p><TABLE><TR><TD></TD><TD>    A     </TD><TD>   390     </TD><TD> 2 137,49 </TD><TD>   14 021,02 </TD></TR><TR><TD>  VI  </TD><TD>    B     </TD><TD>   430     </TD><TD> 2 356,71 </TD><TD>   15 459,00 </TD></TR><TR><TD></TD><TD>    C     </TD><TD>   460     </TD><TD> 2 521,05 </TD><TD>   16 537,00 </TD></TR><TR><TD></TD><TD>    A     </TD><TD>   500     </TD><TD> 2 740,42 </TD><TD>   17 975,98 </TD></TR><TR><TD>  VII </TD><TD>    B     </TD><TD>   600     </TD><TD> 3 288,48 </TD><TD>   21 571,01 </TD></TR><TR><TD></TD><TD>    C     </TD><TD>   700     </TD><TD> 3 836,53 </TD><TD>   25 165,99 </TD></TR></TABLE><p></p> --------------------------------------------------------",
+                  "nota": null,
+                  "comporteLiens": false,
+                  "comporteLiensSP": false,
+                  "modificatorTitle": null,
+                  "modificatorCid": null,
+                  "modificatorDate": null,
+                  "articleVersion": "1.0",
+                  "type": null,
+                  "lstLienModification": [
+                    {
+                      "textCid": "",
+                      "textTitle": "Avenant n° 29 2002-07-01 BO conventions collectives 2002-32 étendu par arrêté du 24 octobre 2002 JORF 5 novembre 2002",
+                      "linkType": "CREATION",
+                      "linkOrientation": "source",
+                      "articleNum": "",
+                      "articleId": "",
+                      "natureText": "",
+                      "datePubliTexte": null,
+                      "dateSignaTexte": null,
+                      "dateDebutCible": null
+                    }
+                  ],
+                  "lstLienCitation": [],
+                  "conditionDiffere": null,
+                  "historique": null,
+                  "surtitre": null,
+                  "renvoi": null,
+                  "versionLabel": null,
+                  "infosComplementaires": null,
+                  "infosComplementairesHtml": null,
+                  "infosRestructurationBranche": null,
+                  "infosRestructurationBrancheHtml": null,
+                  "dateDebut": 1025481600000,
+                  "dateFin": 32472144000000,
+                  "notaSectionsAafficher": null,
+                  "multipleVersions": false
+                }
+              ],
+              "commentaire": null,
+              "renvoi": "",
+              "renvoiNum": "",
+              "notaHtml": null,
+              "notaSectionsAafficher": []
+            }
+          ],
           "articles": [],
           "commentaire": null,
           "renvoi": null,
           "renvoiNum": null,
           "notaHtml": null,
-          "notaSectionsAafficher": null
+          "notaSectionsAafficher": null,
+          "_texte_complet_recupere": true,
+          "_type_complement": "salaire"
         },
         {
           "executionTime": 0,
@@ -28725,13 +28873,87 @@
           "dateDebut": null,
           "dateFin": null,
           "sectionConsultee": false,
-          "sections": [],
+          "sections": [
+            {
+              "executionTime": 0,
+              "dereferenced": false,
+              "id": "KALISCTA000005720618",
+              "cid": "KALISCTA000005720618",
+              "intOrdre": 42949,
+              "etat": "ABROGE",
+              "title": "Salaires et valeur du point au 1er juillet 2003",
+              "dateModif": null,
+              "dateDebut": "2003-06-18",
+              "dateFin": "2004-06-14",
+              "sectionConsultee": false,
+              "sections": [],
+              "articles": [
+                {
+                  "executionTime": 0,
+                  "dereferenced": false,
+                  "id": "KALIARTI000005842249",
+                  "cid": "KALIARTI000005842249",
+                  "intOrdre": 42949,
+                  "etat": "MODIFIE",
+                  "num": null,
+                  "path": "/KALISCTA000005720618/KALIARTI000005842249",
+                  "pathTitle": [
+                    "Salaires et valeur du point au 1er juillet 2003"
+                  ],
+                  "content": "Article 1er<p></p><p></p>   Conformément aux dispositions de l'article 3.4 de la convention collective nationale des entreprises d'installation sans fabrication, y compris entretien, réparation, dépannage, etc., de matériel aéraulique, thermique, frigorifique et connexes, le présent avenant fixe les salaires entrant dans son champ d'application.<p></p> Article 2<p></p><p></p>   Les emplois concernés sont ceux repris par le chapitre XI de la convention collective.<p></p> Article 3<p></p><p></p>   La grille des salaires minimaux conventionnels est réévaluée de 1,5 % par rapport à la grille du 1er juillet 2002.<p></p><p></p>   Cette nouvelle grille est applicable à compter du 1er juillet 2003.<p></p> Article 4<p></p><p></p>   La valeur du point à prendre en considération pour l'application de l'article 4.2 de la convention relatif à l'astreinte est fixée à 6,50 Euros à compter du 1er juillet 2003.<p></p> Article 5<p></p><p></p>   Conformément à l'article 3.6 de la convention collective nationale modifié par l'article 6 de l'avenant n° 24 du 16 juin 1999, la valeur à prendre en considération pour calculer l'assiette des primes d'ancienneté reste fixée à 4,94  Euros (avenant du 1er septembre 2001).<p></p><p></p>   Fait à Paris, le 18 juin 2003.<p></p> Grille des salaires au 1er juillet 2003<p></p><p></p> (1)   SALAIRE minimal garanti mensuel (base 151,667 heures)<p></p> (en euros)<p></p> (2)   SALAIRE minimal garanti mensuel (base 151,667 heures)<p></p> (en francs)<p></p> --------------------------------------------------------<p></p><TABLE><TR><TD>NIVEAU</TD><TD>ÉCHELON</TD><TD>COEFFICIENT</TD><TD>  (1)     </TD><TD>     (2)     </TD></TR><TR><TD>  I   </TD><TD>    A     </TD><TD>   176     </TD><TD> 1 191,96 </TD><TD>    7 818,75 </TD></TR><TR><TD></TD><TD>    B     </TD><TD>   181     </TD><TD> 1 195,00 </TD><TD>    7 838,69 </TD></TR><TR><TD></TD><TD>    C     </TD><TD>   186     </TD><TD> 1 198,05 </TD><TD>    7 858,69 </TD></TR><TR><TD></TD><TD>    A     </TD><TD>   195     </TD><TD> 1 201,09 </TD><TD>    7 878,63 </TD></TR><TR><TD>  II  </TD><TD>    B     </TD><TD>   205     </TD><TD> 1 204,14 </TD><TD>    7 898,64 </TD></TR><TR><TD></TD><TD>    C     </TD><TD>   210     </TD><TD> 1 207,18 </TD><TD>    7 918,58 </TD></TR><TR><TD></TD><TD>    A     </TD><TD>   225     </TD><TD> 1 256,21 </TD><TD>    8 240,20 </TD></TR><TR><TD>  III </TD><TD>    B     </TD><TD>   235     </TD><TD> 1 312,00 </TD><TD>    8 606,16 </TD></TR><TR><TD></TD><TD>    C     </TD><TD>   245     </TD><TD> 1 367,78 </TD><TD>    8 972,05 </TD></TR><TR><TD></TD><TD>    A     </TD><TD>   260     </TD><TD> 1 451,62 </TD><TD>    9 522,00 </TD></TR><TR><TD>  IV  </TD><TD>    B     </TD><TD>   280     </TD><TD> 1 563,18 </TD><TD>   10 253,79 </TD></TR><TR><TD></TD><TD>    C     </TD><TD>   300     </TD><TD> 1 674,90 </TD><TD>   10 986,62 </TD></TR><TR><TD></TD><TD>    A     </TD><TD>   320     </TD><TD> 1 780,08 </TD><TD>   11 676,56 </TD></TR><TR><TD>  V   </TD><TD>    B     </TD><TD>   340     </TD><TD> 1 891,49 </TD><TD>   12 407,36 </TD></TR><TR><TD></TD><TD>    C     </TD><TD>   365     </TD><TD> 2 030,45 </TD><TD>   13 318,88 </TD></TR></TABLE><p></p><TABLE><TR><TD></TD><TD>    A     </TD><TD>   390     </TD><TD> 2 169,55 </TD><TD>   14 231,32 </TD></TR><TR><TD>  VI  </TD><TD>    B     </TD><TD>   430     </TD><TD> 2 392,06 </TD><TD>   15 690,89 </TD></TR><TR><TD></TD><TD>    C     </TD><TD>   460     </TD><TD> 2 558,87 </TD><TD>   16 785,09 </TD></TR><TR><TD></TD><TD>    A     </TD><TD>   500     </TD><TD> 2 781,53 </TD><TD>   18 245,64 </TD></TR><TR><TD>  VII </TD><TD>    B     </TD><TD>   600     </TD><TD> 3 337,81 </TD><TD>   21 894,60 </TD></TR><TR><TD></TD><TD>    C     </TD><TD>   700     </TD><TD> 3 894,08 </TD><TD>   25 543,49 </TD></TR></TABLE><p></p> --------------------------------------------------------",
+                  "nota": null,
+                  "comporteLiens": false,
+                  "comporteLiensSP": false,
+                  "modificatorTitle": null,
+                  "modificatorCid": null,
+                  "modificatorDate": null,
+                  "articleVersion": "1.0",
+                  "type": null,
+                  "lstLienModification": [
+                    {
+                      "textCid": "",
+                      "textTitle": "Avenant n° 32 2003-06-18 BO conventions collectives 2003-32",
+                      "linkType": "CREATION",
+                      "linkOrientation": "source",
+                      "articleNum": "",
+                      "articleId": "",
+                      "natureText": "",
+                      "datePubliTexte": null,
+                      "dateSignaTexte": null,
+                      "dateDebutCible": null
+                    }
+                  ],
+                  "lstLienCitation": [],
+                  "conditionDiffere": null,
+                  "historique": null,
+                  "surtitre": "SALAIRES",
+                  "renvoi": null,
+                  "versionLabel": null,
+                  "infosComplementaires": null,
+                  "infosComplementairesHtml": null,
+                  "infosRestructurationBranche": null,
+                  "infosRestructurationBrancheHtml": null,
+                  "dateDebut": 1055894400000,
+                  "dateFin": 1087171200000,
+                  "notaSectionsAafficher": null,
+                  "multipleVersions": false
+                }
+              ],
+              "commentaire": null,
+              "renvoi": "",
+              "renvoiNum": "",
+              "notaHtml": null,
+              "notaSectionsAafficher": []
+            }
+          ],
           "articles": [],
           "commentaire": null,
           "renvoi": null,
           "renvoiNum": null,
           "notaHtml": null,
-          "notaSectionsAafficher": null
+          "notaSectionsAafficher": null,
+          "_texte_complet_recupere": true,
+          "_type_complement": "salaire"
         },
         {
           "executionTime": 0,
