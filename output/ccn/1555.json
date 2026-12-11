@@ -15684,13 +15684,87 @@
           "dateDebut": null,
           "dateFin": null,
           "sectionConsultee": false,
-          "sections": [],
+          "sections": [
+            {
+              "executionTime": 0,
+              "dereferenced": false,
+              "id": "KALISCTA000005693500",
+              "cid": "KALISCTA000005693500",
+              "intOrdre": 42949,
+              "etat": "ABROGE",
+              "title": "Salaires et barème servant de base de calcul à la prime d'ancienneté au 1er février 1997",
+              "dateModif": null,
+              "dateDebut": "1997-04-09",
+              "dateFin": "1999-07-01",
+              "sectionConsultee": false,
+              "sections": [],
+              "articles": [
+                {
+                  "executionTime": 0,
+                  "dereferenced": false,
+                  "id": "KALIARTI000005774921",
+                  "cid": "KALIARTI000005774921",
+                  "intOrdre": 42949,
+                  "etat": "ABROGE",
+                  "num": null,
+                  "path": "/KALISCTA000005693500/KALIARTI000005774921",
+                  "pathTitle": [
+                    "Salaires et barème servant de base de calcul à la prime d'ancienneté au 1er février 1997"
+                  ],
+                  "content": "Article 1er<p></p><p></p>   Les dispositions de l'accord du 9 janvier 1996 sont remplacées par les présentes dispositions :<p></p> Article 2<p></p><p></p>   A compter du 1er février 1997, en application de l'article 18 des dispositions générales de la convention collective nationale du 1er juin 1989, la valeur du point (appelée \" salaire horaire minimal professionnel de base \" dans ladite convention) est revalorisée de 2 % et se trouve ainsi fixée à 36,478 F.<p></p> Article 3<p></p><p></p>   A compter du 1er février 1997, la rémunération minimale mensuelle brute garantie, pour une durée de travail de 169 heures par mois, ne pourra être inférieure au chiffre résultant des formules suivantes, dans lesquelles K représente le coefficient hiérarchique tel que défini dans l'annexe \" Classifications et définitions des emplois \" de la convention collective susvisée :<p></p><p></p>   Au coefficient 120, la rémunération minimale est calculée en multipliant 36,478 par ledit coefficient et en ajoutant successivement trois indemnités dégressives :<p></p> RMMG K = K x 36,478 + 8,414 (350 - K) + 5,333 (160 - K) + 10,409 (130 - K)<p></p><p></p>   Du coefficient 130 au coefficient 150, les rémunérations minimales sont calculées en multipliant 36,478 par lesdits coefficients et en ajoutant deux indemnités dégressives :<p></p> RMMG K = K x 36,478 + 8,414 (350 - K) + 5,333 (160 - K)<p></p><p></p>   Du coefficient 160 au coefficient 330, les rémunérations minimales sont calculées en multipliant 36,478 par lesdits coefficients et en ajoutant une seule indemnité dégressive :<p></p> RMMG K = K x 36,478 + 8,414 (350 - K)<p></p><p></p>   Du coefficient 350 au coefficient 800, les rémunérations minimales sont calculées en multipliant 36,478 par lesdits coefficients, sans indemnité dégressive :<p></p> RMMG K = K x 36,478<p></p>Article 4<p></p><p></p>   A compter du 1er octobre 1997 et compte tenu de la négociation en cours sur la classification des emplois, en application de l'article 18 des dispositions générales de la convention collective nationale du 1er juin 1989, la valeur du point (appelée \" salaire horaire minimal professionnel de base \" dans ladite convention) est revalorisée de 1 % et se trouve ainsi fixée à 36,843 F.<p></p> Article 5<p></p><p></p>   A compter du 1er octobre 1997, la rémunération minimale mensuelle brute garantie, pour une durée de travail de 169 heures par mois, ne pourra être inférieure au chiffre résultant des formules suivantes, dans lesquelles K représente le coefficient hiérarchique tel que défini dans l'annexe \" Classifications et définitions des emplois \" de la convention collective susvisée :<p></p><p></p>   Au coefficient 120, la rémunération minimale est calculée en multipliant 36,843 par ledit coefficient et en ajoutant successivement trois indemnités dégressives :<p></p> RMMG K = K x 36,843 + 8,498 (350 - K) + 5,386 (160 - K) + 10,513 (130 - K)<p></p><p></p>   Du coefficient 130 au coefficient 150, les rémunérations minimales sont calculées en multipliant 36,843 par lesdits coefficients et en ajoutant deux indemnités dégressives :<p></p> RMMG K = K x 36,843 + 8,498 (350 - K) + 5,386 (160 - K)<p></p><p></p>   Du coefficient 160 au coefficient 330, les rémunérations minimales sont calculées en multipliant 36,843 par lesdits coefficients et en ajoutant une seule indemnité dégressive :<p></p> RMMG K = K x 36,843 + 8,498 (350 - K)<p></p><p></p>   Du coefficient 350 au coefficient 800, les rémunérations minimales sont calculées en multipliant 36,843 par lesdits coefficients, sans indemnité dégressive :<p></p> RMMG K = K x 36,843<p></p>Article 6<p></p><p></p>   Conformément aux dispositions de l'article 3 du présent accord, la rémunération minimale mensuelle garantie (RMMG) est la suivante, du coefficient 120 au coefficient 800 :<p></p><TABLE><TR><TD></TD><TD>RMMG et base de calcul  </TD></TR><TR><TD></TD><TD>de la prime d'ancienneté</TD></TR><TR><TD></TD><TD>  à/c     </TD><TD>   à/c       </TD></TR><TR><TD>Coef</TD><TD> 01-02-97 </TD><TD>  01-10-97   </TD></TR><TR><TD>120 </TD><TD>   6 630F </TD><TD>    6 696F   </TD></TR><TR><TD>130 </TD><TD>   6 753F </TD><TD>    6 821F   </TD></TR><TR><TD>140 </TD><TD>   6 981F </TD><TD>    7 050F   </TD></TR><TR><TD>150 </TD><TD>   7 208F </TD><TD>    7 280F   </TD></TR><TR><TD>160 </TD><TD>   7 435F </TD><TD>    7 510F   </TD></TR><TR><TD>175 </TD><TD>   7 856F </TD><TD>    7 935F   </TD></TR><TR><TD>190 </TD><TD>   8 277F </TD><TD>    8 360F   </TD></TR><TR><TD>205 </TD><TD>   8 698F </TD><TD>    8 785F   </TD></TR><TR><TD>210 </TD><TD>   8 838F </TD><TD>    8 927F   </TD></TR><TR><TD>220 </TD><TD>   9 119F </TD><TD>    9 210F   </TD></TR><TR><TD>230 </TD><TD>   9 400F </TD><TD>    9 494F   </TD></TR><TR><TD>250 </TD><TD>   9 961F </TD><TD>   10 061F   </TD></TR><TR><TD>280 </TD><TD>  10 803F </TD><TD>   10 911F   </TD></TR><TR><TD>300 </TD><TD>  11 364F </TD><TD>   11 478F   </TD></TR><TR><TD>330 </TD><TD>  12 206F </TD><TD>   12 328F   </TD></TR><TR><TD>350 </TD><TD>  12 767F </TD><TD>   12 895F   </TD></TR><TR><TD>380 </TD><TD>  13 862F </TD><TD>   14 000F   </TD></TR><TR><TD>400 </TD><TD>  14 591F </TD><TD>   14 737F   </TD></TR><TR><TD>450 </TD><TD>  16 415F </TD><TD>   16 579F   </TD></TR><TR><TD>500 </TD><TD>  18 239F </TD><TD>   18 422F   </TD></TR><TR><TD>600 </TD><TD>  21 887F </TD><TD>   22 106F   </TD></TR><TR><TD>700 </TD><TD>  25 535F </TD><TD>   25 790F   </TD></TR><TR><TD>800 </TD><TD>  29 182F </TD><TD>   29 474F   </TD></TR></TABLE><p></p><p></p>   Cette rémunération minimale mensuelle garantie est établie toutes primes comprises, dès lors qu'elles ont le caractère d'un salaire (constance, fixité et généralité) à l'exclusion des gratifications de caractère aléatoire ou temporaire, des sommes versées au titre de remboursement de frais, de la prime d'ancienneté, de la participation des employeurs au financement des transports publics urbains, des primes prévues par la convention collective nationale du 1er juin 1989.<p></p>   La rémunération minimale mensuelle garantie doit s'apprécier chaque mois.Article 5<p></p><p></p>   Les entreprises qui versent des rémunérations inférieures à celles qui résultent des dispositions du présent accord doivent obligatoirement les mettre en conformité avec celles-ci.<p></p> Article 6<p></p><p></p>   Le barème servant de base au calcul de la prime d'ancienneté résulte des mêmes formules de calcul que celles servant pour les rémunérations minimales mensuelles garanties (RMMG) visées aux articles 3 et 4 du présent accord.<p></p> Article 7<p></p><p></p>   La prime d'ancienneté sera calculée conformément à l'article 20 des dispositions générales de la convention collective.<p></p> Article 8<p></p><p></p>   Conformément aux articles L 132-10 et R 132-1 du code du travail, le présent accord sera déposé, en cinq exemplaires, à la direction départementale du travail et de l'emploi de Paris et remis au secrétariat-greffe du conseil de prud'hommes de Paris.<p></p> Article 9<p></p><p></p>   Les dispositions du présent accord feront l'objet d'une demande d'extension au ministère du travail, de l'emploi et de la formation professionnelle, dans les plus brefs délais.<p></p>",
+                  "nota": null,
+                  "comporteLiens": false,
+                  "comporteLiensSP": false,
+                  "modificatorTitle": null,
+                  "modificatorCid": null,
+                  "modificatorDate": null,
+                  "articleVersion": "1.0",
+                  "type": null,
+                  "lstLienModification": [
+                    {
+                      "textCid": "",
+                      "textTitle": "Accord 1997-04-09 BO conventions collectives 97-19, étendu par arrêté du 25 juin 1997 JORF 4 juillet 1997, à l'exclusion des entreprises de répartition pharmaceutique dont la fonction est définie par l'article R. 5106 du code de la santé publique",
+                      "linkType": "CREATION",
+                      "linkOrientation": "source",
+                      "articleNum": "",
+                      "articleId": "",
+                      "natureText": "",
+                      "datePubliTexte": null,
+                      "dateSignaTexte": null,
+                      "dateDebutCible": null
+                    }
+                  ],
+                  "lstLienCitation": [],
+                  "conditionDiffere": null,
+                  "historique": null,
+                  "surtitre": "SALAIRES",
+                  "renvoi": null,
+                  "versionLabel": null,
+                  "infosComplementaires": null,
+                  "infosComplementairesHtml": null,
+                  "infosRestructurationBranche": null,
+                  "infosRestructurationBrancheHtml": null,
+                  "dateDebut": 860544000000,
+                  "dateFin": 930787200000,
+                  "notaSectionsAafficher": null,
+                  "multipleVersions": false
+                }
+              ],
+              "commentaire": null,
+              "renvoi": "",
+              "renvoiNum": "",
+              "notaHtml": null,
+              "notaSectionsAafficher": []
+            }
+          ],
           "articles": [],
           "commentaire": null,
           "renvoi": null,
           "renvoiNum": null,
           "notaHtml": null,
-          "notaSectionsAafficher": null
+          "notaSectionsAafficher": null,
+          "_texte_complet_recupere": true,
+          "_type_complement": "salaire"
         },
         {
           "executionTime": 0,
@@ -15724,13 +15798,87 @@
           "dateDebut": null,
           "dateFin": null,
           "sectionConsultee": false,
-          "sections": [],
+          "sections": [
+            {
+              "executionTime": 0,
+              "dereferenced": false,
+              "id": "KALISCTA000005693503",
+              "cid": "KALISCTA000005693503",
+              "intOrdre": 42949,
+              "etat": "ABROGE",
+              "title": "Rémunérations minimales mensuelles garanties à compter du 1er janvier 1999",
+              "dateModif": null,
+              "dateDebut": "1999-07-01",
+              "dateFin": "2001-07-10",
+              "sectionConsultee": false,
+              "sections": [],
+              "articles": [
+                {
+                  "executionTime": 0,
+                  "dereferenced": false,
+                  "id": "KALIARTI000005774924",
+                  "cid": "KALIARTI000005774924",
+                  "intOrdre": 42949,
+                  "etat": "ABROGE",
+                  "num": null,
+                  "path": "/KALISCTA000005693503/KALIARTI000005774924",
+                  "pathTitle": [
+                    "Rémunérations minimales mensuelles garanties à compter du 1er janvier 1999"
+                  ],
+                  "content": "Article 1er<p></p><p></p>   Les dispositions de l'accord du 9 avril 1997 sont remplacées par les présentes dispositions.<p></p> Article 2<p></p><p></p>   A compter du 1er janvier 1999, en application de l'article 18 des dispositions générales de la convention collective nationale du 1er juin 1989, la valeur du point est revalorisée de 1 % et se trouve ainsi fixée à 37,211 F.<p></p> Article 3<p></p><p></p>   A compter du 1er janvier 1999, la rémunération minimale mensuelle brute garantie, pour une durée de travail de 169 heures par mois, ne pourra être inférieure au chiffre résultant des formules suivantes, dans lesquelles K représente le coefficient hiérarchique tel que défini dans l'annexe \" Classifications et définitions des emplois \" de la convention collective susvisée :<p></p><p></p>   Au coefficient 120, la rémunération minimale est calculée en multipliant 37,211 par ledit coefficient et en ajoutant successivement trois indemnités dégressives :<p></p> RMMG K = K x 37,211 + 8,583 (350 - K) + 5,440 (160 - K) + 10,618 (130 - K)<p></p><p></p>   Du coefficient 130 au coefficient 150, les rémunérations minimales sont calculées en multipliant 37,211 par lesdits coefficients et en ajoutant deux indemnités dégressives :<p></p> RMMG K = K x 37,211 + 8,583 (350 - K) + 5,440 (160 - K)<p></p><p></p>   Du coefficient 160 au coefficient 330, les rémunérations minimales sont calculées en multipliant 37,211 par lesdits coefficients et en ajoutant une seule indemnité dégressive :<p></p> RMMG K = K x 37,211 + 8,583 (350 - K)<p></p><p></p>   Du coefficient 350 au coefficient 800, les rémunérations minimales sont calculées en multipliant 37,211 par lesdits coefficients, sans indemnité dégressive :<p></p> RMMG K = K x 37,211<p></p>Article 4<p></p><p></p>   Conformément aux dispositions de l'article 3 du présent accord, la rémunération minimale mensuelle garantie (RMMG) est la suivante, du coefficient 120 au coefficient 800 :<p></p><p></p><p></p>   RÉMUNERATION MINIMALE MENSUELLE GARANTIE et base de calcul de la prime d'ancienneté à compter du 1er janvier 1999<p></p> (en francs)<p></p><TABLE><TR><TD>Coef.</TD><TD>   RMMG   </TD></TR><TR><TD> 120 </TD><TD> 6 763 (1)</TD></TR><TR><TD> 130 </TD><TD>  6 889   </TD></TR><TR><TD> 140 </TD><TD>  7 121   </TD></TR><TR><TD> 150 </TD><TD>  7 353   </TD></TR><TR><TD> 160 </TD><TD>  7 585   </TD></TR><TR><TD> 175 </TD><TD>  8 014   </TD></TR><TR><TD> 190 </TD><TD>  8 443   </TD></TR><TR><TD> 205 </TD><TD>  8 873   </TD></TR><TR><TD> 210 </TD><TD>  9 016   </TD></TR><TR><TD> 220 </TD><TD>  9 302   </TD></TR><TR><TD> 230 </TD><TD>  9 588   </TD></TR><TR><TD> 250 </TD><TD> 10 161   </TD></TR><TR><TD> 280 </TD><TD> 11 020   </TD></TR><TR><TD> 300 </TD><TD> 11 592   </TD></TR><TR><TD> 330 </TD><TD> 12 451   </TD></TR><TR><TD> 350 </TD><TD> 13 024   </TD></TR><TR><TD> 380 </TD><TD> 14 140   </TD></TR><TR><TD> 400 </TD><TD> 14 884   </TD></TR><TR><TD> 450 </TD><TD> 16 745   </TD></TR><TR><TD> 500 </TD><TD> 18 606   </TD></TR><TR><TD> 600 </TD><TD> 22 327   </TD></TR><TR><TD> 700 </TD><TD> 26 048   </TD></TR><TR><TD> 800 </TD><TD> 29 769   </TD></TR></TABLE><p></p><p></p>   (1) Il convient d'appliquer le SMIC en vigueur à la date concernée.<p></p>   Les éléments de rémunération à retenir pour établir la comparaison avec la RMMG sont, outre le salaire de base :<p></p><p></p>   - les avantages en nature ;<p></p><p></p>   - toutes les primes ayant un caractère d'un complément de salaire.<p></p><p></p>   En sont exclus :<p></p><p></p>   - les gratifications de caractère aléatoire, temporaire ou imprévisible ;<p></p><p></p>   - les sommes versées au titre de remboursement de frais ;<p></p><p></p>   - la prime d'ancienneté ;<p></p><p></p>   - les majorations pour heures supplémentaires ;<p></p><p></p>   - les sommes versées au titre de la participation et de l'intéressement ;<p></p><p></p>   - la prime de transport et la participation des employeurs au financement des transports publics urbains ;<p></p><p></p>   - les primes et indemnités prévues par la convention collective nationale du 1er juin 1989.<p></p><p></p>   La comparaison avec la RMMG doit être faite chaque mois.<p></p>Article 5<p></p><p></p>   Les entreprises qui versent des rémunérations inférieures à celles qui résultent des dispositions du présent accord doivent obligatoirement les mettre en conformité avec celles-ci.<p></p> Article 6<p></p><p></p>   Le barème servant de base au calcul de la prime d'ancienneté résulte des mêmes formules de calcul que celles servant pour les rémunérations minimales mensuelles garanties (RMMG) visées aux articles 3 et 4 du présent accord.<p></p> Article 7<p></p><p></p>   La prime d'ancienneté sera calculée conformément à l'article 20 des dispositions générales de la convention collective.<p></p> Article 8<p></p><p></p>   Pour des raisons pratiques, un délai de 3 mois à compter de la signature du présent accord est laissé aux entreprises pour mettre en oeuvre les dispositions qui précèdent sur les paies de leurs salariés.<p></p>",
+                  "nota": null,
+                  "comporteLiens": false,
+                  "comporteLiensSP": false,
+                  "modificatorTitle": null,
+                  "modificatorCid": null,
+                  "modificatorDate": null,
+                  "articleVersion": "1.0",
+                  "type": null,
+                  "lstLienModification": [
+                    {
+                      "textCid": "",
+                      "textTitle": "Accord 1999-07-01 BO conventions collectives 99-30 étendu par arrêté du 19 octobre 1999 JORF 30 octobre 1999 à l'exception des entreprises de répartition pharmaceutique dont la fonction est définie par l'article R 5106 du code de la santé publique",
+                      "linkType": "CREATION",
+                      "linkOrientation": "source",
+                      "articleNum": "",
+                      "articleId": "",
+                      "natureText": "",
+                      "datePubliTexte": null,
+                      "dateSignaTexte": null,
+                      "dateDebutCible": null
+                    }
+                  ],
+                  "lstLienCitation": [],
+                  "conditionDiffere": null,
+                  "historique": null,
+                  "surtitre": "SALAIRES",
+                  "renvoi": null,
+                  "versionLabel": null,
+                  "infosComplementaires": null,
+                  "infosComplementairesHtml": null,
+                  "infosRestructurationBranche": null,
+                  "infosRestructurationBrancheHtml": null,
+                  "dateDebut": 930787200000,
+                  "dateFin": 994723200000,
+                  "notaSectionsAafficher": null,
+                  "multipleVersions": false
+                }
+              ],
+              "commentaire": null,
+              "renvoi": "",
+              "renvoiNum": "",
+              "notaHtml": null,
+              "notaSectionsAafficher": []
+            }
+          ],
           "articles": [],
           "commentaire": null,
           "renvoi": null,
           "renvoiNum": null,
           "notaHtml": null,
-          "notaSectionsAafficher": null
+          "notaSectionsAafficher": null,
+          "_texte_complet_recupere": true,
+          "_type_complement": "salaire"
         },
         {
           "executionTime": 0,
@@ -15744,13 +15892,87 @@
           "dateDebut": null,
           "dateFin": null,
           "sectionConsultee": false,
-          "sections": [],
+          "sections": [
+            {
+              "executionTime": 0,
+              "dereferenced": false,
+              "id": "KALISCTA000005693504",
+              "cid": "KALISCTA000005693504",
+              "intOrdre": 42949,
+              "etat": "ABROGE",
+              "title": "Rémunérations minimales mensuelles garanties à compter du 1er janvier 2001",
+              "dateModif": null,
+              "dateDebut": "2001-06-20",
+              "dateFin": "2005-01-06",
+              "sectionConsultee": false,
+              "sections": [],
+              "articles": [
+                {
+                  "executionTime": 0,
+                  "dereferenced": false,
+                  "id": "KALIARTI000005774925",
+                  "cid": "KALIARTI000005774925",
+                  "intOrdre": 42949,
+                  "etat": "ABROGE",
+                  "num": null,
+                  "path": "/KALISCTA000005693504/KALIARTI000005774925",
+                  "pathTitle": [
+                    "Rémunérations minimales mensuelles garanties à compter du 1er janvier 2001"
+                  ],
+                  "content": "<p></p>   Préambule<p></p><p></p>   La grille des salaires minima conventionnels pour 151,67 heures s'applique aux entreprises de plus de 20 salariés assujetties à la nouvelle durée légale du travail (art. 2 du présent accord).<p></p><p></p>   La grille de salaires minima conventionnels pour 169 heures s'applique aux entreprises de 20 salariés et moins (art. 3, tableau 5).<p></p><p></p>   A compter du 1er janvier 2002 et sauf modifications législatives ou réglementaires, ces entreprises seront soumises à la nouvelle durée légale du travail. De ce fait, elles appliqueront la grille pour 151,67 heures figurant au tableau 6 de l'article 3, ainsi que les grilles suivantes qui figurent à l'article 3.<p></p><p></p>   La volonté des partenaires sociaux est d'aboutir à terme, à un alignement de la grille de salaires minima conventionnels prévue pour 151,67 heures sur la grille de salaires minima conventionnels pour 169 heures.<p></p><p></p>   Les présentes grilles de salaires minima seront adaptées à l'horaire de travail effectif auquel sont soumis les salariés.<p></p> Article 1er<p></p><p></p>   Les dispositions de l'accord \" Salaires \" du 1er juillet 1999 sont remplacées par les présentes dispositions.<p></p> (Voir tableaux pages suivantes.)    Article 2<p></p> Entreprises de plus de 20 salariés<p></p> assujetties à la nouvelle durée légale du travail<p></p><p></p>   1. A compter du 1er janvier 2001, les rémunérations minimales mensuelles garanties (RMMG) brutes conventionnelles et les rémunérations annuelles garanties (RAG) brutes conventionnelles pour 151,67 heures de travail par mois, sont revalorisées de 4 % du niveau 1 à 12, comme suit :<p></p> TABLEAU 1<p></p> Salaires minima pour 151,67 heures par mois au 1er janvier 2001<p></p>  ----------------------------------------------------------------<p></p><TABLE><TR><TD></TD><TD></TD><TD>     RMMG   </TD><TD>     RMMG   </TD><TD>    RAG     </TD><TD>     RAG      </TD></TR><TR><TD></TD><TD>NIVEAU  </TD><TD> (en francs)</TD><TD>  (en euros)</TD><TD> (en francs)</TD><TD> (en euros)   </TD></TR><TR><TD></TD><TD></TD><TD>     (1)    </TD><TD>     (1)    </TD><TD>    (2)     </TD><TD>     (2)      </TD></TR><TR><TD></TD><TD>   1    </TD><TD>  6 675 (1) </TD><TD>1 017,60 (1)</TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   2    </TD><TD>  7 002     </TD><TD>1 067,45    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   3    </TD><TD>  7 749     </TD><TD>1 181,33    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   4    </TD><TD>  8 682     </TD><TD>1 323,56    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   5    </TD><TD>  9 803     </TD><TD>1 494,46    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   6    </TD><TD> 11 110     </TD><TD>1 693,71    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   7    </TD><TD> 12 137     </TD><TD>1 850,27    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   8    </TD><TD></TD><TD></TD><TD>  183 172   </TD><TD>    27 924    </TD></TR><TR><TD></TD><TD>   9    </TD><TD></TD><TD></TD><TD>  215 848   </TD><TD>    32 906    </TD></TR><TR><TD></TD><TD>  10    </TD><TD></TD><TD></TD><TD>  253 192   </TD><TD>    38 599    </TD></TR><TR><TD></TD><TD>  11    </TD><TD></TD><TD></TD><TD>  295 204   </TD><TD>    45 004    </TD></TR><TR><TD></TD><TD>  12    </TD><TD></TD><TD></TD><TD>  341 884   </TD><TD>    52 120    </TD></TR></TABLE><p></p><TABLE><TR><TD></TD><TD>(1) Voir article 5.1.                                         </TD></TR><TR><TD></TD><TD>(2) Voir article 5.2.                                         </TD></TR><TR><TD></TD><TD>(1) Sous réserve de l'application de la garantie de           </TD></TR><TR><TD></TD><TD>rémunération prévue par la loi du 19 janvier 2000.            </TD></TR></TABLE><p></p>  ----------------------------------------------------------------<p></p><p></p>   2. A compter du 1er juillet 2001, les RMMG et les RAG brutes conventionnelles pour 151,67 heures de travail par mois sont revalorisées de 4 % du niveau 1 à 12. Les montants sont récapitulés dans le tableau ci-dessous :<p></p> TABLEAU 2<p></p> Salaires minima pour 151,67 heures par mois au 1er juillet 2001<p></p><p></p>  ----------------------------------------------------------------<p></p><TABLE><TR><TD></TD><TD></TD><TD>     RMMG   </TD><TD>     RMMG   </TD><TD>    RAG     </TD><TD>     RAG      </TD></TR><TR><TD></TD><TD> NIVEAU </TD><TD> (en francs)</TD><TD>  (en euros)</TD><TD> (en francs)</TD><TD> (en euros)   </TD></TR><TR><TD></TD><TD></TD><TD>     (1)    </TD><TD>     (1)    </TD><TD>    (2)     </TD><TD>     (2)      </TD></TR><TR><TD></TD><TD>    1   </TD><TD>  6 942 (1) </TD><TD>1 058,30 (1)</TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>    2   </TD><TD>  7 282     </TD><TD>1 110,13    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>    3   </TD><TD>  8 059     </TD><TD>1 228,59    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>    4   </TD><TD>  9 030     </TD><TD>1 376,61    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>    5   </TD><TD> 10 195     </TD><TD>1 554,22    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>    6   </TD><TD> 11 554     </TD><TD>1 761,40    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>    7   </TD><TD> 12 622     </TD><TD>1 924,21    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>    8   </TD><TD></TD><TD></TD><TD>   190 499  </TD><TD>    29 041    </TD></TR><TR><TD></TD><TD>    9   </TD><TD></TD><TD></TD><TD>   224 482  </TD><TD>    34 222    </TD></TR><TR><TD></TD><TD>   10   </TD><TD></TD><TD></TD><TD>   263 320  </TD><TD>    40 143    </TD></TR><TR><TD></TD><TD>   11   </TD><TD></TD><TD></TD><TD>   307 012  </TD><TD>    46 804    </TD></TR><TR><TD></TD><TD>   12   </TD><TD></TD><TD></TD><TD>   355 559  </TD><TD>    54 205    </TD></TR><TR><TD></TD><TD>(1) Voir article 5.1.                                         </TD></TR><TR><TD></TD><TD>(2) Voir article 5.2.                                         </TD></TR><TR><TD></TD><TD>(1) Sous réserve de l'application de la garantie de           </TD></TR><TR><TD></TD><TD>rémunération prévue par la loi du 19 janvier 2000.            </TD></TR></TABLE><p></p>  ----------------------------------------------------------------<p></p>   3. A compter du 1er janvier 2002, les RMMG et les RAG brutes conventionnelles pour 151,67 heures de travail par mois sont revalorisées de 4 % du niveau 1 à 12, comme suit : TABLEAU 3 Salaires minima pour 151,67 heures par mois au 1er janvier 2002<p></p>  ----------------------------------------------------------------<p></p><TABLE><TR><TD></TD><TD></TD><TD>     RMMG   </TD><TD>     RMMG   </TD><TD>    RAG     </TD><TD>     RAG      </TD></TR><TR><TD></TD><TD> NIVEAU </TD><TD> (en francs)</TD><TD>  (en euros)</TD><TD> (en francs)</TD><TD> (en euros)   </TD></TR><TR><TD></TD><TD></TD><TD>     (1)    </TD><TD>     (1)    </TD><TD>    (2)     </TD><TD>     (2)      </TD></TR><TR><TD></TD><TD>    1   </TD><TD>   7 220 (1)</TD><TD>1 100,68 (1)</TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>    2   </TD><TD>   7 573    </TD><TD>1 154,50    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>    3   </TD><TD>   8 381    </TD><TD>1 277,68    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>    4   </TD><TD>   9 391    </TD><TD>1 431,65    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>    5   </TD><TD>  10 603    </TD><TD>1 616,42    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>    6   </TD><TD>  12 016    </TD><TD>1 831,83    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>    7   </TD><TD>  13 127    </TD><TD>2 001,20    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>    8   </TD><TD></TD><TD></TD><TD>   198 120  </TD><TD>     30 203   </TD></TR><TR><TD></TD><TD>    9   </TD><TD></TD><TD></TD><TD>   233 462  </TD><TD>     35 591   </TD></TR><TR><TD></TD><TD>   10   </TD><TD></TD><TD></TD><TD>   273 853  </TD><TD>     41 749   </TD></TR><TR><TD></TD><TD>   11   </TD><TD></TD><TD></TD><TD>   319 293  </TD><TD>     48 676   </TD></TR><TR><TD></TD><TD>   12   </TD><TD></TD><TD></TD><TD>   369 783  </TD><TD>     56 373   </TD></TR><TR><TD></TD><TD>(1) Voir article 5.1.                                         </TD></TR><TR><TD></TD><TD>(2) Voir article 5.2.                                         </TD></TR><TR><TD></TD><TD>(1) Sous réserve de l'application de la garantie de           </TD></TR><TR><TD></TD><TD>rémunération prévue par la loi du 19 janvier 2000.            </TD></TR></TABLE><p></p>  ----------------------------------------------------------------<p></p><p></p>   A compter du 1er juillet 2002, les RMMG et les RAG brutes conventionnelles pour 151,67 heures de travail par mois sont revalorisées de 1 % du niveau 1 à 12. Les montants sont récapitulés dans le tableau ci-dessous :<p></p> TABLEAU 4<p></p> Salaires minima pour 151,67 heures par mois au 1er juillet 2002<p></p><p></p>  ----------------------------------------------------------------<p></p><TABLE><TR><TD></TD><TD></TD><TD>     RMMG   </TD><TD>     RMMG   </TD><TD>    RAG     </TD><TD>     RAG      </TD></TR><TR><TD></TD><TD> NIVEAU </TD><TD> (en francs)</TD><TD>  (en euros)</TD><TD> (en francs)</TD><TD> (en euros)   </TD></TR><TR><TD></TD><TD></TD><TD>     (1)    </TD><TD>     (1)    </TD><TD>    (2)     </TD><TD>     (2)      </TD></TR><TR><TD></TD><TD>   1    </TD><TD>  7 292 (1) </TD><TD>1 111,66 (1)</TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   2    </TD><TD>  7 649     </TD><TD>1 166,08    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   3    </TD><TD>  8 465     </TD><TD>1 290,48    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   4    </TD><TD>  9 485     </TD><TD>1 445,98    </TD><TD></TD><TD></TD></TR></TABLE><p></p><TABLE><TR><TD>   5    </TD><TD> 10 709     </TD><TD>1 632,58    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   6    </TD><TD> 12 137     </TD><TD>1 850,27    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   7    </TD><TD> 13 258     </TD><TD>2 021,17    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   8    </TD><TD></TD><TD></TD><TD>    200 100 </TD><TD>    30 505    </TD></TR><TR><TD></TD><TD>   9    </TD><TD></TD><TD></TD><TD>    235 796 </TD><TD>    35 947    </TD></TR><TR><TD></TD><TD>  10    </TD><TD></TD><TD></TD><TD>    276 591 </TD><TD>    42 166    </TD></TR><TR><TD></TD><TD>  11    </TD><TD></TD><TD></TD><TD>    322 485 </TD><TD>    49 163    </TD></TR><TR><TD></TD><TD>  12    </TD><TD></TD><TD></TD><TD>    373 479 </TD><TD>    56 937    </TD></TR><TR><TD></TD><TD>(1) Voir article 5.1.                                         </TD></TR><TR><TD></TD><TD>(2) Voir article 5.2.                                         </TD></TR><TR><TD></TD><TD>(1) Sous réserve de l'application de la garantie de           </TD></TR><TR><TD></TD><TD>rémunération prévue par la loi du 19 janvier 2000.            </TD></TR></TABLE><p></p>  ----------------------------------------------------------------<p></p><p></p>   2.1. Exceptionnellement, les entreprises visées à l'article 2 du présent accord qui n'auraient pas encore signé d'accord de réduction du temps de travail pourront bénéficier, à titre dérogatoire, d'un délai jusqu'au 31 décembre 2001, pour appliquer les revalorisations de janvier et de juillet 2001 de la grille de salaires minima conventionnels pour 151,67 heures de travail par mois.<p></p> Article 3<p></p> Entreprises de 20 salariés et moins<p></p><p></p>   1. A compter du 1er février 2001, RMMG et les RAG brutes conventionnelles pour 169 heures de travail mensuel sont revalorisées de 1 % du niveau 1 à 12. Les montants sont récapitulés dans le tableau ci-dessous :<p></p> TABLEAU 5<p></p> Salaires minima pour 169 heures par mois au 1er février 2001<p></p><p></p>  ----------------------------------------------------------------<p></p><TABLE><TR><TD></TD><TD></TD><TD>     RMMG   </TD><TD>     RMMG   </TD><TD>    RAG     </TD><TD>     RAG      </TD></TR><TR><TD></TD><TD> NIVEAU </TD><TD> (en francs)</TD><TD>  (en euros)</TD><TD> (en francs)</TD><TD> (en euros)   </TD></TR><TR><TD></TD><TD></TD><TD>     (1)    </TD><TD>     (1)    </TD><TD>    (2)     </TD><TD>     (2)      </TD></TR><TR><TD></TD><TD>   1    </TD><TD>    7 222   </TD><TD>  1 100,99  </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   2    </TD><TD>    7 575   </TD><TD>  1 154,80  </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   3    </TD><TD>    8 383   </TD><TD>  1 277,98  </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   4    </TD><TD>    9 393   </TD><TD>  1 431,95  </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   5    </TD><TD>   10 605   </TD><TD>  1 616,72  </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   6    </TD><TD>   12 019   </TD><TD>  1 832,28  </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   7    </TD><TD>   13 130   </TD><TD>  2 001,66  </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   8    </TD><TD></TD><TD></TD><TD>   198 162  </TD><TD>    30 210    </TD></TR><TR><TD></TD><TD>   9    </TD><TD></TD><TD></TD><TD>   233 512  </TD><TD>    35 599    </TD></TR><TR><TD></TD><TD>  10    </TD><TD></TD><TD></TD><TD>   273 912  </TD><TD>    41 758    </TD></TR><TR><TD></TD><TD>  11    </TD><TD></TD><TD></TD><TD>   319 362  </TD><TD>    48 686    </TD></TR><TR><TD></TD><TD>  12    </TD><TD></TD><TD></TD><TD>   369 862  </TD><TD>    56 385    </TD></TR><TR><TD></TD><TD>(1) Voir article 5.1.                                         </TD></TR><TR><TD></TD><TD>(2) Voir article 5.2.                                         </TD></TR></TABLE><p></p> ----------------------------------------------------------------<p></p><p></p>   2. A compter du 1er janvier 2002, les RMMG et les RAG brutes conventionnelles pour 151,67 heures de travail par mois sont revalorisées de 3 % du niveau 1 à 12. Les montants sont récapitulés dans le tableau ci-dessous :<p></p> TABLEAU 6<p></p> Salaires minima pour 151,67 heures par mois au 1er janvier 2002<p></p><p></p>  ----------------------------------------------------------------<p></p><TABLE><TR><TD></TD><TD></TD><TD>     RMMG   </TD><TD>     RMMG   </TD><TD>    RAG     </TD><TD>     RAG      </TD></TR><TR><TD></TD><TD> NIVEAU </TD><TD> (en francs)</TD><TD>  (en euros)</TD><TD> (en francs)</TD><TD> (en euros)   </TD></TR><TR><TD></TD><TD></TD><TD>     (1)    </TD><TD>     (1)    </TD><TD>    (2)     </TD><TD>     (2)      </TD></TR><TR><TD></TD><TD>   1    </TD><TD>   6 675 (1)</TD><TD>1 017,60 (1)</TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   2    </TD><TD>   7 002    </TD><TD>1 067,45    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   3    </TD><TD>   7 749    </TD><TD>1 181,33    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   4    </TD><TD>   8 682    </TD><TD>1 323,56    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   5    </TD><TD>   9 803    </TD><TD>1 494,46    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   6    </TD><TD>  11 110    </TD><TD>1 693,71    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   7    </TD><TD>  12 137    </TD><TD>1 850,27    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   8    </TD><TD></TD><TD></TD><TD>   183 172  </TD><TD>    27 924    </TD></TR><TR><TD></TD><TD>   9    </TD><TD></TD><TD></TD><TD>   215 848  </TD><TD>    32 906    </TD></TR><TR><TD></TD><TD>  10    </TD><TD></TD><TD></TD><TD>   253 192  </TD><TD>    38 599    </TD></TR><TR><TD></TD><TD>  11    </TD><TD></TD><TD></TD><TD>   295 204  </TD><TD>    45 004    </TD></TR><TR><TD></TD><TD>  12    </TD><TD></TD><TD></TD><TD>   341 884  </TD><TD>    52 120    </TD></TR><TR><TD></TD><TD>(1) Voir article 5.1.                                         </TD></TR><TR><TD></TD><TD>(2) Voir article 5.2.                                         </TD></TR><TR><TD></TD><TD>(1) Sous réserve de l'application de la garantie de           </TD></TR><TR><TD></TD><TD>rémunération prévue par la loi du 19 janvier 2000.            </TD></TR></TABLE><p></p>  ----------------------------------------------------------------<p></p><p></p>   3. A compter du 1er juillet 2002, les RMMG et les RAG brutes conventionnelles pour 151,67 heures de travail par mois sont revalorisées de 4 % du niveau 1 à 12. Les montants sont récapitulés dans le tableau ci-dessous :<p></p> TABLEAU 7<p></p> Salaires minima pour 151,67 heures par mois au 1er juillet 2002<p></p><p></p>  ----------------------------------------------------------------<p></p><TABLE><TR><TD></TD><TD></TD><TD>     RMMG   </TD><TD>     RMMG   </TD><TD>    RAG     </TD><TD>     RAG      </TD></TR><TR><TD></TD><TD> NIVEAU </TD><TD> (en francs)</TD><TD>  (en euros)</TD><TD> (en francs)</TD><TD> (en euros)   </TD></TR><TR><TD></TD><TD></TD><TD>     (1)    </TD><TD>     (1)    </TD><TD>    (2)     </TD><TD>     (2)      </TD></TR><TR><TD></TD><TD>    1   </TD><TD>   6 942 (1)</TD><TD>1 058,30 (1)</TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>    2   </TD><TD>   7 282    </TD><TD>1 110,13    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>    3   </TD><TD>   8 059    </TD><TD>1 228,59    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>    4   </TD><TD>   9 030    </TD><TD>1 376,61    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>    5   </TD><TD>  10 195    </TD><TD>1 554,22    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>    6   </TD><TD>  11 554    </TD><TD>1 761,40    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>    7   </TD><TD>  12 622    </TD><TD>1 924,21    </TD><TD></TD><TD></TD></TR></TABLE><p></p><TABLE><TR><TD>    8   </TD><TD></TD><TD></TD><TD>   190 499  </TD><TD>   29 041     </TD></TR><TR><TD></TD><TD>    9   </TD><TD></TD><TD></TD><TD>   224 482  </TD><TD>   34 222     </TD></TR><TR><TD></TD><TD>   10   </TD><TD></TD><TD></TD><TD>   263 320  </TD><TD>   40 143     </TD></TR><TR><TD></TD><TD>   11   </TD><TD></TD><TD></TD><TD>   307 012  </TD><TD>   46 804     </TD></TR><TR><TD></TD><TD>   12   </TD><TD></TD><TD></TD><TD>   355 559  </TD><TD>   54 205     </TD></TR><TR><TD></TD><TD>(1) Voir article 5.1.                                         </TD></TR><TR><TD></TD><TD>(2) Voir article 5.2.                                         </TD></TR><TR><TD></TD><TD>(1) Sous réserve de l'application de la garantie de           </TD></TR><TR><TD></TD><TD>rémunération prévue par la loi du 19 janvier 2000.            </TD></TR></TABLE><p></p>  ----------------------------------------------------------------<p></p><p></p>   4. A compter du 1er janvier 2003, les RMMG et les RAG brutes conventionnelles pour 151,67 heures de travail par mois sont revalorisées de 4 % du niveau 1 à 12. Les montants sont récapitulés dans le tableau ci-dessous :<p></p> TABLEAU 8<p></p> Salaires minima pour 151,67 heures par mois au 1er janvier 2003<p></p>  ----------------------------------------------------------------<p></p><TABLE><TR><TD></TD><TD></TD><TD>     RMMG   </TD><TD>     RMMG   </TD><TD>    RAG     </TD><TD>     RAG      </TD></TR><TR><TD></TD><TD> NIVEAU </TD><TD> (en francs)</TD><TD>  (en euros)</TD><TD> (en francs)</TD><TD> (en euros)   </TD></TR><TR><TD></TD><TD></TD><TD>     (1)    </TD><TD>     (1)    </TD><TD>    (2)     </TD><TD>     (2)      </TD></TR><TR><TD></TD><TD>   1    </TD><TD>  7 220 (1) </TD><TD>1 100,68 (1)</TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   2    </TD><TD>  7 573     </TD><TD>1 154,50    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   3    </TD><TD>  8 381     </TD><TD>1 277,68    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   4    </TD><TD>  9 391     </TD><TD>1 431,65    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   5    </TD><TD> 10 603     </TD><TD>1 616,42    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   6    </TD><TD> 12 016     </TD><TD>1 831,83    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   7    </TD><TD> 13 127     </TD><TD>2 001,20    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   8    </TD><TD></TD><TD></TD><TD>   198 120  </TD><TD>    30 203    </TD></TR><TR><TD></TD><TD>   9    </TD><TD></TD><TD></TD><TD>   233 462  </TD><TD>    35 591    </TD></TR><TR><TD></TD><TD>  10    </TD><TD></TD><TD></TD><TD>   273 853  </TD><TD>    41 749    </TD></TR><TR><TD></TD><TD>  11    </TD><TD></TD><TD></TD><TD>   319 293  </TD><TD>    48 676    </TD></TR><TR><TD></TD><TD>  12    </TD><TD></TD><TD></TD><TD>   369 783  </TD><TD>    56 373    </TD></TR><TR><TD></TD><TD>(1) Voir article 5.1.                                         </TD></TR><TR><TD></TD><TD>(2) Voir article 5.2.                                         </TD></TR><TR><TD></TD><TD>(1) Sous réserve de l'application de la garantie de           </TD></TR><TR><TD></TD><TD>rémunération prévue par la loi du 19 janvier 2000.            </TD></TR></TABLE><p></p>  ----------------------------------------------------------------<p></p>   5. A compter du 1er juillet 2003, les RMMG et les RAG brutes conventionnelles pour 151,67 heures de travail par mois sont revalorisées de 1 % du niveau 1 à 12. Les montants sont récapitulés dans le tableau ci-dessous : TABLEAU 9Salaires minima pour 151,67 heures par mois au 1er janvier 2003<p></p><p></p>  ----------------------------------------------------------------<p></p><TABLE><TR><TD></TD><TD></TD><TD>     RMMG   </TD><TD>     RMMG   </TD><TD>    RAG     </TD><TD>     RAG      </TD></TR><TR><TD></TD><TD> NIVEAU </TD><TD> (en francs)</TD><TD>  (en euros)</TD><TD> (en francs)</TD><TD> (en euros)   </TD></TR><TR><TD></TD><TD></TD><TD>     (1)    </TD><TD>     (1)    </TD><TD>    (2)     </TD><TD>     (2)      </TD></TR><TR><TD></TD><TD>   1    </TD><TD>   7 292 (1)</TD><TD>1 111,66 (1)</TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   2    </TD><TD>   7 649    </TD><TD>1 166,08    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   3    </TD><TD>   8 465    </TD><TD>1 290,48    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   4    </TD><TD>   9 485    </TD><TD>1 445,98    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   5    </TD><TD>  10 709    </TD><TD>1 632,58    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   6    </TD><TD>  12 137    </TD><TD>1 850,27    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   7    </TD><TD>  13 258    </TD><TD>2 021,17    </TD><TD></TD><TD></TD></TR><TR><TD></TD><TD>   8    </TD><TD></TD><TD></TD><TD>   200 100  </TD><TD>    30 505    </TD></TR><TR><TD></TD><TD>   9    </TD><TD></TD><TD></TD><TD>   235 796  </TD><TD>    35 947    </TD></TR><TR><TD></TD><TD>  10    </TD><TD></TD><TD></TD><TD>   276 591  </TD><TD>    42 166    </TD></TR><TR><TD></TD><TD>  11    </TD><TD></TD><TD></TD><TD>   322 485  </TD><TD>    49 163    </TD></TR><TR><TD></TD><TD>  12    </TD><TD></TD><TD></TD><TD>   373 479  </TD><TD>    56 937    </TD></TR></TABLE><p></p><TABLE><TR><TD></TD><TD>(1) Voir article 5.1.                                         </TD></TR><TR><TD></TD><TD>(2) Voir article 5.2.                                         </TD></TR><TR><TD></TD><TD>(1) Sous réserve de l'application de la garantie de           </TD></TR><TR><TD></TD><TD>rémunération prévue par la loi du 19 janvier 2000.            </TD></TR></TABLE><p></p>  ----------------------------------------------------------------<p></p><p></p>   3.1. Afin de faciliter la réduction du temps de travail dans les petites entreprises de 20 salariés et moins, les sociétés qui n'auraient pas encore signé d'accord collectif de réduction du temps de travail pourront bénéficier, à titre dérogatoire, d'un délai exceptionnel jusqu'au 31 décembre 2002, pour appliquer les revalorisations de janvier et de juillet 2002 de la grille de salaires minima conventionnels pour 151,67 heures de travail par mois.<p></p> Article 4<p></p> Entreprises sous le régime de l'ancienne classification<p></p> (période transitoire)<p></p><p></p>   1. A compter du 1er février 2001, les rémunérations minimales mensuelles garanties (RMMG) conventionnelles brutes de l'ancienne classification, pour une durée de travail de 169 heures par mois, sont revalorisées de 1 % des coefficients 120 à 800, comme suit :<p></p> TABLEAU 10<p></p> Salaires minima pour 169 heures par mois au 1er février 2001<p></p> -----------------------------------------------------------<p></p><TABLE><TR><TD></TD><TD>                RMMG             </TD></TR><TR><TD>     COEFFICIENT       </TD><TD>          et base de calcul      </TD></TR><TR><TD></TD><TD>      de la prime d'ancienneté   </TD></TR><TR><TD></TD><TD>             (en francs)         </TD></TR><TR><TD>        120            </TD><TD>                6 831 (1)        </TD></TR><TR><TD>        130            </TD><TD>                6 958 (1)        </TD></TR><TR><TD>        140            </TD><TD>                7 192            </TD></TR><TR><TD>        150            </TD><TD>                7 426            </TD></TR><TR><TD>        160            </TD><TD>                7 660            </TD></TR><TR><TD>        175            </TD><TD>                8 094            </TD></TR><TR><TD>        190            </TD><TD>                8 528            </TD></TR><TR><TD>        205            </TD><TD>                8 961            </TD></TR></TABLE><p></p><TABLE><TR><TD>        210            </TD><TD>                9 106            </TD></TR><TR><TD>        220            </TD><TD>                9 395            </TD></TR><TR><TD>        230            </TD><TD>                9 684            </TD></TR><TR><TD>        250            </TD><TD>               10 263            </TD></TR><TR><TD>        280            </TD><TD>               11 130            </TD></TR><TR><TD>        300            </TD><TD>               11 708            </TD></TR><TR><TD>        330            </TD><TD>               12 576            </TD></TR><TR><TD>        350            </TD><TD>               13 154            </TD></TR><TR><TD>        380            </TD><TD>               14 282            </TD></TR><TR><TD>        400            </TD><TD>               15 033            </TD></TR><TR><TD>        450            </TD><TD>               16 912            </TD></TR><TR><TD>        500            </TD><TD>               18 792            </TD></TR><TR><TD>        600            </TD><TD>               22 550            </TD></TR><TR><TD>        700            </TD><TD>               26 308            </TD></TR><TR><TD>        800            </TD><TD>               30 066            </TD></TR><TR><TD> (1) Sous réserve de l'application du SMIC en vigueur    </TD></TR><TR><TD> à la date concernée.                                    </TD></TR></TABLE><p></p> -----------------------------------------------------------<p></p>   2. Dès la mise en place de la nouvelle classification issue de l'accord du 1er juillet 1999 dans l'entreprise, la grille de RMMG et de RAG liée à la nouvelle classification s'appliquera avec un effet rétroactif au 1er janvier 2001. Article 5<p></p>   1. La rémunération minimale mensuelle garantie (RMMG) conventionnelle sert également de base de calcul pour la prime d'ancienneté pour les niveaux 1 à 7 de la nouvelle classification.<p></p>   Les éléments de rémunération à retenir pour établir la comparaison avec la RMMG sont, outre le salaire de base et le complément différentiel de salaire ou IRTT :<p></p>   - les avantages en nature ;<p></p>   - toutes les primes ayant le caractère d'un complément de salaire.<p></p>   En sont exclues :<p></p>   - les gratifications de caractère aléatoire, temporaire ou imprévisible ;<p></p>   - les sommes versées au titre de remboursement de frais ;<p></p>   - la prime d'ancienneté ;<p></p>   - les majorations pour heures supplémentaires ;<p></p>   - les sommes versées au titre de la participation et de l'intéressement ;<p></p>   - la prime de transport et la participation des employeurs au financement des transports publics urbains ;<p></p>   - les primes et indemnités prévues par la CCN du 1er juin 1989.<p></p>   La comparaison avec la RMMG doit être faite chaque mois.<p></p>   2. Les éléments de rémunération à retenir pour établir la comparaison avec la RAG sont, outre le salaire de base et le complément différentiel de salaire ou IRTT :<p></p>   - les avantages en nature ;<p></p><p></p>   - la prime d'ancienneté ;<p></p><p></p>   - toutes les primes ayant le caractère d'un complément de salaire.<p></p><p></p>   En sont exclues :<p></p><p></p>   - les gratifications de caractère aléatoire, temporaire ou imprévisible ;<p></p><p></p>   - les sommes versées au titre de remboursement de frais ;<p></p><p></p>   - les majorations pour heures supplémentaires ;<p></p><p></p>   - les sommes versées au titre de la participation et de l'intéressement ;<p></p><p></p>   - la prime de transport et la participation des employeurs au financement des transports publics urbains ;<p></p><p></p>   - les primes et indemnités prévues par la CCN du 1er juin 1989.<p></p> Article 6<p></p><p></p>   Les entreprises qui verseraient des rémunérations inférieures à celles qui résultent des dispositions du présent accord doivent obligatoirement les mettre en conformité avec celles-ci.<p></p> Article 7<p></p><p></p>   Les dispositions énoncées dans le présent accord sont à valoir sur les négociations salariales de 2002 et de 2003 qui seront engagées dans le cadre de l'obligation annuelle de négocier prévue à l'article L. 132-12 du code du<p></p><p></p>   travail.<p></p> Article 8<p></p><p></p>   Conformément aux articles L. 132-10 et R. 132-1 du code du travail, le présent accord sera déposé, en 5 exemplaires, à la direction départementale du travail et de l'emploi de Paris et remis au secrétariat-greffe du conseil de prud'hommes de Paris.<p></p> Article 9<p></p><p></p>   Les dispositions du présent accord feront l'objet d'une demande d'extension au ministère de l'emploi et de la solidarité, dans les plus brefs délais.<p></p><font color=\"808080\"><em>   NOTA : Arrêté du 15 octobre 2001 art. 1 : les dispositions du paragraphe 2 de l'article 2 relatives aux rémunérations minimales mensuelles garanties sont étendues sous réserve de l'application de l'article 32 (paragraphes I et II) de la loi n° 2000-37 du 19 janvier 2000.<p></p>    Les dispositions du paragraphe 1 de l'article 3 relatives aux rémunérations minimales mensuelles garanties sont étendues sous réserve de l'application des dispositions réglementaires portant fixation du salaire minimum de croissance.<p></p>    Les dispositions du paragraphe 2 de l'article 3 relatives aux rémunérations minimales mensuelles garanties sont étendues sous réserve de l'application de l'article 32 (paragraphes I et II) de la loi n° 2000-37 du 19 janvier 2000.<p></p>    Les dispositions du paragraphe 3 de l'article 3 relatives aux rémunérations minimales mensuelles garanties sont étendues sous réserve de l'application de l'article 32 (paragraphes I et II) de la loi n° 2000-37 du 19 janvier 2000.<p></p>    Le paragraphe 1 de l'article 4 est étendu sous réserve de l'application des dispositions réglementaires portant fixation du salaire minimum de croissance.<p></p>    Le paragraphe 2 de l'article 4 est étendu sous réserve de l'application du principe de non-rétroactivité des actes administratifs.<p></p></em></font>",
+                  "nota": null,
+                  "comporteLiens": false,
+                  "comporteLiensSP": false,
+                  "modificatorTitle": null,
+                  "modificatorCid": null,
+                  "modificatorDate": null,
+                  "articleVersion": "1.0",
+                  "type": null,
+                  "lstLienModification": [
+                    {
+                      "textCid": "",
+                      "textTitle": "Accord 2001-06-20 BO conventions collectives 2001-37 étendu par arrêté du 15 octobre 2001 JORF 25 octobre 2001",
+                      "linkType": "CREATION",
+                      "linkOrientation": "source",
+                      "articleNum": "",
+                      "articleId": "",
+                      "natureText": "",
+                      "datePubliTexte": null,
+                      "dateSignaTexte": null,
+                      "dateDebutCible": null
+                    }
+                  ],
+                  "lstLienCitation": [],
+                  "conditionDiffere": null,
+                  "historique": null,
+                  "surtitre": "SALAIRES",
+                  "renvoi": null,
+                  "versionLabel": null,
+                  "infosComplementaires": null,
+                  "infosComplementairesHtml": "",
+                  "infosRestructurationBranche": null,
+                  "infosRestructurationBrancheHtml": null,
+                  "dateDebut": 992995200000,
+                  "dateFin": 1104969600000,
+                  "notaSectionsAafficher": null,
+                  "multipleVersions": false
+                }
+              ],
+              "commentaire": null,
+              "renvoi": "",
+              "renvoiNum": "",
+              "notaHtml": null,
+              "notaSectionsAafficher": []
+            }
+          ],
           "articles": [],
           "commentaire": null,
           "renvoi": null,
           "renvoiNum": null,
           "notaHtml": null,
-          "notaSectionsAafficher": null
+          "notaSectionsAafficher": null,
+          "_texte_complet_recupere": true,
+          "_type_complement": "salaire"
         },
         {
           "executionTime": 0,

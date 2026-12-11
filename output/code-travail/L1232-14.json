@@ -5,8 +5,8 @@
     "id": "LEGIARTI000006901012",
     "idTexte": null,
     "type": "AUTONOME",
-    "texte": "L'exercice de la mission de conseiller du salarié ne peut être une cause de rupture du contrat de travail. Le licenciement du conseiller du salarié est soumis à la procédure d'autorisation administrative prévue par le livre IV de la deuxième partie.",
-    "texteHtml": "<p>L'exercice de la mission de conseiller du salarié ne peut être une cause de rupture du contrat de travail.</p><p>Le licenciement du conseiller du salarié est soumis à la procédure d'autorisation administrative prévue par le livre IV de la deuxième partie.</p>",
+    "texte": "L'exercice de la mission de conseiller du salarié ne peut être une cause de rupture du contrat de travail. Le licenciement du conseiller du salarié est soumis à la procédure d'autorisation administrative prévue par le livre IV de la deuxième partie .",
+    "texteHtml": "<p>L'exercice de la mission de conseiller du salarié ne peut être une cause de rupture du contrat de travail.</p><p>Le licenciement du conseiller du salarié est soumis à la procédure d'autorisation administrative prévue par le <a href=\"/affichCode.do?cidTexte=LEGITEXT000006072050&idSectionTA=LEGISCTA000006145400&dateTexte=&categorieLien=cid\" title=\"Code du travail -  Livre IV : Les salariés protégés (V)\">livre IV de la deuxième partie</a>.</p>",
     "num": "L1232-14",
     "origine": "LEGI",
     "nature": "Article",
@@ -95,8 +95,8 @@
     "sectionParentId": "LEGISCTA000006189435",
     "sectionParentTitre": "Section 4 : Conseiller du salarié.",
     "fullSectionsTitre": "Partie législative   &gt; Première partie : Les relations individuelles de travail &gt; Livre II : Le contrat de travail &gt; Titre III : Rupture du contrat de travail à durée indéterminée &gt; Chapitre II : Licenciement pour motif personnel &gt; Section 4 : Conseiller du salarié.",
-    "refInjection": "IG-20261020",
-    "idTechInjection": "LEGIARTI000006901012",
+    "refInjection": "MD-20261113_205655_206_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000006901012",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -151,6 +151,19 @@
       }
     ],
     "lienCitations": [
+      {
+        "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail -  Livre IV : Les salariés protégés (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "source",
+        "articleNum": "",
+        "articleId": "LEGISCTA000006145400",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1209600000000
+      },
       {
         "textCid": "LEGITEXT000006072050",
         "textTitle": "Code du travail - art. L1238-1 (V)",

@@ -81,7 +81,7 @@
           "xPath": "/ARTICLE/CONTEXTE/TEXTE/TM/TM/TM/TM/TM/TM/TITRE_TM",
           "cid": "LEGISCTA000029535679",
           "id": "LEGISCTA000029544337",
-          "etat": "ABROGE"
+          "etat": "MODIFIE"
         },
         {
           "debut": "2019-01-01",
@@ -131,8 +131,8 @@
     "sectionParentId": "LEGISCTA000038030711",
     "sectionParentTitre": "Paragraphe 1 : Conditions d'ancienneté",
     "fullSectionsTitre": "Partie réglementaire   &gt; Sixième partie : La formation professionnelle tout au long de la vie  &gt; Livre III : La formation professionnelle continue  &gt; Titre II : Dispositifs de formation professionnelle continue  &gt; Chapitre III : Le compte personnel de formation &gt; Section 2 : Projet de transition professionnelle &gt; Sous-section 1 : Mobilisation du CPF dans le cadre d'un projet de transition professionnelle &gt; Paragraphe 1 : Conditions d'ancienneté",
-    "refInjection": "IG-20261019",
-    "idTechInjection": "LEGIARTI000047960377",
+    "refInjection": "MD-20261123_204203_721_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000047960377",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -199,19 +199,6 @@
         "numTexte": "",
         "datePubli": 1707004800000,
         "dateDebut": 1707091200000
-      },
-      {
-        "textCid": "KALITEXT000054254050",
-        "textTitle": "relatif à la liste des métiers exposés à des ri... - art. 5",
-        "linkType": "CITATION",
-        "linkOrientation": "cible",
-        "articleNum": "5",
-        "articleId": "KALIARTI000054254065",
-        "natureText": "Accord",
-        "parentCid": null,
-        "numTexte": "",
-        "datePubli": 1781481600000,
-        "dateDebut": 1770595200000
       },
       {
         "textCid": "LEGITEXT000006072050",
@@ -303,6 +290,19 @@
         "numTexte": "",
         "datePubli": 32472144000000,
         "dateDebut": 1577836800000
+      },
+      {
+        "textCid": "KALITEXT000054254050",
+        "textTitle": "Liste des métiers exposés à des risques ergonom... - art. 5 (VE)",
+        "linkType": "CITATION",
+        "linkOrientation": "cible",
+        "articleNum": "5",
+        "articleId": "KALIARTI000054254065",
+        "natureText": "Accord",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1770595200000
       }
     ],
     "lienConcordes": [],

@@ -5,8 +5,8 @@
     "id": "LEGIARTI000006901030",
     "idTexte": null,
     "type": "AUTONOME",
-    "texte": "Un décret en Conseil d'Etat détermine les modalités d'application du présent paragraphe.",
-    "texteHtml": "<p></p>   Un décret en Conseil d'Etat détermine les modalités d'application du présent paragraphe.<p></p><p></p>",
+    "texte": "Un décret en Conseil d'Etat détermine les modalités d'application du présent paragraphe .",
+    "texteHtml": "<p></p>   Un décret en Conseil d'Etat détermine les modalités d'application du <a href=\"/affichCode.do?cidTexte=LEGITEXT000006072050&idSectionTA=LEGISCTA000006198531&dateTexte=&categorieLien=cid\" title=\"Code du travail -  Paragraphe 2 : Notification du licenciement. (V)\">présent paragraphe</a>.<p></p><p></p>",
     "num": "L1233-18",
     "origine": "LEGI",
     "nature": "Article",
@@ -113,8 +113,8 @@
     "sectionParentId": "LEGISCTA000006198531",
     "sectionParentTitre": "Paragraphe 2 : Notification du licenciement.",
     "fullSectionsTitre": "Partie législative   &gt; Première partie : Les relations individuelles de travail &gt; Livre II : Le contrat de travail &gt; Titre III : Rupture du contrat de travail à durée indéterminée &gt; Chapitre III : Licenciement pour motif économique &gt; Section 3 : Licenciement de moins de dix salariés dans une même période de trente jours &gt; Sous-section 2 : Procédure à l'égard des salariés &gt; Paragraphe 2 : Notification du licenciement.",
-    "refInjection": "IG-20261020",
-    "idTechInjection": "LEGIARTI000006901030",
+    "refInjection": "MD-20261113_205655_206_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000006901030",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -168,7 +168,21 @@
         "dateDebutCible": "2999-01-01"
       }
     ],
-    "lienCitations": [],
+    "lienCitations": [
+      {
+        "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail -  Paragraphe 2 : Notification du licenciement. (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "source",
+        "articleNum": "",
+        "articleId": "LEGISCTA000006198531",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1209600000000
+      }
+    ],
     "lienConcordes": [
       {
         "textCid": "LEGITEXT000006072050",

@@ -5,8 +5,8 @@
     "id": "LEGIARTI000033461502",
     "idTexte": null,
     "type": "AUTONOME",
-    "texte": "Les associations régulièrement constituées depuis cinq ans au moins pour la lutte contre les discriminations ou oeuvrant dans le domaine du handicap peuvent exercer en justice toutes actions résultant de l'application des dispositions du chapitre II. Elles peuvent exercer ces actions en faveur d'un candidat à un emploi, à un stage ou une période de formation en entreprise ou d'un salarié dans les conditions prévues à l'article L. 1134-1 , sous réserve de justifier d'un accord écrit de l'intéressé. L'intéressé peut toujours intervenir à l'instance engagée par l'association et y mettre un terme à tout moment.",
-    "texteHtml": "<p></p>Les associations régulièrement constituées depuis cinq ans au moins pour la lutte contre les discriminations ou oeuvrant dans le domaine du handicap peuvent exercer en justice toutes actions résultant de l'application des dispositions du chapitre II. <p></p><p></p>Elles peuvent exercer ces actions en faveur d'un candidat à un emploi, à un stage ou une période de formation en entreprise ou d'un salarié dans les conditions prévues à <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000033461510&dateTexte=&categorieLien=id\" title=\"Code du travail - art. L1134-1 (V)\">l'article L. 1134-1</a>, sous réserve de justifier d'un accord écrit de l'intéressé.<p></p><p></p>L'intéressé peut toujours intervenir à l'instance engagée par l'association et y mettre un terme à tout moment.<p></p>",
+    "texte": "Les associations régulièrement constituées depuis cinq ans au moins pour la lutte contre les discriminations ou oeuvrant dans le domaine du handicap peuvent exercer en justice toutes actions résultant de l'application des dispositions du chapitre II . Elles peuvent exercer ces actions en faveur d'un candidat à un emploi, à un stage ou une période de formation en entreprise ou d'un salarié dans les conditions prévues à l'article L. 1134-1 , sous réserve de justifier d'un accord écrit de l'intéressé. L'intéressé peut toujours intervenir à l'instance engagée par l'association et y mettre un terme à tout moment.",
+    "texteHtml": "<p></p>Les associations régulièrement constituées depuis cinq ans au moins pour la lutte contre les discriminations ou oeuvrant dans le domaine du handicap peuvent exercer en justice toutes actions résultant de l'application des dispositions du <a href=\"/affichCode.do?cidTexte=LEGITEXT000006072050&idSectionTA=LEGISCTA000006177836&dateTexte=&categorieLien=cid\" title=\"Code du travail -  Chapitre II : Principe de non-discrimination. (V)\">chapitre II</a>. <p></p><p></p>Elles peuvent exercer ces actions en faveur d'un candidat à un emploi, à un stage ou une période de formation en entreprise ou d'un salarié dans les conditions prévues à <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000033461510&dateTexte=&categorieLien=id\" title=\"Code du travail - art. L1134-1 (V)\">l'article L. 1134-1</a>, sous réserve de justifier d'un accord écrit de l'intéressé.<p></p><p></p>L'intéressé peut toujours intervenir à l'instance engagée par l'association et y mettre un terme à tout moment.<p></p>",
     "num": "L1134-3",
     "origine": "LEGI",
     "nature": "Article",
@@ -95,8 +95,8 @@
     "sectionParentId": "LEGISCTA000033437730",
     "sectionParentTitre": "Section 1 : Dispositions communes",
     "fullSectionsTitre": "Partie législative   &gt; Première partie : Les relations individuelles de travail &gt; Livre Ier : Dispositions préliminaires &gt; Titre III : Discriminations &gt; Chapitre IV : Actions en justice. &gt; Section 1 : Dispositions communes",
-    "refInjection": "IG-20261022",
-    "idTechInjection": "LEGIARTI000033461502",
+    "refInjection": "MD-20261113_205655_206_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000033461502",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -165,6 +165,19 @@
     "lienCitations": [
       {
         "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail -  Chapitre II : Principe de non-discrimination. (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "source",
+        "articleNum": "",
+        "articleId": "LEGISCTA000006177836",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1209600000000
+      },
+      {
+        "textCid": "LEGITEXT000006072050",
         "textTitle": "Code du travail - art. L1134-1 (V)",
         "linkType": "CITATION",
         "linkOrientation": "source",
@@ -218,20 +231,20 @@
     "lienAutres": [],
     "articleVersions": [
       {
-        "id": "LEGIARTI000006900798",
-        "etat": "MODIFIE",
-        "version": "1.0",
-        "dateDebut": 1209600000000,
-        "dateFin": 1479600000000,
-        "numero": null,
-        "ordre": null
-      },
-      {
         "id": "LEGIARTI000033461502",
         "etat": "VIGUEUR",
         "version": "1.0",
         "dateDebut": 1479600000000,
         "dateFin": 32472144000000,
+        "numero": null,
+        "ordre": null
+      },
+      {
+        "id": "LEGIARTI000006900798",
+        "etat": "MODIFIE",
+        "version": "1.0",
+        "dateDebut": 1209600000000,
+        "dateFin": 1479600000000,
         "numero": null,
         "ordre": null
       }

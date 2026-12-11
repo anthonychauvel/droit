@@ -6,7 +6,7 @@
     "idTexte": null,
     "type": "AUTONOME",
     "texte": "Les dispositions de la présente sous-section ne sont pas applicables aux entreprises en redressement ou en liquidation judiciaire.",
-    "texteHtml": "<p></p>   Les dispositions de la présente sous-section ne sont pas applicables aux entreprises en redressement ou en liquidation judiciaire.<p></p><p></p>",
+    "texteHtml": "<p></p>   Les dispositions de la <a href=\"/affichCode.do?cidTexte=LEGITEXT000006072050&idSectionTA=LEGISCTA000006195619&dateTexte=&categorieLien=cid\" title=\"Code du travail -  Sous-section 3 : Congé de reclassement. (V)\">présente sous-section</a> ne sont pas applicables aux entreprises en redressement ou en liquidation judiciaire.<p></p><p></p>",
     "num": "L1233-75",
     "origine": "LEGI",
     "nature": "Article",
@@ -104,8 +104,8 @@
     "sectionParentId": "LEGISCTA000006195619",
     "sectionParentTitre": "Sous-section 3 : Congé de reclassement.",
     "fullSectionsTitre": "Partie législative   &gt; Première partie : Les relations individuelles de travail &gt; Livre II : Le contrat de travail &gt; Titre III : Rupture du contrat de travail à durée indéterminée &gt; Chapitre III : Licenciement pour motif économique &gt; Section 6 : Accompagnement social et territorial des procédures de licenciement &gt; Sous-section 3 : Congé de reclassement.",
-    "refInjection": "IG-20261020",
-    "idTechInjection": "LEGIARTI000006901090",
+    "refInjection": "MD-20261113_205655_206_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000006901090",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -159,7 +159,21 @@
         "dateDebutCible": "2999-01-01"
       }
     ],
-    "lienCitations": [],
+    "lienCitations": [
+      {
+        "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail -  Sous-section 3 : Congé de reclassement. (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "source",
+        "articleNum": "",
+        "articleId": "LEGISCTA000006195619",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1209600000000
+      }
+    ],
     "lienConcordes": [
       {
         "textCid": "LEGITEXT000006072050",

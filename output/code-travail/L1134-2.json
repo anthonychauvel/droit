@@ -5,8 +5,8 @@
     "id": "LEGIARTI000035902388",
     "idTexte": null,
     "type": "AUTONOME",
-    "texte": "Les organisations syndicales représentatives au niveau national, au niveau départemental ou de la collectivité en Guadeloupe, en Guyane, en Martinique, à Mayotte, à La Réunion, à Saint-Barthélemy et à Saint-Martin, ou dans l'entreprise peuvent exercer en justice toutes les actions résultant de l'application des dispositions du chapitre II. Elles peuvent exercer ces actions en faveur d'un candidat à un emploi, à un stage ou une période de formation en entreprise, ou d'un salarié, dans les conditions prévues par l'article L. 1134-1 . L'organisation syndicale n'a pas à justifier d'un mandat de l'intéressé. Il suffit que celui-ci ait été averti par écrit de cette action et ne s'y soit pas opposé dans un délai de quinze jours à compter de la date à laquelle l'organisation syndicale lui a notifié son intention d'agir. L'intéressé peut toujours intervenir à l'instance engagée par le syndicat.",
-    "texteHtml": "<p>Les organisations syndicales représentatives au niveau national, au niveau départemental ou de la collectivité en Guadeloupe, en Guyane, en Martinique, à Mayotte, à La Réunion, à Saint-Barthélemy et à Saint-Martin, ou dans l'entreprise peuvent exercer en justice toutes les actions résultant de l'application des dispositions du chapitre II.</p><p>Elles peuvent exercer ces actions en faveur d'un candidat à un emploi, à un stage ou une période de formation en entreprise, ou d'un salarié, dans les conditions prévues par l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006900795&dateTexte=&categorieLien=cid\">L. 1134-1</a>.</p><p>L'organisation syndicale n'a pas à justifier d'un mandat de l'intéressé. Il suffit que celui-ci ait été averti par écrit de cette action et ne s'y soit pas opposé dans un délai de quinze jours à compter de la date à laquelle l'organisation syndicale lui a notifié son intention d'agir.</p><p>L'intéressé peut toujours intervenir à l'instance engagée par le syndicat.</p>",
+    "texte": "Les organisations syndicales représentatives au niveau national, au niveau départemental ou de la collectivité en Guadeloupe, en Guyane, en Martinique, à Mayotte, à La Réunion, à Saint-Barthélemy et à Saint-Martin, ou dans l'entreprise peuvent exercer en justice toutes les actions résultant de l'application des dispositions du chapitre II . Elles peuvent exercer ces actions en faveur d'un candidat à un emploi, à un stage ou une période de formation en entreprise, ou d'un salarié, dans les conditions prévues par l'article L. 1134-1 . L'organisation syndicale n'a pas à justifier d'un mandat de l'intéressé. Il suffit que celui-ci ait été averti par écrit de cette action et ne s'y soit pas opposé dans un délai de quinze jours à compter de la date à laquelle l'organisation syndicale lui a notifié son intention d'agir. L'intéressé peut toujours intervenir à l'instance engagée par le syndicat.",
+    "texteHtml": "<p>Les organisations syndicales représentatives au niveau national, au niveau départemental ou de la collectivité en Guadeloupe, en Guyane, en Martinique, à Mayotte, à La Réunion, à Saint-Barthélemy et à Saint-Martin, ou dans l'entreprise peuvent exercer en justice toutes les actions résultant de l'application des dispositions du <a href=\"/affichCode.do?cidTexte=LEGITEXT000006072050&idSectionTA=LEGISCTA000006177836&dateTexte=&categorieLien=cid\" title=\"Code du travail -  Chapitre II : Principe de non-discrimination. (V)\">chapitre II</a>.</p><p>Elles peuvent exercer ces actions en faveur d'un candidat à un emploi, à un stage ou une période de formation en entreprise, ou d'un salarié, dans les conditions prévues par l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006900795&dateTexte=&categorieLien=cid\">L. 1134-1</a>.</p><p>L'organisation syndicale n'a pas à justifier d'un mandat de l'intéressé. Il suffit que celui-ci ait été averti par écrit de cette action et ne s'y soit pas opposé dans un délai de quinze jours à compter de la date à laquelle l'organisation syndicale lui a notifié son intention d'agir.</p><p>L'intéressé peut toujours intervenir à l'instance engagée par le syndicat.</p>",
     "num": "L1134-2",
     "origine": "LEGI",
     "nature": "Article",
@@ -95,8 +95,8 @@
     "sectionParentId": "LEGISCTA000033437730",
     "sectionParentTitre": "Section 1 : Dispositions communes",
     "fullSectionsTitre": "Partie législative   &gt; Première partie : Les relations individuelles de travail &gt; Livre Ier : Dispositions préliminaires &gt; Titre III : Discriminations &gt; Chapitre IV : Actions en justice. &gt; Section 1 : Dispositions communes",
-    "refInjection": "IG-20261020",
-    "idTechInjection": "LEGIARTI000035902388",
+    "refInjection": "MD-20261113_205655_206_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000035902388",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -153,6 +153,19 @@
     "lienCitations": [
       {
         "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail -  Chapitre II : Principe de non-discrimination. (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "source",
+        "articleNum": "",
+        "articleId": "LEGISCTA000006177836",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1209600000000
+      },
+      {
+        "textCid": "LEGITEXT000006072050",
         "textTitle": "Code du travail - art. L1134-1",
         "linkType": "CITATION",
         "linkOrientation": "source",
@@ -197,20 +210,20 @@
         "ordre": null
       },
       {
-        "id": "LEGIARTI000018201618",
-        "etat": "MODIFIE",
-        "version": "2.0",
-        "dateDebut": 1209600000000,
-        "dateFin": 1479600000000,
-        "numero": null,
-        "ordre": null
-      },
-      {
         "id": "LEGIARTI000033461507",
         "etat": "MODIFIE",
         "version": "2.0",
         "dateDebut": 1479600000000,
         "dateFin": 1514764800000,
+        "numero": null,
+        "ordre": null
+      },
+      {
+        "id": "LEGIARTI000018201618",
+        "etat": "MODIFIE",
+        "version": "2.0",
+        "dateDebut": 1209600000000,
+        "dateFin": 1479600000000,
         "numero": null,
         "ordre": null
       },

@@ -5,8 +5,8 @@
     "id": "LEGIARTI000053271625",
     "idTexte": null,
     "type": "AUTONOME",
-    "texte": "Aucun employeur ne peut rompre le contrat de travail d'un salarié pendant un congé supplémentaire de naissance mentionné à l'article L. 1225-46-2. Toutefois, l'employeur peut rompre le contrat s'il justifie d'une faute grave de l'intéressé ou de son impossibilité de maintenir ce contrat pour un motif étranger à la naissance ou à l'arrivée de l'enfant.",
-    "texteHtml": "<p align=\"left\">Aucun employeur ne peut rompre le contrat de travail d'un salarié pendant un congé supplémentaire de naissance mentionné à l'article L. 1225-46-2.</p><p align=\"left\">Toutefois, l'employeur peut rompre le contrat s'il justifie d'une faute grave de l'intéressé ou de son impossibilité de maintenir ce contrat pour un motif étranger à la naissance ou à l'arrivée de l'enfant.</p>",
+    "texte": "Aucun employeur ne peut rompre le contrat de travail d'un salarié pendant un congé supplémentaire de naissance mentionné à l'article L. 1225-46-2 . Toutefois, l'employeur peut rompre le contrat s'il justifie d'une faute grave de l'intéressé ou de son impossibilité de maintenir ce contrat pour un motif étranger à la naissance ou à l'arrivée de l'enfant.",
+    "texteHtml": "<p align=\"left\">Aucun employeur ne peut rompre le contrat de travail d'un salarié pendant un congé supplémentaire de naissance mentionné à l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000053271683&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L1225-46-2 (V)\">L. 1225-46-2</a>.</p><p align=\"left\">Toutefois, l'employeur peut rompre le contrat s'il justifie d'une faute grave de l'intéressé ou de son impossibilité de maintenir ce contrat pour un motif étranger à la naissance ou à l'arrivée de l'enfant.</p>",
     "num": "L1225-4-5",
     "origine": "LEGI",
     "nature": "Article",
@@ -104,8 +104,8 @@
     "sectionParentId": "LEGISCTA000006195590",
     "sectionParentTitre": "Sous-section 1 : Embauche, mutation et licenciement.",
     "fullSectionsTitre": "Partie législative   &gt; Première partie : Les relations individuelles de travail &gt; Livre II : Le contrat de travail &gt; Titre II : Formation et exécution du contrat de travail &gt; Chapitre V : Maternité, paternité, adoption et éducation des enfants &gt; Section 1 : Protection de la grossesse et de la maternité &gt; Sous-section 1 : Embauche, mutation et licenciement.",
-    "refInjection": "IG-20261021",
-    "idTechInjection": "LEGIARTI000053271625",
+    "refInjection": "MD-20261113_205655_206_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000053271625",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -159,7 +159,34 @@
         "dateDebutCible": "2025-12-31"
       }
     ],
-    "lienCitations": [],
+    "lienCitations": [
+      {
+        "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail - art. L1225-46-2 (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "source",
+        "articleNum": "L1225-46-2",
+        "articleId": "LEGIARTI000053271683",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1767139200000
+      },
+      {
+        "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail - art. L1225-6 (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "cible",
+        "articleNum": "L1225-6",
+        "articleId": "LEGIARTI000053279277",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1767139200000
+      }
+    ],
     "lienConcordes": [],
     "lienAutres": [],
     "articleVersions": [

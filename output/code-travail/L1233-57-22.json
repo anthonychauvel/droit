@@ -5,8 +5,8 @@
     "id": "LEGIARTI000028812506",
     "idTexte": null,
     "type": "AUTONOME",
-    "texte": "Un décret en Conseil d'Etat détermine les modalités d'application de la présente section.",
-    "texteHtml": "<p align=\"left\">Un décret en Conseil d'Etat détermine les modalités d'application de la présente section. </p>",
+    "texte": "Un décret en Conseil d'Etat détermine les modalités d'application de la présente section .",
+    "texteHtml": "<p align=\"left\">Un décret en Conseil d'Etat détermine les modalités d'application de la <a href=\"/affichCode.do?cidTexte=LEGITEXT000006072050&idSectionTA=LEGISCTA000028812176&dateTexte=&categorieLien=cid\" title=\"Code du travail -  Section 4 bis : Obligation de rechercher un rep... (V)\">présente section</a>. </p>",
     "num": "L1233-57-22",
     "origine": "LEGI",
     "nature": "Article",
@@ -104,8 +104,8 @@
     "sectionParentId": "LEGISCTA000028812218",
     "sectionParentTitre": " Sous-section 3 : Dispositions d'application",
     "fullSectionsTitre": "Partie législative   &gt; Première partie : Les relations individuelles de travail &gt; Livre II : Le contrat de travail &gt; Titre III : Rupture du contrat de travail à durée indéterminée &gt; Chapitre III : Licenciement pour motif économique &gt; Section 4 bis : Obligation de rechercher un repreneur\r\nen cas de projet de fermeture d'un établissement\r\n\r\n &gt;  Sous-section 3 : Dispositions d'application",
-    "refInjection": "IG-20261021",
-    "idTechInjection": "LEGIARTI000028812506",
+    "refInjection": "MD-20261113_205655_206_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000028812506",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -159,7 +159,21 @@
         "dateDebutCible": "2014-04-02"
       }
     ],
-    "lienCitations": [],
+    "lienCitations": [
+      {
+        "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail -  Section 4 bis : Obligation de rechercher un rep... (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "source",
+        "articleNum": "",
+        "articleId": "LEGISCTA000028812176",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1396396800000
+      }
+    ],
     "lienConcordes": [],
     "lienAutres": [],
     "articleVersions": [
