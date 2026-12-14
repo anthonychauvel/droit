@@ -1,9 +1,9 @@
 {
   "source": "HUDOC / CEDH",
   "champ": "Arrets (JUDGMENTS) portant sur l'article 8 ou 14 — a resserrer sur le contexte travail",
-  "date_recensement": "2026-12-07",
-  "total_hudoc_annonce": 5300,
-  "total_collecte": 5298,
+  "date_recensement": "2026-12-14",
+  "total_hudoc_annonce": 5308,
+  "total_collecte": 5307,
   "note": "Compte LARGE (tous art.8/14). L'etape suivante resserrera sur les mots-cles 'travail/emploi/surveillance' via kpthesaurus. Verifier la structure de reponse au 1er run.",
   "items": [
     {
@@ -12039,6 +12039,14 @@
       "date": "2016-11-15T00:00:00"
     },
     {
+      "itemid": "001-168072",
+      "docname": "CASE OF G.U. v. TURKEY",
+      "appno": "16143/10",
+      "ecli": "ECLI:CE:ECHR:2016:1018JUD001614310",
+      "article": "3;8;8-1",
+      "date": "2016-10-18T00:00:00"
+    },
+    {
       "itemid": "001-168172",
       "docname": "CASE OF M. AND M. v. CROATIA - [Icelandic Translation] summary by the Institute of Human Rights at the University of Iceland",
       "appno": "10161/13",
@@ -22413,6 +22421,14 @@
       "ecli": "ECLI:CE:ECHR:2016:0223JUD006845313",
       "article": "8;8-1;14;14+8;35;35-1;41",
       "date": "2016-02-23T00:00:00"
+    },
+    {
+      "itemid": "001-208675",
+      "docname": "CASE OF VUKOTA-BOJIC v. SWITZERLAND - [Polish Translation] by the Polish Commissioner of Human Rights",
+      "appno": "61838/10",
+      "ecli": "ECLI:CE:ECHR:2016:1018JUD006183810",
+      "article": "6;6-1;8;8-1;8-2;35;35-3-a;41",
+      "date": "2016-10-18T00:00:00"
     },
     {
       "itemid": "001-208679",
@@ -35879,12 +35895,76 @@
       "date": "2026-09-24T00:00:00"
     },
     {
+      "itemid": "001-253953",
+      "docname": "CASE OF Q v. CROATIA",
+      "appno": "38496/21",
+      "ecli": "ECLI:CE:ECHR:2026:1210JUD003849621",
+      "article": "3;8;8-1;41",
+      "date": "2026-12-10T00:00:00"
+    },
+    {
       "itemid": "001-254088",
       "docname": "CASE OF Ž.B. v. CROATIA - [Turkish Translation] by Asya Nena Örs, Gülce Belce and Zeynep Übeyitoğulları ",
       "appno": "47666/13",
       "ecli": "ECLI:CE:ECHR:2017:0711JUD004766613",
       "article": "8;8-1",
       "date": "2017-07-11T00:00:00"
+    },
+    {
+      "itemid": "001-254134",
+      "docname": "CASE OF A.G. v. SWITZERLAND - [German Translation] summary by the Austrian Institute for Human Rights (ÖIM)",
+      "appno": "15345/20",
+      "ecli": "ECLI:CE:ECHR:2026:0723JUD001534520",
+      "article": "8;8-1;8-2;41",
+      "date": "2026-07-23T00:00:00"
+    },
+    {
+      "itemid": "001-254135",
+      "docname": "CASE OF A.P. AND R.P. v. POLAND - [German Translation] summary by the Austrian Institute for Human Rights (ÖIM)",
+      "appno": "1298/19",
+      "ecli": "ECLI:CE:ECHR:2026:0702JUD000129819",
+      "article": "34;35;35-3-b;8;8-1;8-2;14;14+8-1;41",
+      "date": "2026-07-02T00:00:00"
+    },
+    {
+      "itemid": "001-254136",
+      "docname": "CASE OF AL NASHIRI v. LITHUANIA - [German Translation] summary by the Austrian Institute for Human Rights (ÖIM)",
+      "appno": "31908/22",
+      "ecli": "ECLI:CE:ECHR:2026:0707JUD003190822",
+      "article": "35;35-2-b;8;8-1;8-2;6;6-1;2;2+P6-1;P6-1;2-1;3;3+P6-1;46;46-2;41;1",
+      "date": "2026-07-07T00:00:00"
+    },
+    {
+      "itemid": "001-254140",
+      "docname": "CASE OF IVANYUSHCHENKO v. SWITZERLAND - [German Translation] summary by the Austrian Institute for Human Rights (ÖIM)",
+      "appno": "54708/20",
+      "ecli": "ECLI:CE:ECHR:2026:0702JUD005470820",
+      "article": "8;8-1;8-2",
+      "date": "2026-07-02T00:00:00"
+    },
+    {
+      "itemid": "001-254157",
+      "docname": "CASE OF UBEDA AND OTHERS v. ITALY - [German Translation] summary by the Austrian Institute for Human Rights (ÖIM)",
+      "appno": "9993/24",
+      "ecli": "ECLI:CE:ECHR:2026:0702JUD000999324",
+      "article": "35;35-1;3;8;8-1;41",
+      "date": "2026-07-02T00:00:00"
+    },
+    {
+      "itemid": "001-254251",
+      "docname": "CASE OF BUDINOVA AND ISAEV v. BULGARIA - [Bulgarian Translation] by the Bulgarian Ministry of Justice",
+      "appno": "60342/19",
+      "ecli": "ECLI:CE:ECHR:2026:0512JUD006034219",
+      "article": "14;14+8;8;8-1;41",
+      "date": "2026-05-12T00:00:00"
+    },
+    {
+      "itemid": "001-254274",
+      "docname": "CASE OF C v. ITALY - [Italian Translation] by the Italian Ministry of Justice",
+      "appno": "47196/21",
+      "ecli": "ECLI:CE:ECHR:2023:0831JUD004719621",
+      "article": "8;8-1;41",
+      "date": "2023-08-31T00:00:00"
     },
     {
       "itemid": "001-57416",
@@ -39925,86 +40005,6 @@
       "ecli": "ECLI:CE:ECHR:2006:0214JUD005798600",
       "article": "6;6-1;8;8-1;41",
       "date": "2006-02-14T00:00:00"
-    },
-    {
-      "itemid": "001-72479",
-      "docname": "CASE OF ŞEKER v. TURKEY",
-      "appno": "52390/99",
-      "ecli": "ECLI:CE:ECHR:2006:0221JUD005239099",
-      "article": "2;2-1;3;5;5-1;6;6-1;6-3;8;8-1;13;13+2;14;14+2;35;35-1;38;41",
-      "date": "2006-02-21T00:00:00"
-    },
-    {
-      "itemid": "001-72684",
-      "docname": "CASE OF EVANS v. THE UNITED KINGDOM",
-      "appno": "6339/05",
-      "ecli": "ECLI:CE:ECHR:2006:0307JUD000633905",
-      "article": "2;2-1;8;8-1;14+8;14",
-      "date": "2006-03-07T00:00:00"
-    },
-    {
-      "itemid": "001-72688",
-      "docname": "CASE OF BLECIC v. CROATIA",
-      "appno": "59532/00",
-      "ecli": "ECLI:CE:ECHR:2006:0308JUD005953200",
-      "article": "8;8-1;35;35-3;P1-1;P1-1-1",
-      "date": "2006-03-08T00:00:00"
-    },
-    {
-      "itemid": "001-72861",
-      "docname": "CASE OF ALBANESE v. ITALY",
-      "appno": "77924/01",
-      "ecli": "ECLI:CE:ECHR:2006:0323JUD007792401",
-      "article": "8;8-1;8-2;13;41;P1-3",
-      "date": "2006-03-23T00:00:00"
-    },
-    {
-      "itemid": "001-72864",
-      "docname": "CASE OF CAMPAGNANO v. ITALY",
-      "appno": "77955/01",
-      "ecli": "ECLI:CE:ECHR:2006:0323JUD007795501",
-      "article": "8;8-1;13;41;P1-1;P1-1-1;P1-3;P4-2;P4-2-1",
-      "date": "2006-03-23T00:00:00"
-    },
-    {
-      "itemid": "001-72865",
-      "docname": "CASE OF VITIELLO v. ITALY",
-      "appno": "77962/01",
-      "ecli": "ECLI:CE:ECHR:2006:0323JUD007796201",
-      "article": "8;8-1;8-2;13;41;P1-3",
-      "date": "2006-03-23T00:00:00"
-    },
-    {
-      "itemid": "001-73198",
-      "docname": "CASE OF STEC AND OTHERS v. THE UNITED KINGDOM",
-      "appno": "65731/01;65900/01",
-      "ecli": "ECLI:CE:ECHR:2006:0412JUD006573101",
-      "article": "14+P1-1;14;P1-1;P1-1-1",
-      "date": "2006-04-12T00:00:00"
-    },
-    {
-      "itemid": "001-73342",
-      "docname": "CASE OF KOSTESKI v. \"THE FORMER YUGOSLAV REPUBLIC OF MACEDONIA\"",
-      "appno": "55170/00",
-      "ecli": "ECLI:CE:ECHR:2006:0413JUD005517000",
-      "article": "9;9-1;9-2;14+9;14",
-      "date": "2006-04-13T00:00:00"
-    },
-    {
-      "itemid": "001-73360",
-      "docname": "CASE OF DICKSON v. THE UNITED KINGDOM",
-      "appno": "44362/04",
-      "ecli": "ECLI:CE:ECHR:2006:0418JUD004436204",
-      "article": "8;8-1;12;29;29-3",
-      "date": "2006-04-18T00:00:00"
-    },
-    {
-      "itemid": "001-75423",
-      "docname": "CASE OF RÓŻAŃSKI v. POLAND",
-      "appno": "55339/00",
-      "ecli": "ECLI:CE:ECHR:2006:0518JUD005533900",
-      "article": "8;8-1;41",
-      "date": "2006-05-18T00:00:00"
     }
   ]
 }
