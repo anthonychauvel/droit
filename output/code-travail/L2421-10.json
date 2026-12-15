@@ -5,8 +5,8 @@
     "id": "LEGIARTI000006902357",
     "idTexte": null,
     "type": "AUTONOME",
-    "texte": "L'interruption ou la notification du non-renouvellement par l'entrepreneur de travail temporaire de la mission d'un salarié mentionné à l'article L. 2413-1 est soumise à la même procédure que celle prévue à la section 1, applicable en cas de licenciement.",
-    "texteHtml": "<p></p>L'interruption ou la notification du non-renouvellement par l'entrepreneur de travail temporaire de la mission d'un salarié mentionné à l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006902339&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L2413-1 (V)\">L. 2413-1</a> est soumise à la même procédure que celle prévue à la section 1, applicable en cas de licenciement.<p></p><p></p>",
+    "texte": "L'interruption ou la notification du non-renouvellement par l'entrepreneur de travail temporaire de la mission d'un salarié mentionné à l'article L. 2413-1 est soumise à la même procédure que celle prévue à la section 1 , applicable en cas de licenciement.",
+    "texteHtml": "<p></p>L'interruption ou la notification du non-renouvellement par l'entrepreneur de travail temporaire de la mission d'un salarié mentionné à l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006902339&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L2413-1 (V)\">L. 2413-1</a> est soumise à la même procédure que celle prévue à la <a href=\"/affichCode.do?cidTexte=LEGITEXT000006072050&idSectionTA=LEGISCTA000006189609&dateTexte=&categorieLien=cid\" title=\"Code du travail -  Section 1 : Procédure applicable en cas de lice... (V)\">section 1</a>, applicable en cas de licenciement.<p></p><p></p>",
     "num": "L2421-10",
     "origine": "LEGI",
     "nature": "Article",
@@ -95,8 +95,8 @@
     "sectionParentId": "LEGISCTA000006189612",
     "sectionParentTitre": "Section 4 : Procédure applicable en cas d'interruption ou de non-renouvellement d'une mission de travail temporaire.",
     "fullSectionsTitre": "Partie législative   &gt; Deuxième partie : Les relations collectives de travail   &gt; Livre IV : Les salariés protégés &gt; Titre II : Procédures d'autorisation applicables à la rupture ou au transfert du contrat &gt; Chapitre Ier : Demande d'autorisation et instruction de la demande &gt; Section 4 : Procédure applicable en cas d'interruption ou de non-renouvellement d'une mission de travail temporaire.",
-    "refInjection": "IG-20260114",
-    "idTechInjection": "LEGIARTI000006902357",
+    "refInjection": "MD-20261112_200922_222_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000006902357",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -151,6 +151,19 @@
       }
     ],
     "lienCitations": [
+      {
+        "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail -  Section 1 : Procédure applicable en cas de lice... (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "source",
+        "articleNum": "",
+        "articleId": "LEGISCTA000006189609",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1209600000000
+      },
       {
         "textCid": "LEGITEXT000006072050",
         "textTitle": "Code du travail - art. L2413-1 (V)",

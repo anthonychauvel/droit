@@ -5,8 +5,8 @@
     "id": "LEGIARTI000006901590",
     "idTexte": null,
     "type": "AUTONOME",
-    "texte": "Les organisations de salariés constituées en syndicats professionnels sont seules admises à négocier les conventions et accords collectifs de travail. Tout accord ou convention visant les conditions collectives du travail est conclu dans les conditions déterminées par le livre II.",
-    "texteHtml": "<p>Les organisations de salariés constituées en syndicats professionnels sont seules admises à négocier les conventions et accords collectifs de travail.</p><p>Tout accord ou convention visant les conditions collectives du travail est conclu dans les conditions déterminées par le livre II.</p>",
+    "texte": "Les organisations de salariés constituées en syndicats professionnels sont seules admises à négocier les conventions et accords collectifs de travail. Tout accord ou convention visant les conditions collectives du travail est conclu dans les conditions déterminées par le livre II .",
+    "texteHtml": "<p>Les organisations de salariés constituées en syndicats professionnels sont seules admises à négocier les conventions et accords collectifs de travail.</p><p>Tout accord ou convention visant les conditions collectives du travail est conclu dans les conditions déterminées par le <a href=\"/affichCode.do?cidTexte=LEGITEXT000006072050&idSectionTA=LEGISCTA000006145398&dateTexte=&categorieLien=cid\" title=\"Code du travail -  Livre II : La négociation collective - Les conv... (V)\">livre II</a>.</p>",
     "num": "L2132-2",
     "origine": "LEGI",
     "nature": "Article",
@@ -95,8 +95,8 @@
     "sectionParentId": "LEGISCTA000006177913",
     "sectionParentTitre": "Chapitre II : Capacité civile.",
     "fullSectionsTitre": "Partie législative   &gt; Deuxième partie : Les relations collectives de travail   &gt; Livre Ier : Les syndicats professionnels &gt; TITRE III : STATUT JURIDIQUE &gt; Chapitre II : Capacité civile.",
-    "refInjection": "IG-20261020",
-    "idTechInjection": "LEGIARTI000006901590",
+    "refInjection": "MD-20261112_200922_222_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000006901590",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -150,7 +150,21 @@
         "dateDebutCible": "2999-01-01"
       }
     ],
-    "lienCitations": [],
+    "lienCitations": [
+      {
+        "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail -  Livre II : La négociation collective - Les conv... (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "source",
+        "articleNum": "",
+        "articleId": "LEGISCTA000006145398",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1209600000000
+      }
+    ],
     "lienConcordes": [
       {
         "textCid": "LEGITEXT000006072050",

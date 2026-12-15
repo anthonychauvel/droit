@@ -5,8 +5,8 @@
     "id": "LEGIARTI000035652583",
     "idTexte": null,
     "type": "AUTONOME",
-    "texte": "Le fait de licencier un représentant des salariés au conseil d'administration ou de surveillance d'une entreprise du secteur public, d'une société anonyme ou d'une société en commandite par actions, en méconnaissance des dispositions relatives à la procédure d'autorisation administrative prévues par le présent livre, est puni d'un emprisonnement d'un an et d'une amende de 3 750 euros. La récidive est punie d'un emprisonnement de deux ans et d'une amende de 6 000 euros.",
-    "texteHtml": "<p>Le fait de licencier un représentant des salariés au conseil d'administration ou de surveillance d'une entreprise du secteur public, d'une société anonyme ou d'une société en commandite par actions, en méconnaissance des dispositions relatives à la procédure d'autorisation administrative prévues par le présent livre, est puni d'un emprisonnement d'un an et d'une amende de 3 750 euros. La récidive est punie d'un emprisonnement de deux ans et d'une amende de 6 000 euros.</p>",
+    "texte": "Le fait de licencier un représentant des salariés au conseil d'administration ou de surveillance d'une entreprise du secteur public, d'une société anonyme ou d'une société en commandite par actions, en méconnaissance des dispositions relatives à la procédure d'autorisation administrative prévues par le présent livre , est puni d'un emprisonnement d'un an et d'une amende de 3 750 euros. La récidive est punie d'un emprisonnement de deux ans et d'une amende de 6 000 euros.",
+    "texteHtml": "<p>Le fait de licencier un représentant des salariés au conseil d'administration ou de surveillance d'une entreprise du secteur public, d'une société anonyme ou d'une société en commandite par actions, en méconnaissance des dispositions relatives à la procédure d'autorisation administrative prévues par le <a href=\"/affichCode.do?cidTexte=LEGITEXT000006072050&idSectionTA=LEGISCTA000006145400&dateTexte=&categorieLien=cid\" title=\"Code du travail -  Livre IV : Les salariés protégés (V)\">présent livre</a>, est puni d'un emprisonnement d'un an et d'une amende de 3 750 euros. La récidive est punie d'un emprisonnement de deux ans et d'une amende de 6 000 euros.</p>",
     "num": "L2436-1",
     "origine": "LEGI",
     "nature": "Article",
@@ -95,8 +95,8 @@
     "sectionParentId": "LEGISCTA000035652586",
     "sectionParentTitre": "Chapitre VI : Salarié membre du conseil d'administration ou de surveillance d'une entreprise",
     "fullSectionsTitre": "Partie législative   &gt; Deuxième partie : Les relations collectives de travail   &gt; Livre IV : Les salariés protégés &gt; Titre III : Dispositions pénales &gt; Chapitre VI : Salarié membre du conseil d'administration ou de surveillance d'une entreprise",
-    "refInjection": "IG-20260114",
-    "idTechInjection": "LEGIARTI000035652583",
+    "refInjection": "MD-20261112_200925_165_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000035652583",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -162,7 +162,21 @@
         "dateDebutCible": "2017-09-24"
       }
     ],
-    "lienCitations": [],
+    "lienCitations": [
+      {
+        "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail -  Livre IV : Les salariés protégés (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "source",
+        "articleNum": "",
+        "articleId": "LEGISCTA000006145400",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1209600000000
+      }
+    ],
     "lienConcordes": [
       {
         "textCid": "LEGITEXT000006072050",

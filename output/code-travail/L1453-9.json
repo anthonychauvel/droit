@@ -5,8 +5,8 @@
     "id": "LEGIARTI000030996659",
     "idTexte": null,
     "type": "AUTONOME",
-    "texte": "L'exercice de la mission de défenseur syndical ne peut être une cause de sanction disciplinaire ou de rupture du contrat de travail. Le licenciement du défenseur syndical est soumis à la procédure d'autorisation administrative prévue au livre IV de la deuxième partie.",
-    "texteHtml": "<p>L'exercice de la mission de défenseur syndical ne peut être une cause de sanction disciplinaire ou de rupture du contrat de travail. <br/><br/> Le licenciement du défenseur syndical est soumis à la procédure d'autorisation administrative prévue au livre IV de la deuxième partie.</p>",
+    "texte": "L'exercice de la mission de défenseur syndical ne peut être une cause de sanction disciplinaire ou de rupture du contrat de travail. Le licenciement du défenseur syndical est soumis à la procédure d'autorisation administrative prévue au livre IV de la deuxième partie .",
+    "texteHtml": "<p>L'exercice de la mission de défenseur syndical ne peut être une cause de sanction disciplinaire ou de rupture du contrat de travail. <br/><br/> Le licenciement du défenseur syndical est soumis à la procédure d'autorisation administrative prévue au <a href=\"/affichCode.do?cidTexte=LEGITEXT000006072050&idSectionTA=LEGISCTA000006145400&dateTexte=&categorieLien=cid\" title=\"Code du travail -  Livre IV : Les salariés protégés (V)\">livre IV de la deuxième partie</a>.</p>",
     "num": "L1453-9",
     "origine": "LEGI",
     "nature": "Article",
@@ -86,8 +86,8 @@
     "sectionParentId": "LEGISCTA000006177899",
     "sectionParentTitre": "Chapitre III : Assistance et représentation des parties.",
     "fullSectionsTitre": "Partie législative   &gt; Première partie : Les relations individuelles de travail &gt; Livre IV : La résolution des litiges - Le conseil de prud'hommes &gt; Titre V : Procédure devant le conseil de prud'hommes  &gt; Chapitre III : Assistance et représentation des parties.",
-    "refInjection": "IG-20261022",
-    "idTechInjection": "LEGIARTI000030996659",
+    "refInjection": "MD-20261113_205655_206_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000030996659",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -141,7 +141,21 @@
         "dateDebutCible": "2015-08-08"
       }
     ],
-    "lienCitations": [],
+    "lienCitations": [
+      {
+        "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail -  Livre IV : Les salariés protégés (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "source",
+        "articleNum": "",
+        "articleId": "LEGISCTA000006145400",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1209600000000
+      }
+    ],
     "lienConcordes": [],
     "lienAutres": [],
     "articleVersions": [

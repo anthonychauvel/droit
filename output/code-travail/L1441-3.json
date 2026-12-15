@@ -5,8 +5,8 @@
     "id": "LEGIARTI000032344956",
     "idTexte": null,
     "type": "AUTONOME",
-    "texte": "Un décret en Conseil d'Etat détermine les conditions d'application du présent chapitre.",
-    "texteHtml": "<p>Un décret en Conseil d'Etat détermine les conditions d'application du présent chapitre. </p><p></p>",
+    "texte": "Un décret en Conseil d'Etat détermine les conditions d'application du présent chapitre .",
+    "texteHtml": "<p>Un décret en Conseil d'Etat détermine les conditions d'application du <a href=\"/affichCode.do?cidTexte=LEGITEXT000006072050&idSectionTA=LEGISCTA000006177896&dateTexte=&categorieLien=cid\" title=\"Code du travail -  Chapitre Ier : Désignation des conseillers prud... (V)\">présent chapitre</a>. </p><p></p>",
     "num": "L1441-3",
     "origine": "LEGI",
     "nature": "Article",
@@ -113,8 +113,8 @@
     "sectionParentId": "LEGISCTA000032344970",
     "sectionParentTitre": "Section 1 : Dispositions générales",
     "fullSectionsTitre": "Partie législative   &gt; Première partie : Les relations individuelles de travail &gt; Livre IV : La résolution des litiges - Le conseil de prud'hommes &gt; Titre IV : Conseillers prud'hommes &gt; Chapitre Ier : Désignation des conseillers prud'hommes &gt; Section 1 : Dispositions générales",
-    "refInjection": "IG-20261020",
-    "idTechInjection": "LEGIARTI000032344956",
+    "refInjection": "MD-20261113_205655_206_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000032344956",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -169,6 +169,19 @@
       }
     ],
     "lienCitations": [
+      {
+        "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail -  Chapitre Ier : Désignation des conseillers prud... (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "source",
+        "articleNum": "",
+        "articleId": "LEGISCTA000006177896",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1209600000000
+      },
       {
         "textCid": "LEGITEXT000006072050",
         "textTitle": "Code du travail - art. L1233-15 (VD)",

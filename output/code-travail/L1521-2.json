@@ -6,7 +6,7 @@
     "idTexte": null,
     "type": "AUTONOME",
     "texte": "Pour l'application de la présente partie en Guadeloupe, en Guyane, en Martinique et à La Réunion et en l'absence de mention particulière spécifique à ces collectivités, les références à la caisse régionale d'assurance maladie sont remplacées par celles de la caisse générale de sécurité sociale dans les départements d'outre-mer.",
-    "texteHtml": "<p>Pour l'application de la présente partie en Guadeloupe, en Guyane, en Martinique et à La Réunion et en l'absence de mention particulière spécifique à ces collectivités, les références à la caisse régionale d'assurance maladie sont remplacées par celles de la caisse générale de sécurité sociale dans les départements d'outre-mer.</p>",
+    "texteHtml": "<p>Pour l'application de la <a href=\"/affichCode.do?cidTexte=LEGITEXT000006072050&idSectionTA=LEGISCTA000006132321&dateTexte=&categorieLien=cid\" title=\"Code du travail -  Première partie : Les relations individuelles d... (V)\">présente partie</a> en Guadeloupe, en Guyane, en Martinique et à La Réunion et en l'absence de mention particulière spécifique à ces collectivités, les références à la caisse régionale d'assurance maladie sont remplacées par celles de la caisse générale de sécurité sociale dans les départements d'outre-mer.</p>",
     "num": "L1521-2",
     "origine": "LEGI",
     "nature": "Article",
@@ -104,8 +104,8 @@
     "sectionParentId": "LEGISCTA000006177905",
     "sectionParentTitre": "Chapitre Ier : Dispositions générales.",
     "fullSectionsTitre": "Partie législative   &gt; Première partie : Les relations individuelles de travail &gt; Livre V : Dispositions relatives à l'outre-mer &gt; Titre II : Guadeloupe, Guyane, Martinique, Mayotte, La Réunion, Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon &gt; Chapitre Ier : Dispositions générales.",
-    "refInjection": "IG-20261020",
-    "idTechInjection": "LEGIARTI000035902375",
+    "refInjection": "MD-20261112_200922_222_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000035902375",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -171,7 +171,21 @@
         "dateDebutCible": "2018-01-01"
       }
     ],
-    "lienCitations": [],
+    "lienCitations": [
+      {
+        "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail -  Première partie : Les relations individuelles d... (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "source",
+        "articleNum": "",
+        "articleId": "LEGISCTA000006132321",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1209600000000
+      }
+    ],
     "lienConcordes": [],
     "lienAutres": [],
     "articleVersions": [

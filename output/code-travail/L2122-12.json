@@ -5,8 +5,8 @@
     "id": "LEGIARTI000019353525",
     "idTexte": null,
     "type": "AUTONOME",
-    "texte": "Un décret détermine les modalités de recueil et de consolidation des résultats aux élections professionnelles pour l'application du présent chapitre.",
-    "texteHtml": "<p>Un décret détermine les modalités de recueil et de consolidation des résultats aux élections professionnelles pour l'application du présent chapitre. </p>",
+    "texte": "Un décret détermine les modalités de recueil et de consolidation des résultats aux élections professionnelles pour l'application du présent chapitre .",
+    "texteHtml": "<p>Un décret détermine les modalités de recueil et de consolidation des résultats aux élections professionnelles pour l'application du <a href=\"/affichCode.do?cidTexte=LEGITEXT000006072050&idSectionTA=LEGISCTA000006177911&dateTexte=&categorieLien=cid\" title=\"Code du travail -  Chapitre II : Syndicats représentatifs. (V)\">présent chapitre</a>. </p>",
     "num": "L2122-12",
     "origine": "LEGI",
     "nature": "Article",
@@ -95,8 +95,8 @@
     "sectionParentId": "LEGISCTA000019353530",
     "sectionParentTitre": "Section 5 : Dispositions d'application",
     "fullSectionsTitre": "Partie législative   &gt; Deuxième partie : Les relations collectives de travail   &gt; Livre Ier : Les syndicats professionnels &gt; Titre II : Représentativité syndicale   &gt; Chapitre II : Syndicats représentatifs. &gt; Section 5 : Dispositions d'application",
-    "refInjection": "IG-20261020",
-    "idTechInjection": "LEGIARTI000019353525",
+    "refInjection": "MD-20261112_200925_165_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000019353525",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -150,7 +150,21 @@
         "dateDebutCible": "2008-08-22"
       }
     ],
-    "lienCitations": [],
+    "lienCitations": [
+      {
+        "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail -  Chapitre II : Syndicats représentatifs. (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "source",
+        "articleNum": "",
+        "articleId": "LEGISCTA000006177911",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1209600000000
+      }
+    ],
     "lienConcordes": [],
     "lienAutres": [],
     "articleVersions": [

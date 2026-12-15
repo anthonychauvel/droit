@@ -122,8 +122,8 @@
     "sectionParentId": "LEGISCTA000043975307",
     "sectionParentTitre": "Section 1 : Formation économique, sociale, environnementale et syndicale",
     "fullSectionsTitre": "Partie législative   &gt; Deuxième partie : Les relations collectives de travail   &gt; Livre Ier : Les syndicats professionnels &gt; Titre IV : Exercice du droit syndical &gt; Chapitre V : Congés et formation économique, sociale et syndicale des salariés appelés à exercer des fonctions syndicales. &gt; Section 1 : Formation économique, sociale et syndicale",
-    "refInjection": "IG-20261020",
-    "idTechInjection": "LEGIARTI000033023326",
+    "refInjection": "MD-20261214_210426_596_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000033023326",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -217,6 +217,19 @@
         "dateDebut": 1581033600000
       },
       {
+        "textCid": "JORFTEXT000055241401",
+        "textTitle": "Arrêté du 1er décembre 2026 (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "cible",
+        "articleNum": "",
+        "articleId": "LEGITEXT000055244608",
+        "natureText": "ARRETE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 1797120000000,
+        "dateDebut": 1797206400000
+      },
+      {
         "textCid": "LEGITEXT000006072050",
         "textTitle": "Code du travail - art. L2145-3 (V)",
         "linkType": "CITATION",
@@ -275,20 +288,20 @@
         "ordre": null
       },
       {
-        "id": "LEGIARTI000028699280",
-        "etat": "MODIFIE",
-        "version": "2.0",
-        "dateDebut": 1394150400000,
-        "dateFin": 1470787200000,
-        "numero": null,
-        "ordre": null
-      },
-      {
         "id": "LEGIARTI000033023326",
         "etat": "VIGUEUR",
         "version": "2.0",
         "dateDebut": 1470787200000,
         "dateFin": 32472144000000,
+        "numero": null,
+        "ordre": null
+      },
+      {
+        "id": "LEGIARTI000028699280",
+        "etat": "MODIFIE",
+        "version": "2.0",
+        "dateDebut": 1394150400000,
+        "dateFin": 1470787200000,
         "numero": null,
         "ordre": null
       }

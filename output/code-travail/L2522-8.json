@@ -5,8 +5,8 @@
     "id": "LEGIARTI000006902397",
     "idTexte": null,
     "type": "AUTONOME",
-    "texte": "Dans les entreprises publiques et les établissements publics industriels et commerciaux employant du personnel sous statut, les conflits collectifs de travail peuvent être soumis à des procédures de conciliation dans les conditions définies à la présente section.",
-    "texteHtml": "<p></p>   Dans les entreprises publiques et les établissements publics industriels et commerciaux employant du personnel sous statut, les conflits collectifs de travail peuvent être soumis à des procédures de conciliation dans les conditions définies à la présente section.<p></p><p></p>",
+    "texte": "Dans les entreprises publiques et les établissements publics industriels et commerciaux employant du personnel sous statut, les conflits collectifs de travail peuvent être soumis à des procédures de conciliation dans les conditions définies à la présente section .",
+    "texteHtml": "<p></p>   Dans les entreprises publiques et les établissements publics industriels et commerciaux employant du personnel sous statut, les conflits collectifs de travail peuvent être soumis à des procédures de conciliation dans les conditions définies à la <a href=\"/affichCode.do?cidTexte=LEGITEXT000006072050&idSectionTA=LEGISCTA000006189619&dateTexte=&categorieLien=cid\" title=\"Code du travail -  Section 3 : Entreprises publiques et établissem... (V)\">présente section</a>.<p></p><p></p>",
     "num": "L2522-8",
     "origine": "LEGI",
     "nature": "Article",
@@ -95,8 +95,8 @@
     "sectionParentId": "LEGISCTA000006189619",
     "sectionParentTitre": "Section 3 : Entreprises publiques et établissements publics industriels et commerciaux.",
     "fullSectionsTitre": "Partie législative   &gt; Deuxième partie : Les relations collectives de travail   &gt; Livre V : Les conflits collectifs  &gt; Titre II : Procédure de règlement des conflits collectifs  &gt; Chapitre II : Conciliation &gt; Section 3 : Entreprises publiques et établissements publics industriels et commerciaux.",
-    "refInjection": "IG-20260122",
-    "idTechInjection": "LEGIARTI000006902397",
+    "refInjection": "MD-20261112_200925_165_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000006902397",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -150,7 +150,21 @@
         "dateDebutCible": "2999-01-01"
       }
     ],
-    "lienCitations": [],
+    "lienCitations": [
+      {
+        "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail -  Section 3 : Entreprises publiques et établissem... (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "source",
+        "articleNum": "",
+        "articleId": "LEGISCTA000006189619",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1209600000000
+      }
+    ],
     "lienConcordes": [
       {
         "textCid": "LEGITEXT000006072050",

@@ -6,7 +6,7 @@
     "idTexte": null,
     "type": "AUTONOME",
     "texte": "Dans le cas prévu à l'article L. 2353-1 , l'immatriculation de la société européenne ne peut intervenir que si les parties décident de mettre en oeuvre les dispositions du présent chapitre ainsi que du chapitre IV ou que si les dirigeants des sociétés participantes s'engagent à en faire application.",
-    "texteHtml": "<p></p>Dans le cas prévu à l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006902241&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L2353-1 (V)\">L. 2353-1</a>, l'immatriculation de la société européenne ne peut intervenir que si les parties décident de mettre en oeuvre les dispositions du présent chapitre ainsi que du chapitre IV ou que si les dirigeants des sociétés participantes s'engagent à en faire application.<p></p><p></p>",
+    "texteHtml": "<p></p>Dans le cas prévu à l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006902241&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L2353-1 (V)\">L. 2353-1</a>, l'immatriculation de la société européenne ne peut intervenir que si les parties décident de mettre en oeuvre les dispositions du <a href=\"/affichCode.do?cidTexte=LEGITEXT000006072050&idSectionTA=LEGISCTA000006177972&dateTexte=&categorieLien=cid\" title=\"Code du travail -  Chapitre III : Comité de la société européenne ... (V)\">présent chapitre</a> ainsi que du <a href=\"/affichCode.do?cidTexte=LEGITEXT000006072050&idSectionTA=LEGISCTA000006177973&dateTexte=&categorieLien=cid\" title=\"Code du travail -  Chapitre IV : Dispositions applicables postérie... (V)\">chapitre IV</a> ou que si les dirigeants des sociétés participantes s'engagent à en faire application.<p></p><p></p>",
     "num": "L2353-2",
     "origine": "LEGI",
     "nature": "Article",
@@ -104,8 +104,8 @@
     "sectionParentId": "LEGISCTA000006195738",
     "sectionParentTitre": "Sous-section 1 : Mise en place.",
     "fullSectionsTitre": "Partie législative   &gt; Deuxième partie : Les relations collectives de travail   &gt; Livre III : Les institutions représentatives du personnel &gt; Titre V : Implication des salariés dans la société européenne et comité de la société européenne    &gt; Chapitre III : Comité de la société européenne et participation des salariés en l'absence d'accord &gt; Section 1 : Comité de la société européenne &gt; Sous-section 1 : Mise en place.",
-    "refInjection": "IG-20261020",
-    "idTechInjection": "LEGIARTI000006902242",
+    "refInjection": "MD-20261112_200925_165_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000006902242",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -160,6 +160,32 @@
       }
     ],
     "lienCitations": [
+      {
+        "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail -  Chapitre III : Comité de la société européenne ... (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "source",
+        "articleNum": "",
+        "articleId": "LEGISCTA000006177972",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1209600000000
+      },
+      {
+        "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail -  Chapitre IV : Dispositions applicables postérie... (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "source",
+        "articleNum": "",
+        "articleId": "LEGISCTA000006177973",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1209600000000
+      },
       {
         "textCid": "LEGITEXT000006072050",
         "textTitle": "Code du travail - art. D2353-1 (VD)",

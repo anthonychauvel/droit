@@ -6,7 +6,7 @@
     "idTexte": null,
     "type": "AUTONOME",
     "texte": "Les actes accomplis en exécution des dispositions du présent chapitre sont dispensés des droits de timbre et d'enregistrement.",
-    "texteHtml": "<p></p>   Les actes accomplis en exécution des dispositions du présent chapitre sont dispensés des droits de timbre et d'enregistrement.<p></p><p></p>",
+    "texteHtml": "<p></p>   Les actes accomplis en exécution des dispositions du <a href=\"/affichCode.do?cidTexte=LEGITEXT000006072050&idSectionTA=LEGISCTA000006177993&dateTexte=&categorieLien=cid\" title=\"Code du travail -  Chapitre IV : Arbitrage (V)\">présent chapitre</a> sont dispensés des droits de timbre et d'enregistrement.<p></p><p></p>",
     "num": "L2524-10",
     "origine": "LEGI",
     "nature": "Article",
@@ -95,8 +95,8 @@
     "sectionParentId": "LEGISCTA000006189625",
     "sectionParentTitre": "Section 2 : Cour supérieure d'arbitrage.",
     "fullSectionsTitre": "Partie législative   &gt; Deuxième partie : Les relations collectives de travail   &gt; Livre V : Les conflits collectifs  &gt; Titre II : Procédure de règlement des conflits collectifs  &gt; Chapitre IV : Arbitrage &gt; Section 2 : Cour supérieure d'arbitrage.",
-    "refInjection": "IG-20260114",
-    "idTechInjection": "LEGIARTI000006902426",
+    "refInjection": "MD-20261112_200922_222_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000006902426",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -150,7 +150,21 @@
         "dateDebutCible": "2999-01-01"
       }
     ],
-    "lienCitations": [],
+    "lienCitations": [
+      {
+        "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail -  Chapitre IV : Arbitrage (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "source",
+        "articleNum": "",
+        "articleId": "LEGISCTA000006177993",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1209600000000
+      }
+    ],
     "lienConcordes": [
       {
         "textCid": "LEGITEXT000006072050",

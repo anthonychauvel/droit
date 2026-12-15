@@ -6,7 +6,7 @@
     "idTexte": null,
     "type": "AUTONOME",
     "texte": "Les dispositions du présent titre sont applicables quel que soit le nombre de salariés employés.",
-    "texteHtml": "<p></p>   Les dispositions du présent titre sont applicables quel que soit le nombre de salariés employés.<p></p><p></p>",
+    "texteHtml": "<p></p>   Les dispositions du <a href=\"/affichCode.do?cidTexte=LEGITEXT000006072050&idSectionTA=LEGISCTA000006160741&dateTexte=&categorieLien=cid\" title=\"Code du travail -  Titre III : Comité de groupe (V)\">présent titre</a> sont applicables quel que soit le nombre de salariés employés.<p></p><p></p>",
     "num": "L2331-6",
     "origine": "LEGI",
     "nature": "Article",
@@ -86,8 +86,8 @@
     "sectionParentId": "LEGISCTA000006177959",
     "sectionParentTitre": "Chapitre Ier : Mise en place.",
     "fullSectionsTitre": "Partie législative   &gt; Deuxième partie : Les relations collectives de travail   &gt; Livre III : Les institutions représentatives du personnel &gt; Titre III : Comité de groupe &gt; Chapitre Ier : Mise en place.",
-    "refInjection": "IG-20261022",
-    "idTechInjection": "LEGIARTI000006902136",
+    "refInjection": "MD-20261112_200922_222_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000006902136",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -156,17 +156,17 @@
         "dateDebut": 1388534400000
       },
       {
-        "textCid": "KALITEXT000046725869",
-        "textTitle": "relatif à la révision des dispositions conventi... - art. 5 (VNE)",
+        "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail -  Titre III : Comité de groupe (V)",
         "linkType": "CITATION",
-        "linkOrientation": "cible",
-        "articleNum": "5",
-        "articleId": "KALIARTI000046725880",
-        "natureText": "Avenant",
+        "linkOrientation": "source",
+        "articleNum": "",
+        "articleId": "LEGISCTA000006160741",
+        "natureText": "CODE",
         "parentCid": null,
         "numTexte": "",
-        "datePubli": 1670803200000,
-        "dateDebut": 1663286400000
+        "datePubli": 32472144000000,
+        "dateDebut": 1209600000000
       },
       {
         "textCid": "LEGITEXT000006072050",
@@ -219,6 +219,19 @@
         "numTexte": "",
         "datePubli": 32472144000000,
         "dateDebut": 1262304000000
+      },
+      {
+        "textCid": "KALITEXT000046725869",
+        "textTitle": "relatif à la révision des dispositions conventi... - art. 5 (VNE)",
+        "linkType": "CITATION",
+        "linkOrientation": "cible",
+        "articleNum": "5",
+        "articleId": "KALIARTI000046725880",
+        "natureText": "Avenant",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1663286400000
       }
     ],
     "lienConcordes": [

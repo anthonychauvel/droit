@@ -6,7 +6,7 @@
     "idTexte": null,
     "type": "AUTONOME",
     "texte": "Les dispositions de la sous-section 2 de la section 1 du chapitre III bis du livre Ier du code de la sécurité sociale relatives au chèque emploi associatif et du chapitre II du titre VII du livre II de la première partie du présent code s'appliquent en Guadeloupe, en Guyane, en Martinique, à Mayotte, à La Réunion, à Saint-Barthélemy, à Saint-Martin et à Saint-Pierre-et-Miquelon.",
-    "texteHtml": "<p>Les dispositions de la sous-section 2 de la section 1 du chapitre III bis du livre Ier du code de la sécurité sociale relatives au chèque emploi associatif et du chapitre II du titre VII du livre II de la première partie du présent code s'appliquent en Guadeloupe, en Guyane, en Martinique, à Mayotte, à La Réunion, à Saint-Barthélemy, à Saint-Martin et à Saint-Pierre-et-Miquelon.</p>",
+    "texteHtml": "<p>Les dispositions de la sous-section 2 de la section 1 du chapitre III bis du livre Ier du code de la sécurité sociale relatives au chèque emploi associatif et du <a href=\"/affichCode.do?cidTexte=LEGITEXT000006072050&idSectionTA=LEGISCTA000006177881&dateTexte=&categorieLien=cid\" title=\"Code du travail -  Chapitre II : Chèque-emploi associatif. (V)\">chapitre II du titre VII du livre II de la première partie du présent code</a> s'appliquent en Guadeloupe, en Guyane, en Martinique, à Mayotte, à La Réunion, à Saint-Barthélemy, à Saint-Martin et à Saint-Pierre-et-Miquelon.</p>",
     "num": "L1522-2",
     "origine": "LEGI",
     "nature": "Article",
@@ -113,8 +113,8 @@
     "sectionParentId": "LEGISCTA000030751733",
     "sectionParentTitre": "Chapitre II : Dispositifs simplifiés de déclaration et de recouvrement de cotisations et de contributions sociales",
     "fullSectionsTitre": "Partie législative   &gt; Première partie : Les relations individuelles de travail &gt; Livre V : Dispositions relatives à l'outre-mer &gt; Titre II : Guadeloupe, Guyane, Martinique, Mayotte, La Réunion, Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon &gt; Chapitre II : Dispositifs simplifiés de déclaration et de recouvrement de cotisations et de contributions sociales",
-    "refInjection": "IG-20261022",
-    "idTechInjection": "LEGIARTI000035910356",
+    "refInjection": "MD-20261112_200922_222_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000035910356",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -180,7 +180,21 @@
         "dateDebutCible": "2018-01-01"
       }
     ],
-    "lienCitations": [],
+    "lienCitations": [
+      {
+        "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail -  Chapitre II : Chèque-emploi associatif. (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "source",
+        "articleNum": "",
+        "articleId": "LEGISCTA000006177881",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1209600000000
+      }
+    ],
     "lienConcordes": [
       {
         "textCid": "LEGITEXT000006072050",

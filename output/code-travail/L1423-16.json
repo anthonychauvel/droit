@@ -5,8 +5,8 @@
     "id": "LEGIARTI000006901482",
     "idTexte": null,
     "type": "AUTONOME",
-    "texte": "Un décret en Conseil d'Etat détermine les conditions d'application du présent chapitre.",
-    "texteHtml": "<p></p>   Un décret en Conseil d'Etat détermine les conditions d'application du présent chapitre.<p></p><p></p>",
+    "texte": "Un décret en Conseil d'Etat détermine les conditions d'application du présent chapitre .",
+    "texteHtml": "<p></p>   Un décret en Conseil d'Etat détermine les conditions d'application du <a href=\"/affichCode.do?cidTexte=LEGITEXT000006072050&idSectionTA=LEGISCTA000006177894&dateTexte=&categorieLien=cid\" title=\"Code du travail -  Chapitre III : Organisation et fonctionnement (V)\">présent chapitre</a>.<p></p><p></p>",
     "num": "L1423-16",
     "origine": "LEGI",
     "nature": "Article",
@@ -95,8 +95,8 @@
     "sectionParentId": "LEGISCTA000006189491",
     "sectionParentTitre": "Section 6 : Dispositions d'application.",
     "fullSectionsTitre": "Partie législative   &gt; Première partie : Les relations individuelles de travail &gt; Livre IV : La résolution des litiges - Le conseil de prud'hommes &gt; Titre II : Institution, organisation et fonctionnement &gt; Chapitre III : Organisation et fonctionnement &gt; Section 6 : Dispositions d'application.",
-    "refInjection": "IG-20261022",
-    "idTechInjection": "LEGIARTI000006901482",
+    "refInjection": "MD-20261113_205651_206_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000006901482",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -150,7 +150,21 @@
         "dateDebutCible": "2999-01-01"
       }
     ],
-    "lienCitations": [],
+    "lienCitations": [
+      {
+        "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail -  Chapitre III : Organisation et fonctionnement (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "source",
+        "articleNum": "",
+        "articleId": "LEGISCTA000006177894",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1209600000000
+      }
+    ],
     "lienConcordes": [],
     "lienAutres": [],
     "articleVersions": [

@@ -5,8 +5,8 @@
     "id": "LEGIARTI000036262383",
     "idTexte": null,
     "type": "AUTONOME",
-    "texte": "Lorsque l'employeur envisage de procéder à un licenciement collectif pour motif économique, le comité social et économique est consulté dans les conditions prévues par le titre III du livre II de la première partie du présent code.",
-    "texteHtml": "<p>Lorsque l'employeur envisage de procéder à un licenciement collectif pour motif économique, le comité social et économique est consulté dans les conditions prévues par le titre III du livre II de la première partie du présent code.</p>",
+    "texte": "Lorsque l'employeur envisage de procéder à un licenciement collectif pour motif économique, le comité social et économique est consulté dans les conditions prévues par le titre III du livre II de la première partie du présent code .",
+    "texteHtml": "<p>Lorsque l'employeur envisage de procéder à un licenciement collectif pour motif économique, le comité social et économique est consulté dans les conditions prévues par le <a href=\"/affichCode.do?cidTexte=LEGITEXT000006072050&idSectionTA=LEGISCTA000006160710&dateTexte=&categorieLien=cid\" title=\"Code du travail -  Titre III : Rupture du contrat de travail à dur... (V)\">titre III du livre II de la première partie du présent code</a>.</p>",
     "num": "L2312-40",
     "origine": "LEGI",
     "nature": "Article",
@@ -140,8 +140,8 @@
     "sectionParentId": "LEGISCTA000035610281",
     "sectionParentTitre": "  Sous-paragraphe 3 : Licenciement collectif pour motif économique",
     "fullSectionsTitre": "Partie législative   &gt; Deuxième partie : Les relations collectives de travail   &gt; Livre III : Les institutions représentatives du personnel &gt; Titre Ier : Comité social et économique &gt; Chapitre II : Attributions &gt; Section 3 : Attributions du comité social et économique dans les entreprises d'au moins cinquante salariés &gt; Sous-section 4 : Consultations et informations ponctuelles &gt; Paragraphe 1er : Ordre public &gt;   Sous-paragraphe 3 : Licenciement collectif pour motif économique",
-    "refInjection": "IG-20261020",
-    "idTechInjection": "LEGIARTI000036262383",
+    "refInjection": "MD-20261112_200925_165_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000036262383",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -196,6 +196,19 @@
       }
     ],
     "lienCitations": [
+      {
+        "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail -  Titre III : Rupture du contrat de travail à dur... (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "source",
+        "articleNum": "",
+        "articleId": "LEGISCTA000006160710",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1209600000000
+      },
       {
         "textCid": "LEGITEXT000006070633",
         "textTitle": "Code général des collectivités territoriales - art. R1233-16 (VD)",
