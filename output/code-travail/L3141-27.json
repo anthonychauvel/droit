@@ -6,7 +6,7 @@
     "idTexte": null,
     "type": "AUTONOME",
     "texte": "Les dispositions de la présente section ne portent atteinte ni aux stipulations contractuelles ni aux usages qui assurent des indemnités de congé d'un montant plus élevé.",
-    "texteHtml": "<p>Les dispositions de la présente section ne portent atteinte ni aux stipulations contractuelles ni aux usages qui assurent des indemnités de congé d'un montant plus élevé. </p><p></p><p></p>",
+    "texteHtml": "<p>Les dispositions de la <a href=\"/affichCode.do?cidTexte=LEGITEXT000006072050&idSectionTA=LEGISCTA000006189650&dateTexte=&categorieLien=cid\" title=\"Code du travail -  Section 4 : Indemnité de congés (V)\">présente section</a> ne portent atteinte ni aux stipulations contractuelles ni aux usages qui assurent des indemnités de congé d'un montant plus élevé. </p><p></p><p></p>",
     "num": "L3141-27",
     "origine": "LEGI",
     "nature": "Article",
@@ -113,8 +113,8 @@
     "sectionParentId": "LEGISCTA000033008579",
     "sectionParentTitre": "Sous-section unique : Ordre public.",
     "fullSectionsTitre": "Partie législative   &gt; Troisième partie : Durée du travail, salaire, intéressement, participation et épargne salariale     &gt; Livre Ier : Durée du travail, repos et congés &gt; Titre IV : Congés payés et autres congés &gt; Chapitre Ier : Congés payés &gt; Section 4 : Indemnité de congés &gt; Sous-section unique : Ordre public.",
-    "refInjection": "IG-20261022",
-    "idTechInjection": "LEGIARTI000033020687",
+    "refInjection": "MD-20261112_200922_222_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000033020687",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -183,6 +183,19 @@
     "lienCitations": [
       {
         "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail -  Section 4 : Indemnité de congés (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "source",
+        "articleNum": "",
+        "articleId": "LEGISCTA000006189650",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1209600000000
+      },
+      {
+        "textCid": "LEGITEXT000006072050",
         "textTitle": "Code du travail - art. L3141-28 (VD)",
         "linkType": "CITATION",
         "linkOrientation": "cible",
@@ -218,7 +231,7 @@
         "parentCid": null,
         "numTexte": "",
         "datePubli": 32472144000000,
-        "dateDebut": 1788220800000
+        "dateDebut": 1798761600000
       }
     ],
     "lienConcordes": [

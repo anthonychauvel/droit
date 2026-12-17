@@ -113,8 +113,8 @@
     "sectionParentId": "LEGISCTA000033008579",
     "sectionParentTitre": "Sous-section unique : Ordre public.",
     "fullSectionsTitre": "Partie législative   &gt; Troisième partie : Durée du travail, salaire, intéressement, participation et épargne salariale     &gt; Livre Ier : Durée du travail, repos et congés &gt; Titre IV : Congés payés et autres congés &gt; Chapitre Ier : Congés payés &gt; Section 4 : Indemnité de congés &gt; Sous-section unique : Ordre public.",
-    "refInjection": "IG-20261022",
-    "idTechInjection": "LEGIARTI000033020678",
+    "refInjection": "MD-20261112_200925_165_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000033020678",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -180,7 +180,21 @@
         "dateDebutCible": "2016-08-10"
       }
     ],
-    "lienCitations": [],
+    "lienCitations": [
+      {
+        "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail - art. L3141-30 (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "cible",
+        "articleNum": "L3141-30",
+        "articleId": "LEGIARTI000033020675",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1470787200000
+      }
+    ],
     "lienConcordes": [
       {
         "textCid": "LEGITEXT000006072050",
