@@ -86,8 +86,8 @@
     "sectionParentId": "LEGISCTA000006178254",
     "sectionParentTitre": "Chapitre II : Définitions.",
     "fullSectionsTitre": "Partie législative   &gt; Septième partie : Dispositions particulières à certaines professions et activités  &gt; Livre IV : Travailleurs à domicile &gt; Titre Ier : Dispositions générales  &gt; Chapitre II : Définitions.",
-    "refInjection": "IG-20261020",
-    "idTechInjection": "LEGIARTI000006904758",
+    "refInjection": "MD-20261208_205909_780_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000006904758",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -141,7 +141,34 @@
         "dateDebutCible": "2999-01-01"
       }
     ],
-    "lienCitations": [],
+    "lienCitations": [
+      {
+        "textCid": "LEGITEXT000006069577",
+        "textTitle": "Code général des impôts, CGI. - art. 256 A",
+        "linkType": "CITATION",
+        "linkOrientation": "cible",
+        "articleNum": "256 A",
+        "articleId": "LEGIARTI000018619382",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1209600000000
+      },
+      {
+        "textCid": "LEGITEXT000006069577",
+        "textTitle": "Code général des impôts, CGI. - art. 80 (VT)",
+        "linkType": "CITATION",
+        "linkOrientation": "cible",
+        "articleNum": "80",
+        "articleId": "LEGIARTI000033971416",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1485648000000
+      }
+    ],
     "lienConcordes": [
       {
         "textCid": "LEGITEXT000006072050",
