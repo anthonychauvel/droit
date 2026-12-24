@@ -2,17 +2,17 @@
   "executionTime": 0,
   "dereferenced": false,
   "article": {
-    "id": "LEGIARTI000018537540",
+    "id": "LEGIARTI000055315087",
     "idTexte": null,
     "type": "AUTONOME",
-    "texte": "Pour les entreprises de travail temporaire, les relevés mensuels des contrats de mission, prévus à l'article L. 1251-46 , tiennent lieu d'attestation pour leurs salariés qui en sont titulaires, sous réserve de la production, par leur employeur, des informations complémentaires figurant dans le modèle d'attestation prévu à l'article R. 1234-10 .",
-    "texteHtml": "<p><br/>Pour les entreprises de travail temporaire, les relevés mensuels des contrats de mission, prévus à l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006901302&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L1251-46 (V)\">L. 1251-46</a>, tiennent lieu d'attestation pour leurs salariés qui en sont titulaires, sous réserve de la production, par leur employeur, des informations complémentaires figurant dans le modèle d'attestation prévu à l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000018483215&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. R1234-10 (VD)\">R. 1234-10</a>.</p>",
+    "texte": "Pour les entreprises de travail temporaire, les relevés mensuels des contrats de mission, prévus à l'article L. 1251-46 , tiennent lieu de document d'assurance chômage pour leurs salariés qui en sont titulaires, sous réserve de la production, par leur employeur, des informations complémentaires figurant dans le modèle de document d'assurance chômage prévu à l'article R. 1234-10 .",
+    "texteHtml": "<p>Pour les entreprises de travail temporaire, les relevés mensuels des contrats de mission, prévus à l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006901302&dateTexte=&categorieLien=cid\">L. 1251-46</a>, tiennent lieu de document d'assurance chômage pour leurs salariés qui en sont titulaires, sous réserve de la production, par leur employeur, des informations complémentaires figurant dans le modèle de document d'assurance chômage prévu à l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000055315096&dateTexte=&categorieLien=id\" title=\"Code du travail - art. R1234-10 (V)\">R. 1234-10</a>.</p>",
     "num": "R1234-12",
     "origine": "LEGI",
     "nature": "Article",
-    "versionArticle": "1.0",
+    "versionArticle": "2.0",
     "etat": "VIGUEUR",
-    "dateDebut": 1209600000000,
+    "dateDebut": 1797984000000,
     "dateFin": 32472144000000,
     "dateDebutExtension": 32472144000000,
     "dateFinExtension": 32472144000000,
@@ -66,26 +66,17 @@
           "etat": "VIGUEUR"
         },
         {
-          "debut": "2008-05-01",
+          "debut": "2026-12-23",
           "fin": "2999-01-01",
-          "titre": "Section 2 : Documents remis par l'employeur",
+          "titre": "Section 3 : Document d'assurance chômage",
           "xPath": "/ARTICLE/CONTEXTE/TEXTE/TM/TM/TM/TM/TM/TM/TITRE_TM",
-          "cid": "LEGISCTA000018483198",
-          "id": "LEGISCTA000018537560",
-          "etat": "VIGUEUR"
-        },
-        {
-          "debut": "2008-05-01",
-          "fin": "2999-01-01",
-          "titre": "Sous-section 3 : Attestation d'assurance chômage",
-          "xPath": "/ARTICLE/CONTEXTE/TEXTE/TM/TM/TM/TM/TM/TM/TM/TITRE_TM",
           "cid": "LEGISCTA000018483210",
-          "id": "LEGISCTA000018537548",
+          "id": "LEGISCTA000055315105",
           "etat": "VIGUEUR"
         }
       ],
       "nombreVersionParent": 1,
-      "longeurChemin": 53,
+      "longeurChemin": 50,
       "titreTxt": [
         {
           "debut": "1973-01-03",
@@ -101,11 +92,11 @@
     "cid": "LEGIARTI000018483219",
     "cidTexte": null,
     "sectionParentCid": "LEGISCTA000018483210",
-    "sectionParentId": "LEGISCTA000018537548",
-    "sectionParentTitre": "Sous-section 3 : Attestation d'assurance chômage",
-    "fullSectionsTitre": "Partie réglementaire   &gt; Première partie : Les relations individuelles de travail  &gt; Livre II : Le contrat de travail  &gt; Titre III : Rupture du contrat de travail à durée indéterminée  &gt; Chapitre IV : Conséquences du licenciement &gt; Section 2 : Documents remis par l'employeur &gt; Sous-section 3 : Attestation d'assurance chômage",
-    "refInjection": "IG-20261020",
-    "idTechInjection": "LEGIARTI000018537540",
+    "sectionParentId": "LEGISCTA000055315105",
+    "sectionParentTitre": "Section 3 : Document d'assurance chômage",
+    "fullSectionsTitre": "Partie réglementaire   &gt; Première partie : Les relations individuelles de travail  &gt; Livre II : Le contrat de travail  &gt; Titre III : Rupture du contrat de travail à durée indéterminée  &gt; Chapitre IV : Conséquences du licenciement &gt; Section 3 : Document d'assurance chômage",
+    "refInjection": "MD-20261222_204113_672_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000055315087",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -147,22 +138,22 @@
     "conteneurs": [],
     "lienModifications": [
       {
-        "textCid": "JORFTEXT000018442415",
-        "textTitle": "Décret n°2008-244 du 7 mars 2008 - art. (V)",
-        "linkType": "CREE",
+        "textCid": "JORFTEXT000055309108",
+        "textTitle": "Décret n°2026-1214 du 21 décembre 2026 - art. 1",
+        "linkType": "MODIFIE",
         "linkOrientation": "cible",
-        "articleNum": "Annexe",
-        "articleId": "LEGIARTI000018456736",
+        "articleNum": "1",
+        "articleId": "LEGIARTI000055310466",
         "natureText": "DECRET",
-        "datePubliTexte": "2008-03-12",
-        "dateSignaTexte": "2008-03-07",
-        "dateDebutCible": "2008-03-13"
+        "datePubliTexte": "2026-12-22",
+        "dateSignaTexte": "2026-12-21",
+        "dateDebutCible": "2026-12-23"
       }
     ],
     "lienCitations": [
       {
         "textCid": "LEGITEXT000006072050",
-        "textTitle": "Code du travail - art. L1251-46 (V)",
+        "textTitle": "Code du travail - art. L1251-46",
         "linkType": "CITATION",
         "linkOrientation": "source",
         "articleNum": "L1251-46",
@@ -175,16 +166,16 @@
       },
       {
         "textCid": "LEGITEXT000006072050",
-        "textTitle": "Code du travail - art. R1234-10 (VD)",
+        "textTitle": "Code du travail - art. R1234-10 (V)",
         "linkType": "CITATION",
         "linkOrientation": "source",
         "articleNum": "R1234-10",
-        "articleId": "LEGIARTI000018483215",
+        "articleId": "LEGIARTI000055315096",
         "natureText": "CODE",
         "parentCid": null,
         "numTexte": "",
         "datePubli": 32472144000000,
-        "dateDebut": 1209600000000
+        "dateDebut": 1797984000000
       }
     ],
     "lienConcordes": [
@@ -202,9 +193,18 @@
     "articleVersions": [
       {
         "id": "LEGIARTI000018537540",
-        "etat": "VIGUEUR",
+        "etat": "MODIFIE",
         "version": "1.0",
         "dateDebut": 1209600000000,
+        "dateFin": 1797984000000,
+        "numero": null,
+        "ordre": null
+      },
+      {
+        "id": "LEGIARTI000055315087",
+        "etat": "VIGUEUR",
+        "version": "2.0",
+        "dateDebut": 1797984000000,
         "dateFin": 32472144000000,
         "numero": null,
         "ordre": null
@@ -214,7 +214,7 @@
       "R1234-12",
       "1234-12"
     ],
-    "versionPrecedente": null,
+    "versionPrecedente": "LEGIARTI000018537540",
     "conditionDiffere": null,
     "historique": null,
     "surtitre": null,
@@ -223,7 +223,7 @@
     "infosComplementairesHtml": null,
     "infosRestructurationBranche": null,
     "infosRestructurationBrancheHtml": null,
-    "isMultipleVersions": false,
+    "isMultipleVersions": true,
     "comporteLiensSP": false
   }
 }

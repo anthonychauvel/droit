@@ -2,17 +2,17 @@
   "executionTime": 0,
   "dereferenced": false,
   "article": {
-    "id": "LEGIARTI000018537542",
+    "id": "LEGIARTI000055315092",
     "idTexte": null,
     "type": "AUTONOME",
-    "texte": "Les entreprises de travail temporaire, pour leurs salariés titulaires d'un contrat de mission, et les associations intermédiaires, pour leurs salariés embauchés en contrat de travail à durée déterminée en vue d'être mis à disposition, peuvent ne remettre les attestations et justifications mentionnées à l'article R. 1234-9 que sur demande du salarié, à la condition que le contrat de travail mentionne le droit pour le salarié d'obtenir sans délai ces documents dès le jour d'expiration du contrat.",
-    "texteHtml": "<p><br/>Les entreprises de travail temporaire, pour leurs salariés titulaires d'un contrat de mission, et les associations intermédiaires, pour leurs salariés embauchés en contrat de travail à durée déterminée en vue d'être mis à disposition, peuvent ne remettre les attestations et justifications mentionnées à l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000018483212&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. R1234-9 (VD)\">R. 1234-9</a> que sur demande du salarié, à la condition que le contrat de travail mentionne le droit pour le salarié d'obtenir sans délai ces documents dès le jour d'expiration du contrat.</p>",
+    "texte": "Les entreprises de travail temporaire, pour leurs salariés titulaires d'un contrat de mission, et les associations intermédiaires, pour leurs salariés embauchés en contrat de travail à durée déterminée en vue d'être mis à disposition, peuvent ne délivrer le document d'assurance chômage mentionné à l'article R. 1234-9 que sur demande du salarié, à la condition que le contrat de travail mentionne le droit pour le salarié d'obtenir sans délai ce document dès le jour d'expiration du contrat.",
+    "texteHtml": "<p>Les entreprises de travail temporaire, pour leurs salariés titulaires d'un contrat de mission, et les associations intermédiaires, pour leurs salariés embauchés en contrat de travail à durée déterminée en vue d'être mis à disposition, peuvent ne délivrer le document d'assurance chômage mentionné à l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000055315100&dateTexte=&categorieLien=id\" title=\"Code du travail - art. R1234-9 (VT)\">R. 1234-9</a> que sur demande du salarié, à la condition que le contrat de travail mentionne le droit pour le salarié d'obtenir sans délai ce document dès le jour d'expiration du contrat.</p>",
     "num": "R1234-11",
     "origine": "LEGI",
     "nature": "Article",
-    "versionArticle": "1.0",
+    "versionArticle": "2.0",
     "etat": "VIGUEUR",
-    "dateDebut": 1209600000000,
+    "dateDebut": 1797984000000,
     "dateFin": 32472144000000,
     "dateDebutExtension": 32472144000000,
     "dateFinExtension": 32472144000000,
@@ -66,26 +66,17 @@
           "etat": "VIGUEUR"
         },
         {
-          "debut": "2008-05-01",
+          "debut": "2026-12-23",
           "fin": "2999-01-01",
-          "titre": "Section 2 : Documents remis par l'employeur",
+          "titre": "Section 3 : Document d'assurance chômage",
           "xPath": "/ARTICLE/CONTEXTE/TEXTE/TM/TM/TM/TM/TM/TM/TITRE_TM",
-          "cid": "LEGISCTA000018483198",
-          "id": "LEGISCTA000018537560",
-          "etat": "VIGUEUR"
-        },
-        {
-          "debut": "2008-05-01",
-          "fin": "2999-01-01",
-          "titre": "Sous-section 3 : Attestation d'assurance chômage",
-          "xPath": "/ARTICLE/CONTEXTE/TEXTE/TM/TM/TM/TM/TM/TM/TM/TITRE_TM",
           "cid": "LEGISCTA000018483210",
-          "id": "LEGISCTA000018537548",
+          "id": "LEGISCTA000055315105",
           "etat": "VIGUEUR"
         }
       ],
       "nombreVersionParent": 1,
-      "longeurChemin": 53,
+      "longeurChemin": 50,
       "titreTxt": [
         {
           "debut": "1973-01-03",
@@ -101,11 +92,11 @@
     "cid": "LEGIARTI000018483217",
     "cidTexte": null,
     "sectionParentCid": "LEGISCTA000018483210",
-    "sectionParentId": "LEGISCTA000018537548",
-    "sectionParentTitre": "Sous-section 3 : Attestation d'assurance chômage",
-    "fullSectionsTitre": "Partie réglementaire   &gt; Première partie : Les relations individuelles de travail  &gt; Livre II : Le contrat de travail  &gt; Titre III : Rupture du contrat de travail à durée indéterminée  &gt; Chapitre IV : Conséquences du licenciement &gt; Section 2 : Documents remis par l'employeur &gt; Sous-section 3 : Attestation d'assurance chômage",
-    "refInjection": "IG-20261020",
-    "idTechInjection": "LEGIARTI000018537542",
+    "sectionParentId": "LEGISCTA000055315105",
+    "sectionParentTitre": "Section 3 : Document d'assurance chômage",
+    "fullSectionsTitre": "Partie réglementaire   &gt; Première partie : Les relations individuelles de travail  &gt; Livre II : Le contrat de travail  &gt; Titre III : Rupture du contrat de travail à durée indéterminée  &gt; Chapitre IV : Conséquences du licenciement &gt; Section 3 : Document d'assurance chômage",
+    "refInjection": "MD-20261222_204117_554_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000055315092",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -147,16 +138,16 @@
     "conteneurs": [],
     "lienModifications": [
       {
-        "textCid": "JORFTEXT000018442415",
-        "textTitle": "Décret n°2008-244 du 7 mars 2008 - art. (V)",
-        "linkType": "CREE",
+        "textCid": "JORFTEXT000055309108",
+        "textTitle": "Décret n°2026-1214 du 21 décembre 2026 - art. 1",
+        "linkType": "MODIFIE",
         "linkOrientation": "cible",
-        "articleNum": "Annexe",
-        "articleId": "LEGIARTI000018456736",
+        "articleNum": "1",
+        "articleId": "LEGIARTI000055310466",
         "natureText": "DECRET",
-        "datePubliTexte": "2008-03-12",
-        "dateSignaTexte": "2008-03-07",
-        "dateDebutCible": "2008-03-13"
+        "datePubliTexte": "2026-12-22",
+        "dateSignaTexte": "2026-12-21",
+        "dateDebutCible": "2026-12-23"
       }
     ],
     "lienCitations": [
@@ -188,16 +179,16 @@
       },
       {
         "textCid": "LEGITEXT000006072050",
-        "textTitle": "Code du travail - art. R1234-9 (VD)",
+        "textTitle": "Code du travail - art. R1234-9 (VT)",
         "linkType": "CITATION",
         "linkOrientation": "source",
         "articleNum": "R1234-9",
-        "articleId": "LEGIARTI000018483212",
+        "articleId": "LEGIARTI000055315100",
         "natureText": "CODE",
         "parentCid": null,
         "numTexte": "",
         "datePubli": 32472144000000,
-        "dateDebut": 1209600000000
+        "dateDebut": 1797984000000
       }
     ],
     "lienConcordes": [
@@ -215,9 +206,18 @@
     "articleVersions": [
       {
         "id": "LEGIARTI000018537542",
-        "etat": "VIGUEUR",
+        "etat": "MODIFIE",
         "version": "1.0",
         "dateDebut": 1209600000000,
+        "dateFin": 1797984000000,
+        "numero": null,
+        "ordre": null
+      },
+      {
+        "id": "LEGIARTI000055315092",
+        "etat": "VIGUEUR",
+        "version": "2.0",
+        "dateDebut": 1797984000000,
         "dateFin": 32472144000000,
         "numero": null,
         "ordre": null
@@ -227,7 +227,7 @@
       "R1234-11",
       "1234-11"
     ],
-    "versionPrecedente": null,
+    "versionPrecedente": "LEGIARTI000018537542",
     "conditionDiffere": null,
     "historique": null,
     "surtitre": null,
@@ -236,7 +236,7 @@
     "infosComplementairesHtml": null,
     "infosRestructurationBranche": null,
     "infosRestructurationBrancheHtml": null,
-    "isMultipleVersions": false,
+    "isMultipleVersions": true,
     "comporteLiensSP": false
   }
 }

@@ -2,17 +2,17 @@
   "executionTime": 0,
   "dereferenced": false,
   "article": {
-    "id": "LEGIARTI000018537186",
+    "id": "LEGIARTI000055315355",
     "idTexte": null,
     "type": "AUTONOME",
-    "texte": "Lorsque les adhérents de droit privé du groupement d'employeurs comprenant des collectivités territoriales entrent dans le champ de la même convention collective, celle-ci s'applique au groupement constitué en application de l'article L. 1253-19 . Dans le cas contraire, tous les adhérents choisissent la convention collective qu'ils souhaitent voir appliquée par le groupement, sous réserve des dispositions de l'article D. 1253-7 .",
-    "texteHtml": "<p><br/>Lorsque les adhérents de droit privé du groupement d'employeurs comprenant des collectivités territoriales entrent dans le champ de la même convention collective, celle-ci s'applique au groupement constitué en application de l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006901343&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. L1253-9 (VD)\">L. 1253-19</a>. <br/>Dans le cas contraire, tous les adhérents choisissent la convention collective qu'ils souhaitent voir appliquée par le groupement, sous réserve des dispositions de l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000018483525&dateTexte=&categorieLien=cid\" title=\"Code du travail - art. D1253-7 (VD)\">D. 1253-7</a>.</p>",
+    "texte": "Lorsque les adhérents de droit privé du groupement d'employeurs comprenant des collectivités territoriales entrent dans le champ de la même convention collective, celle-ci s'applique au groupement constitué en application de l'article L. 1253-19 . Dans le cas contraire, tous les adhérents choisissent la convention collective qu'ils souhaitent voir appliquée par le groupement.",
+    "texteHtml": "<p>Lorsque les adhérents de droit privé du groupement d'employeurs comprenant des collectivités territoriales entrent dans le champ de la même convention collective, celle-ci s'applique au groupement constitué en application de l'article <a href=\"/affichCodeArticle.do?cidTexte=LEGITEXT000006072050&idArticle=LEGIARTI000006901343&dateTexte=&categorieLien=cid\">L. 1253-19</a>.</p><p>Dans le cas contraire, tous les adhérents choisissent la convention collective qu'ils souhaitent voir appliquée par le groupement.</p><p></p>",
     "num": "R1253-43",
     "origine": "LEGI",
     "nature": "Article",
-    "versionArticle": "1.0",
+    "versionArticle": "2.0",
     "etat": "VIGUEUR",
-    "dateDebut": 1209600000000,
+    "dateDebut": 1797984000000,
     "dateFin": 32472144000000,
     "dateDebutExtension": 32472144000000,
     "dateFinExtension": 32472144000000,
@@ -103,9 +103,9 @@
     "sectionParentCid": "LEGISCTA000018483637",
     "sectionParentId": "LEGISCTA000018537188",
     "sectionParentTitre": "Section 5 : Groupement d'employeurs composé d'adhérents  de droit privé et de collectivités territoriales",
-    "fullSectionsTitre": "Partie réglementaire   &gt; Première partie : Les relations individuelles de travail  &gt; Livre II : Le contrat de travail  &gt; Titre V : Contrats de travail temporaire et autres contrats de mise à disposition  &gt; Chapitre III : Contrats conclus avec un groupement d'employeurs &gt; Section 5 : Groupement d'employeurs composé d'adhérents  de droit privé et de collectivités territoriales",
-    "refInjection": "IG-20261020",
-    "idTechInjection": "LEGIARTI000018537186",
+    "fullSectionsTitre": "Partie réglementaire   &gt; Première partie : Les relations individuelles de travail  &gt; Livre II : Le contrat de travail  &gt; Titre V : Contrat de travail temporaire, autres contrats de mise à disposition et portage salarial &gt; Chapitre III : Contrats conclus avec un groupement d'employeurs &gt; Section 5 : Groupement d'employeurs composé d'adhérents  de droit privé et de collectivités territoriales",
+    "refInjection": "MD-20261222_204117_554_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000055315355",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -147,35 +147,22 @@
     "conteneurs": [],
     "lienModifications": [
       {
-        "textCid": "JORFTEXT000018442415",
-        "textTitle": "Décret n°2008-244 du 7 mars 2008 - art. (V)",
-        "linkType": "CREE",
+        "textCid": "JORFTEXT000055309108",
+        "textTitle": "Décret n°2026-1214 du 21 décembre 2026 - art. 3",
+        "linkType": "MODIFIE",
         "linkOrientation": "cible",
-        "articleNum": "Annexe",
-        "articleId": "LEGIARTI000018456736",
+        "articleNum": "3",
+        "articleId": "LEGIARTI000055310470",
         "natureText": "DECRET",
-        "datePubliTexte": "2008-03-12",
-        "dateSignaTexte": "2008-03-07",
-        "dateDebutCible": "2008-03-13"
+        "datePubliTexte": "2026-12-22",
+        "dateSignaTexte": "2026-12-21",
+        "dateDebutCible": "2026-12-23"
       }
     ],
     "lienCitations": [
       {
         "textCid": "LEGITEXT000006072050",
-        "textTitle": "Code du travail - art. D1253-7 (VD)",
-        "linkType": "CITATION",
-        "linkOrientation": "source",
-        "articleNum": "D1253-7",
-        "articleId": "LEGIARTI000018483525",
-        "natureText": "CODE",
-        "parentCid": null,
-        "numTexte": "",
-        "datePubli": 32472144000000,
-        "dateDebut": 1209600000000
-      },
-      {
-        "textCid": "LEGITEXT000006072050",
-        "textTitle": "Code du travail - art. L1253-9 (VD)",
+        "textTitle": "Code du travail - art. L1253-9",
         "linkType": "CITATION",
         "linkOrientation": "source",
         "articleNum": "L1253-9",
@@ -202,9 +189,18 @@
     "articleVersions": [
       {
         "id": "LEGIARTI000018537186",
-        "etat": "VIGUEUR",
+        "etat": "MODIFIE",
         "version": "1.0",
         "dateDebut": 1209600000000,
+        "dateFin": 1797984000000,
+        "numero": null,
+        "ordre": null
+      },
+      {
+        "id": "LEGIARTI000055315355",
+        "etat": "VIGUEUR",
+        "version": "2.0",
+        "dateDebut": 1797984000000,
         "dateFin": 32472144000000,
         "numero": null,
         "ordre": null
@@ -214,7 +210,7 @@
       "R1253-43",
       "1253-43"
     ],
-    "versionPrecedente": null,
+    "versionPrecedente": "LEGIARTI000018537186",
     "conditionDiffere": null,
     "historique": null,
     "surtitre": null,
@@ -223,7 +219,7 @@
     "infosComplementairesHtml": null,
     "infosRestructurationBranche": null,
     "infosRestructurationBrancheHtml": null,
-    "isMultipleVersions": false,
+    "isMultipleVersions": true,
     "comporteLiensSP": false
   }
 }
