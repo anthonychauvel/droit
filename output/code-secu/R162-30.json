@@ -113,8 +113,8 @@
     "sectionParentId": "LEGISCTA000034404755",
     "sectionParentTitre": "Sous-section 1 : Dispositions générales relatives au financement des établissements de santé",
     "fullSectionsTitre": "Partie réglementaire - Décrets en Conseil d'Etat &gt; Livre I : Généralités - Dispositions communes à tout ou partie des régimes de base &gt; Titre VI : Dispositions relatives aux prestations et aux soins - Contrôle médical - Tutelle aux prestations sociales &gt; Chapitre 2 : Dispositions générales relatives aux soins &gt; Section 5 : Etablissements de santé &gt; Sous-section 1 : Dispositions générales relatives au financement des établissements de santé",
-    "refInjection": "IG-20261019",
-    "idTechInjection": "LEGIARTI000053285654",
+    "refInjection": "MD-20261221_211417_008_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000053285654",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -311,6 +311,19 @@
         "numTexte": "",
         "datePubli": 32472144000000,
         "dateDebut": 1767225600000
+      },
+      {
+        "textCid": "LEGITEXT000006073189",
+        "textTitle": "Code de la sécurité sociale. - art. R174-45 (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "cible",
+        "articleNum": "R174-45",
+        "articleId": "LEGIARTI000055307028",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1797724800000
       }
     ],
     "lienConcordes": [
@@ -354,20 +367,20 @@
         "ordre": null
       },
       {
-        "id": "LEGIARTI000006746637",
-        "etat": "MODIFIE",
-        "version": "3.0",
-        "dateDebut": 1168560000000,
-        "dateFin": 1286496000000,
-        "numero": null,
-        "ordre": null
-      },
-      {
         "id": "LEGIARTI000022896618",
         "etat": "MODIFIE",
         "version": "3.0",
         "dateDebut": 1286496000000,
         "dateFin": 1491696000000,
+        "numero": null,
+        "ordre": null
+      },
+      {
+        "id": "LEGIARTI000006746637",
+        "etat": "MODIFIE",
+        "version": "3.0",
+        "dateDebut": 1168560000000,
+        "dateFin": 1286496000000,
         "numero": null,
         "ordre": null
       },
