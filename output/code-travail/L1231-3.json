@@ -6,7 +6,7 @@
     "idTexte": null,
     "type": "AUTONOME",
     "texte": "Les dispositions du présent titre sont applicables lorsque le salarié est lié à plusieurs employeurs par des contrats de travail.",
-    "texteHtml": "<p></p>   Les dispositions du présent titre sont applicables lorsque le salarié est lié à plusieurs employeurs par des contrats de travail.<p></p><p></p>",
+    "texteHtml": "<p></p>   Les dispositions du <a href=\"/affichCode.do?cidTexte=LEGITEXT000006072050&idSectionTA=LEGISCTA000006160710&dateTexte=&categorieLien=cid\" title=\"Code du travail -  Titre III : Rupture du contrat de travail à dur... (V)\">présent titre</a> sont applicables lorsque le salarié est lié à plusieurs employeurs par des contrats de travail.<p></p><p></p>",
     "num": "L1231-3",
     "origine": "LEGI",
     "nature": "Article",
@@ -86,8 +86,8 @@
     "sectionParentId": "LEGISCTA000006177857",
     "sectionParentTitre": "Chapitre Ier : Dispositions générales.",
     "fullSectionsTitre": "Partie législative   &gt; Première partie : Les relations individuelles de travail &gt; Livre II : Le contrat de travail &gt; Titre III : Rupture du contrat de travail à durée indéterminée &gt; Chapitre Ier : Dispositions générales.",
-    "refInjection": "IG-20260114",
-    "idTechInjection": "LEGIARTI000006900995",
+    "refInjection": "MD-20261113_205651_206_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000006900995",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -141,7 +141,21 @@
         "dateDebutCible": "2999-01-01"
       }
     ],
-    "lienCitations": [],
+    "lienCitations": [
+      {
+        "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail -  Titre III : Rupture du contrat de travail à dur... (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "source",
+        "articleNum": "",
+        "articleId": "LEGISCTA000006160710",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1209600000000
+      }
+    ],
     "lienConcordes": [
       {
         "textCid": "LEGITEXT000006072050",

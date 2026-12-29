@@ -234,7 +234,7 @@
                   "id": "KALIARTI000049498408",
                   "cid": "KALIARTI000049498390",
                   "intOrdre": 1073741823,
-                  "etat": "VIGUEUR_ETEN",
+                  "etat": "REMPLACE",
                   "num": "11.1",
                   "path": "/KALISCTA000049498412/KALISCTA000049498410/KALIARTI000049498408",
                   "pathTitle": [
@@ -311,7 +311,7 @@
                   "id": "KALIARTI000054463565",
                   "cid": "KALIARTI000049498390",
                   "intOrdre": 1073741823,
-                  "etat": "VIGUEUR_NON_ETEN",
+                  "etat": "VIGUEUR_ETEN",
                   "num": "11.1",
                   "path": "/KALISCTA000049498412/KALISCTA000049498410/KALIARTI000054463565",
                   "pathTitle": [
@@ -339,6 +339,18 @@
                       "datePubliTexte": "2026-07-22",
                       "dateSignaTexte": "2025-12-09",
                       "dateDebutCible": "2026-01-01"
+                    },
+                    {
+                      "textCid": "JORFTEXT000054946040",
+                      "textTitle": "Arrêté du 23 septembre 2026 - art. 1, v. init.",
+                      "linkType": "ETEND",
+                      "linkOrientation": "cible",
+                      "articleNum": "1",
+                      "articleId": "JORFARTI000054946043",
+                      "natureText": "ARRETE",
+                      "datePubliTexte": "2026-10-03",
+                      "dateSignaTexte": "2026-09-23",
+                      "dateDebutCible": "2999-01-01"
                     }
                   ],
                   "lstLienCitation": [
@@ -10304,7 +10316,7 @@
           "id": "KALITEXT000054454222",
           "cid": "KALITEXT000054454222",
           "intOrdre": 2137541584,
-          "etat": "VIGUEUR_NON_ETEN",
+          "etat": "VIGUEUR_ETEN",
           "title": "Avenant n° 76 du 9 décembre 2025 relatif aux négociations annuelles obligatoires (NAO)",
           "dateModif": "2026-07-22",
           "dateDebut": null,

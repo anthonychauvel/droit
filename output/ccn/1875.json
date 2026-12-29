@@ -14394,7 +14394,7 @@
                   "natureText": "Avenant",
                   "parentCid": null,
                   "numTexte": "56",
-                  "datePubli": 1326067200000,
+                  "datePubli": 32472144000000,
                   "dateDebut": 1317859200000
                 }
               ],
@@ -14468,7 +14468,7 @@
                   "natureText": "Avenant",
                   "parentCid": null,
                   "numTexte": "56",
-                  "datePubli": 1326067200000,
+                  "datePubli": 32472144000000,
                   "dateDebut": 1317859200000
                 }
               ],
@@ -14514,7 +14514,7 @@
                   "articleNum": "",
                   "articleId": "KALIARTI000025115279",
                   "natureText": "Avenant",
-                  "datePubliTexte": "2012-01-09",
+                  "datePubliTexte": "2999-01-01",
                   "dateSignaTexte": "2011-10-06",
                   "dateDebutCible": "2011-10-06"
                 }
@@ -14530,7 +14530,7 @@
                   "natureText": "Avenant",
                   "parentCid": null,
                   "numTexte": "56",
-                  "datePubli": 1326067200000,
+                  "datePubli": 32472144000000,
                   "dateDebut": 1317859200000
                 }
               ],
@@ -14604,7 +14604,7 @@
                   "natureText": "Avenant",
                   "parentCid": null,
                   "numTexte": "56",
-                  "datePubli": 1326067200000,
+                  "datePubli": 32472144000000,
                   "dateDebut": 1317859200000
                 }
               ],
@@ -14678,7 +14678,7 @@
                   "natureText": "Avenant",
                   "parentCid": null,
                   "numTexte": "56",
-                  "datePubli": 1326067200000,
+                  "datePubli": 32472144000000,
                   "dateDebut": 1317859200000
                 }
               ],
@@ -14752,7 +14752,7 @@
                   "natureText": "Avenant",
                   "parentCid": null,
                   "numTexte": "56",
-                  "datePubli": 1326067200000,
+                  "datePubli": 32472144000000,
                   "dateDebut": 1317859200000
                 }
               ],
@@ -14776,7 +14776,7 @@
               "id": "KALIARTI000046296037",
               "cid": "KALIARTI000005818466",
               "intOrdre": 42949,
-              "etat": "VIGUEUR_ETEN",
+              "etat": "REMPLACE",
               "num": null,
               "path": "/KALIARTI000046296037",
               "pathTitle": [],
@@ -14803,6 +14803,18 @@
                   "dateDebutCible": "2999-01-01"
                 },
                 {
+                  "textCid": "KALITEXT000052344369",
+                  "textTitle": "Convention collective nationale des établisseme... - art. 89 (VE)",
+                  "linkType": "ABROGE",
+                  "linkOrientation": "cible",
+                  "articleNum": "89",
+                  "articleId": "KALIARTI000055320989",
+                  "natureText": "Convention collective nationale",
+                  "datePubliTexte": "2999-01-01",
+                  "dateSignaTexte": "2025-06-24",
+                  "dateDebutCible": "2027-01-01"
+                },
+                {
                   "textCid": "KALITEXT000046288217",
                   "textTitle": "Salaires minima et classifications - art. 1er (VNE)",
                   "linkType": "MODIFIE",
@@ -14826,7 +14838,7 @@
                   "natureText": "Avenant",
                   "parentCid": null,
                   "numTexte": "56",
-                  "datePubli": 1326067200000,
+                  "datePubli": 32472144000000,
                   "dateDebut": 1317859200000
                 }
               ],
@@ -14840,7 +14852,7 @@
               "infosRestructurationBranche": null,
               "infosRestructurationBrancheHtml": null,
               "dateDebut": 1656633600000,
-              "dateFin": 32472144000000,
+              "dateFin": 1798761600000,
               "notaSectionsAafficher": null,
               "multipleVersions": true
             }

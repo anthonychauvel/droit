@@ -5,8 +5,8 @@
     "id": "LEGIARTI000006902414",
     "idTexte": null,
     "type": "AUTONOME",
-    "texte": "Des décrets en Conseil d'Etat déterminent les modalités d'application du présent chapitre.",
-    "texteHtml": "<p></p>   Des décrets en Conseil d'Etat déterminent les modalités d'application du présent chapitre.<p></p><p></p>",
+    "texte": "Des décrets en Conseil d'Etat déterminent les modalités d'application du présent chapitre .",
+    "texteHtml": "<p></p>   Des décrets en Conseil d'Etat déterminent les modalités d'application du <a href=\"/affichCode.do?cidTexte=LEGITEXT000006072050&idSectionTA=LEGISCTA000006177992&dateTexte=&categorieLien=cid\" title=\"Code du travail -  Chapitre III : Médiation (V)\">présent chapitre</a>.<p></p><p></p>",
     "num": "L2523-10",
     "origine": "LEGI",
     "nature": "Article",
@@ -95,8 +95,8 @@
     "sectionParentId": "LEGISCTA000006189623",
     "sectionParentTitre": "Section 3 : Dispositions d'application.",
     "fullSectionsTitre": "Partie législative   &gt; Deuxième partie : Les relations collectives de travail   &gt; Livre V : Les conflits collectifs  &gt; Titre II : Procédure de règlement des conflits collectifs  &gt; Chapitre III : Médiation &gt; Section 3 : Dispositions d'application.",
-    "refInjection": "IG-20260122",
-    "idTechInjection": "LEGIARTI000006902414",
+    "refInjection": "MD-20261112_200925_165_BDJQUOT",
+    "idTechInjection": "index_DATA_NEXT_ARTICLE_LEGIARTI000006902414",
     "idEli": null,
     "idEliAlias": null,
     "calipsos": [],
@@ -150,7 +150,21 @@
         "dateDebutCible": "2999-01-01"
       }
     ],
-    "lienCitations": [],
+    "lienCitations": [
+      {
+        "textCid": "LEGITEXT000006072050",
+        "textTitle": "Code du travail -  Chapitre III : Médiation (V)",
+        "linkType": "CITATION",
+        "linkOrientation": "source",
+        "articleNum": "",
+        "articleId": "LEGISCTA000006177992",
+        "natureText": "CODE",
+        "parentCid": null,
+        "numTexte": "",
+        "datePubli": 32472144000000,
+        "dateDebut": 1209600000000
+      }
+    ],
     "lienConcordes": [
       {
         "textCid": "LEGITEXT000006072050",
