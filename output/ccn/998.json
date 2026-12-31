@@ -10023,13 +10023,87 @@
           "dateDebut": null,
           "dateFin": null,
           "sectionConsultee": false,
-          "sections": [],
+          "sections": [
+            {
+              "executionTime": 0,
+              "dereferenced": false,
+              "id": "KALISCTA000005698735",
+              "cid": "KALISCTA000005698735",
+              "intOrdre": 42949,
+              "etat": "ABROGE",
+              "title": "Indemnités et primes au 1er avril 1991",
+              "dateModif": null,
+              "dateDebut": "1991-04-10",
+              "dateFin": "1992-03-12",
+              "sectionConsultee": false,
+              "sections": [],
+              "articles": [
+                {
+                  "executionTime": 0,
+                  "dereferenced": false,
+                  "id": "KALIARTI000005788442",
+                  "cid": "KALIARTI000005788442",
+                  "intOrdre": 42949,
+                  "etat": "ABROGE",
+                  "num": null,
+                  "path": "/KALISCTA000005698735/KALIARTI000005788442",
+                  "pathTitle": [
+                    "Indemnités et primes au 1er avril 1991"
+                  ],
+                  "content": "<p></p>   Indemnité de panier (art. 25-2) :<p></p><p></p>    - taux plein :  28,60F (*)<p></p><p></p>    - taux réduit : 14,30F (*)    Indemnité de douche (art. 25-3-1) : 13,00F (*)    Indemnité pour travaux salissants (art. 25-3-2) : 21,20F (*)    Prime d'incommodité (art. 25-4) : 21,20F (*)    Indemnité compensatrice de transport (art. 25-7) :<p></p><p></p>    - taux normal : 5,30F (*)     - taux majoré : 7,80F (*)    Indemnité journalière d'éloignement (art. 29-2) : 57,10F (*)    Prime de quart (art. 25-6) : 16,20F (*)    Compte tenu de la redéfinition des astreintes (art. 43-3b) de la convention des ouvriers/E.T.A.M., la valeur de l'indemnisation de l'astreinte sera réexaminée dans le cadre de la nouvelle définition.<p></p><font color=\"808080\"><em>   NOTA (*) au 1er avril 1991</em></font>",
+                  "nota": "   NOTA (*) au 1er avril 1991",
+                  "comporteLiens": false,
+                  "comporteLiensSP": false,
+                  "modificatorTitle": null,
+                  "modificatorCid": null,
+                  "modificatorDate": null,
+                  "articleVersion": "1.0",
+                  "type": null,
+                  "lstLienModification": [
+                    {
+                      "textCid": "",
+                      "textTitle": "Avenant 17 1991-04-10 étendu par arrêté du 16 juillet 1991 JORF 28 juillet 1991",
+                      "linkType": "CREATION",
+                      "linkOrientation": "source",
+                      "articleNum": "",
+                      "articleId": "",
+                      "natureText": "",
+                      "datePubliTexte": null,
+                      "dateSignaTexte": null,
+                      "dateDebutCible": null
+                    }
+                  ],
+                  "lstLienCitation": [],
+                  "conditionDiffere": null,
+                  "historique": null,
+                  "surtitre": null,
+                  "renvoi": null,
+                  "versionLabel": null,
+                  "infosComplementaires": null,
+                  "infosComplementairesHtml": null,
+                  "infosRestructurationBranche": null,
+                  "infosRestructurationBrancheHtml": null,
+                  "dateDebut": 671241600000,
+                  "dateFin": 700358400000,
+                  "notaSectionsAafficher": null,
+                  "multipleVersions": false
+                }
+              ],
+              "commentaire": null,
+              "renvoi": "",
+              "renvoiNum": "",
+              "notaHtml": null,
+              "notaSectionsAafficher": []
+            }
+          ],
           "articles": [],
           "commentaire": null,
           "renvoi": null,
           "renvoiNum": null,
           "notaHtml": null,
-          "notaSectionsAafficher": null
+          "notaSectionsAafficher": null,
+          "_texte_complet_recupere": true,
+          "_type_complement": "salaire"
         },
         {
           "executionTime": 0,
@@ -10043,13 +10117,87 @@
           "dateDebut": null,
           "dateFin": null,
           "sectionConsultee": false,
-          "sections": [],
+          "sections": [
+            {
+              "executionTime": 0,
+              "dereferenced": false,
+              "id": "KALISCTA000005698736",
+              "cid": "KALISCTA000005698736",
+              "intOrdre": 42949,
+              "etat": "ABROGE",
+              "title": "Rémunération et valeur du point pour 1992 au 1er janvier 1992",
+              "dateModif": null,
+              "dateDebut": "1992-03-12",
+              "dateFin": "1994-05-10",
+              "sectionConsultee": false,
+              "sections": [],
+              "articles": [
+                {
+                  "executionTime": 0,
+                  "dereferenced": false,
+                  "id": "KALIARTI000005788443",
+                  "cid": "KALIARTI000005788443",
+                  "intOrdre": 42949,
+                  "etat": "ABROGE",
+                  "num": null,
+                  "path": "/KALISCTA000005698736/KALIARTI000005788443",
+                  "pathTitle": [
+                    "Rémunération et valeur du point pour 1992 au 1er janvier 1992"
+                  ],
+                  "content": "<p>Rémunération minimale annuelle professionnelle garantie pour l'année civile 1992 et pour l'horaire légal :</p><p>Coef. 215 : 74 000 F</p><p>Coef. 220 : 74 440 F</p><p>Coef. 230 : 77 160 F</p><p>Coef. 240 : 79 870 F</p><p>Coef. 250 : 82 580 F</p><p>Coef. 260 : 85 300 F</p><p>Coef. 270 : 88 020 F</p><p>Coef. 290 : 93 450 F</p><p>Coef. 300 : 96 170 F</p><p>Coef. 310 : 98 880 F</p><p>Coef. 330 : 104 320 F</p><p>Coef. 350 : 109 750 F</p><p>Coef. 370 : 115 190 F</p><p>Coef. 400 : 123 270 F</p><p>La valeur du point attachée aux nouvelles dispositions de l'article 21-1b de la convention collective ainsi que la base de référence au coefficient 200 sont fixées comme suit aux dates suivantes :</p><p>Valeur du point P au 1<sup>er</sup> janvier 1992 : 21,21</p><p>Valeur du point P au 1<sup>er</sup> juillet 1992 : 21,42</p><p>Valeur du point P au 1<sup>er</sup> octobre 1992 : 21,63</p><p></p><p>Valeur de référence B au 1er janvier 1992 : 5.337 F</p><p>Valeur de référence B au 1er juillet 1992 : 5.390 F</p><p>Valeur de référence B au 1er octobre 1992 : 5.445 F</p><p>Il est entendu entre les parties que les présentes dispositions ne sont applicables que pour la seule année 1992, étant entendu que la négociation de décembre 1992 prévue par la convention collective et relative aux salaires minima de 1993 s'appliquera pour l'année civile.</p>",
+                  "nota": null,
+                  "comporteLiens": false,
+                  "comporteLiensSP": false,
+                  "modificatorTitle": null,
+                  "modificatorCid": null,
+                  "modificatorDate": null,
+                  "articleVersion": "1.0",
+                  "type": null,
+                  "lstLienModification": [
+                    {
+                      "textCid": "",
+                      "textTitle": "Avenant 19 1992-03-12 étendu par arrêté du 15 septembre 1992 JORF 24 septembre 1992",
+                      "linkType": "CREATION",
+                      "linkOrientation": "source",
+                      "articleNum": "",
+                      "articleId": "",
+                      "natureText": "",
+                      "datePubliTexte": null,
+                      "dateSignaTexte": null,
+                      "dateDebutCible": null
+                    }
+                  ],
+                  "lstLienCitation": [],
+                  "conditionDiffere": null,
+                  "historique": null,
+                  "surtitre": null,
+                  "renvoi": null,
+                  "versionLabel": null,
+                  "infosComplementaires": null,
+                  "infosComplementairesHtml": null,
+                  "infosRestructurationBranche": null,
+                  "infosRestructurationBrancheHtml": null,
+                  "dateDebut": 700358400000,
+                  "dateFin": 768528000000,
+                  "notaSectionsAafficher": null,
+                  "multipleVersions": false
+                }
+              ],
+              "commentaire": null,
+              "renvoi": "",
+              "renvoiNum": "",
+              "notaHtml": null,
+              "notaSectionsAafficher": []
+            }
+          ],
           "articles": [],
           "commentaire": null,
           "renvoi": null,
           "renvoiNum": null,
           "notaHtml": null,
-          "notaSectionsAafficher": null
+          "notaSectionsAafficher": null,
+          "_texte_complet_recupere": true,
+          "_type_complement": "salaire"
         },
         {
           "executionTime": 0,
@@ -10063,13 +10211,87 @@
           "dateDebut": null,
           "dateFin": null,
           "sectionConsultee": false,
-          "sections": [],
+          "sections": [
+            {
+              "executionTime": 0,
+              "dereferenced": false,
+              "id": "KALISCTA000005698737",
+              "cid": "KALISCTA000005698737",
+              "intOrdre": 42949,
+              "etat": "ABROGE",
+              "title": "Indemnités et primes au 1er avril 1992",
+              "dateModif": null,
+              "dateDebut": "1992-03-12",
+              "dateFin": "2004-06-18",
+              "sectionConsultee": false,
+              "sections": [],
+              "articles": [
+                {
+                  "executionTime": 0,
+                  "dereferenced": false,
+                  "id": "KALIARTI000005788444",
+                  "cid": "KALIARTI000005788444",
+                  "intOrdre": 42949,
+                  "etat": "ABROGE",
+                  "num": null,
+                  "path": "/KALISCTA000005698737/KALIARTI000005788444",
+                  "pathTitle": [
+                    "Indemnités et primes au 1er avril 1992"
+                  ],
+                  "content": "<p>Indemnité de panier (art. 25-2) :</p><p>- taux plein : 29,30 F (*)</p><p>- taux réduit : 14,65 F-(*)</p><p>Indemnité de douche (art. 25-3-1) : 13,35 F (*)</p><p>Indemnité pour travaux salissants (art. 25-3-2) : 21,75 F (*)</p><p>Prime d'incommodité (art. 25-4) : 21,75 (*)</p><p>Indemnité compensatrice de transport (art. 25-7) :</p><p>- taux normal : 5,45 F (*)</p><p>- taux majoré : 8,00 F (*)</p><p>Indemnité journalière d'éloignement (art. 29-2) : 58,50 F (*)</p><p>Prime de quart (art. 25-6) : 17,00 F (*)</p><p>Indemnité d'astreinte (par période de 6 heures) (art.43-3b) :</p><p>- à domicile : 39,00 F (*)</p><p>- programmée : 19,50 F (*)</p><p><font color=\"#808080\" size=\"1\"><em>NOTA (*) au 1<sup>er</sup> avril 1992</em></font></p>",
+                  "nota": "   NOTA (*) au 1er avril 1992",
+                  "comporteLiens": false,
+                  "comporteLiensSP": false,
+                  "modificatorTitle": null,
+                  "modificatorCid": null,
+                  "modificatorDate": null,
+                  "articleVersion": "1.0",
+                  "type": null,
+                  "lstLienModification": [
+                    {
+                      "textCid": "",
+                      "textTitle": "Avenant 20 1992-03-12 étendu par arrêté du 24 juin 1992 JORF 2 juillet 1992",
+                      "linkType": "CREATION",
+                      "linkOrientation": "source",
+                      "articleNum": "",
+                      "articleId": "",
+                      "natureText": "",
+                      "datePubliTexte": null,
+                      "dateSignaTexte": null,
+                      "dateDebutCible": null
+                    }
+                  ],
+                  "lstLienCitation": [],
+                  "conditionDiffere": null,
+                  "historique": null,
+                  "surtitre": null,
+                  "renvoi": null,
+                  "versionLabel": null,
+                  "infosComplementaires": null,
+                  "infosComplementairesHtml": null,
+                  "infosRestructurationBranche": null,
+                  "infosRestructurationBrancheHtml": null,
+                  "dateDebut": 700358400000,
+                  "dateFin": 1087516800000,
+                  "notaSectionsAafficher": null,
+                  "multipleVersions": false
+                }
+              ],
+              "commentaire": null,
+              "renvoi": "",
+              "renvoiNum": "",
+              "notaHtml": null,
+              "notaSectionsAafficher": []
+            }
+          ],
           "articles": [],
           "commentaire": null,
           "renvoi": null,
           "renvoiNum": null,
           "notaHtml": null,
-          "notaSectionsAafficher": null
+          "notaSectionsAafficher": null,
+          "_texte_complet_recupere": true,
+          "_type_complement": "salaire"
         },
         {
           "executionTime": 0,

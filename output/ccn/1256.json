@@ -4717,13 +4717,87 @@
           "dateDebut": null,
           "dateFin": null,
           "sectionConsultee": false,
-          "sections": [],
+          "sections": [
+            {
+              "executionTime": 0,
+              "dereferenced": false,
+              "id": "KALISCTA000005698754",
+              "cid": "KALISCTA000005698754",
+              "intOrdre": 42949,
+              "etat": "ABROGE",
+              "title": "Rémunération, valeur du point pour 1992 au 1er janvier 1992",
+              "dateModif": null,
+              "dateDebut": "1992-04-14",
+              "dateFin": "1994-05-10",
+              "sectionConsultee": false,
+              "sections": [],
+              "articles": [
+                {
+                  "executionTime": 0,
+                  "dereferenced": false,
+                  "id": "KALIARTI000005788526",
+                  "cid": "KALIARTI000005788526",
+                  "intOrdre": 42949,
+                  "etat": "ABROGE",
+                  "num": null,
+                  "path": "/KALISCTA000005698754/KALIARTI000005788526",
+                  "pathTitle": [
+                    "Rémunération, valeur du point pour 1992 au 1er janvier 1992"
+                  ],
+                  "content": "<p>23.5. Rémunération minimale annuelle professionnelle garantie pour l'année civile 1992 :</p><p>Position I :</p><p>- I a 122 300 F</p><p>- I b 138 400 F</p><p>Position II :</p><p>- II a 153 200 F</p><p>- II b 163 300 F</p><p>- II c 183 000 F</p><p>Position III :</p><p>- III a 193 300 F</p><p>- III b 213 000 F</p><p>- III c 233 200 F</p><p>Position IV :</p><p>- IV a 243 300 F</p><p>- IV b 283 700 F</p><p>- IV c 323 900 F</p><p>Position V 364.300F</p><p>23.6. Valeur du point.</p><p>La valeur du point cadres attachée aux nouvelles dispositions de l'article 23 de la convention collective est fixée pour l'année civile 1992 à 162,80 F.</p><p>Le présent avenant sera applicable à la date de sa signature.</p>",
+                  "nota": null,
+                  "comporteLiens": false,
+                  "comporteLiensSP": false,
+                  "modificatorTitle": null,
+                  "modificatorCid": null,
+                  "modificatorDate": null,
+                  "articleVersion": "1.0",
+                  "type": null,
+                  "lstLienModification": [
+                    {
+                      "textCid": "",
+                      "textTitle": "Avenant 6 1992-04-14 étendu par arrêté du 6 juillet 1992 JORF 17 juillet 1992",
+                      "linkType": "CREATION",
+                      "linkOrientation": "source",
+                      "articleNum": "",
+                      "articleId": "",
+                      "natureText": "",
+                      "datePubliTexte": null,
+                      "dateSignaTexte": null,
+                      "dateDebutCible": null
+                    }
+                  ],
+                  "lstLienCitation": [],
+                  "conditionDiffere": null,
+                  "historique": null,
+                  "surtitre": null,
+                  "renvoi": null,
+                  "versionLabel": null,
+                  "infosComplementaires": null,
+                  "infosComplementairesHtml": null,
+                  "infosRestructurationBranche": null,
+                  "infosRestructurationBrancheHtml": null,
+                  "dateDebut": 703209600000,
+                  "dateFin": 768528000000,
+                  "notaSectionsAafficher": null,
+                  "multipleVersions": false
+                }
+              ],
+              "commentaire": null,
+              "renvoi": "",
+              "renvoiNum": "",
+              "notaHtml": null,
+              "notaSectionsAafficher": []
+            }
+          ],
           "articles": [],
           "commentaire": null,
           "renvoi": null,
           "renvoiNum": null,
           "notaHtml": null,
-          "notaSectionsAafficher": null
+          "notaSectionsAafficher": null,
+          "_texte_complet_recupere": true,
+          "_type_complement": "salaire"
         },
         {
           "executionTime": 0,
